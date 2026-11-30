@@ -5,8 +5,16 @@
   <link>https://pulseamericanews.com/</link>
   <description>Independent US and world news, analysis and explainers.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 25 Nov 2026 05:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 06:00:00 -0500</lastBuildDate>
   <atom:link href="https://pulseamericanews.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+  <item>
+    <title>Data centers buy water, so no agency can count it</title>
+    <link>https://pulseamericanews.com/usa/data-center-water-permit-loophole.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/data-center-water-permit-loophole.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+    <description>Evaporative cooling draws millions of gallons, but hyperscalers buy from utilities rather than hold permits, so no agency keeps a count.</description>
+  </item>
 
   <item>
     <title>Gas prices just set a Thanksgiving record - Britain pays double</title>
