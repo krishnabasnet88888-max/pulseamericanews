@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Pulse America News</title>
+  <link>https://pulseamericanews.com/</link>
+  <description>Independent US and world news, analysis and explainers.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 25 Nov 2026 05:00:00 -0500</lastBuildDate>
+  <atom:link href="https://pulseamericanews.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+  <item>
+    <title>Gas prices just set a Thanksgiving record - Britain pays double</title>
+    <link>https://pulseamericanews.com/usa/thanksgiving-gas-prices-2026.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/thanksgiving-gas-prices-2026.html</guid>
+    <pubDate>Tue, 24 Nov 2026 07:00:00 -0500</pubDate>
+    <description>The most expensive Thanksgiving tank on record, and the fastest fall in two years, in the same week.</description>
+  </item>
+
+  <item>
+    <title>Average gas cost per month is $326 - and a Hormuz closure adds $62</title>
+    <link>https://pulseamericanews.com/usa/average-gas-cost-per-month-by-state.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/average-gas-cost-per-month-by-state.html</guid>
+    <pubDate>Mon, 23 Nov 2026 06:40:00 -0500</pubDate>
+    <description>Household gasoline exposure in all 50 states, and what a strait 7,000 miles away does to it.</description>
+  </item>
+
+  <item>
+    <title>Electricity prices in all 50 states - and the 23 states charging data centers</title>
+    <link>https://pulseamericanews.com/usa/electricity-price-by-state.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/electricity-price-by-state.html</guid>
+    <pubDate>Fri, 20 Nov 2026 06:00:00 -0500</pubDate>
+    <description>EIA 5.6.A, every jurisdiction ranked, and the large-load instruments behind the rises.</description>
+  </item>
+
+  <item>
+    <title>Colorado River cuts start Jan. 1. The deal is not signed</title>
+    <link>https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html</guid>
+    <pubDate>Wed, 18 Nov 2026 07:00:00 -0500</pubDate>
+    <description>Arizona loses 760,000 acre-feet on January 1 and the water bank covers one year.</description>
+  </item>
+
+  <item>
+    <title>Naresh Bhatt convicted of murdering his wife, Mamta Kafle Bhatt</title>
+    <link>https://pulseamericanews.com/usa/naresh-bhatt-guilty-verdict.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/naresh-bhatt-guilty-verdict.html</guid>
+    <pubDate>Tue, 16 Nov 2026 17:00:00 -0500</pubDate>
+    <description>A Prince William County jury took four hours to reject his suicide claim.</description>
+  </item>
+
+  <item>
+    <title>Can you be convicted of murder without a body? What Virginia law requires</title>
+    <link>https://pulseamericanews.com/usa/murder-conviction-without-body.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/murder-conviction-without-body.html</guid>
+    <pubDate>Mon, 16 Nov 2026 10:00:00 -0500</pubDate>
+    <description>The corpus delicti rule is about the crime, not the corpse.</description>
+  </item>
+
+  <item>
+    <title>Who pays for data center electricity?</title>
+    <link>https://pulseamericanews.com/usa/data-center-electric-bill-who-pays.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/usa/data-center-electric-bill-who-pays.html</guid>
+    <pubDate>Sat, 14 Nov 2026 10:00:00 -0500</pubDate>
+    <description>Congress answered 417-3. Then the Senate killed it 57-43.</description>
+  </item>
+
+  <item>
+    <title>Water Wars: the coming global crisis that will reshape borders</title>
+    <link>https://pulseamericanews.com/news/water-wars-article.html</link>
+    <guid isPermaLink="true">https://pulseamericanews.com/news/water-wars-article.html</guid>
+    <pubDate>Fri, 13 Nov 2026 06:00:00 -0500</pubDate>
+    <description>Over 2 billion people already lack clean water. Conflict is no longer a theory.</description>
+  </item>
+
+</channel>
+</rss>
