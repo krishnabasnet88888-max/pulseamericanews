@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports — Scores and Reporting | Pulse America News</title>
+<meta name="description" content="Sports reporting and results across the NBA, soccer and tennis.">
+<link rel="canonical" href="https://pulseamericanews.com/sports/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--red:#C8102E;--red-dark:#8B0A1E;--bg:#0A0A0F;--bg2:#12121A;--bg3:#1C1C28;--border:#2A2A38;--text:#F0EEE8;--muted:#9896A4;--card:#12121A;--serif:'Playfair Display',Georgia,serif;--sans:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+nav.site{background:var(--bg2);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav-inner{max-width:1280px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;flex-shrink:0}
+.logo-box{width:34px;height:34px;background:var(--red);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-box svg{width:18px;height:18px}
+.logo-text{font-family:var(--serif);font-size:18px;font-weight:900;letter-spacing:-.5px}
+.logo-text b{color:var(--red)}
+.nav-cats{display:flex;gap:2px;flex-wrap:wrap}
+.nav-cats a{color:var(--muted);font-size:12px;font-weight:700;text-decoration:none;padding:6px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.7px;white-space:nowrap}
+.nav-cats a:hover,.nav-cats a.active{color:var(--red);background:rgba(200,16,46,.08)}
+.btn-sub{background:var(--red);color:#fff;padding:8px 16px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;letter-spacing:.5px;flex-shrink:0}
+.btn-sub:hover{background:var(--red-dark)}
+.crumb{max-width:1280px;margin:0 auto;padding:22px 20px 0;font-size:12px;color:var(--muted);letter-spacing:.6px;text-transform:uppercase}
+.crumb a{text-decoration:none}
+.crumb a:hover{color:var(--red)}
+header.hub{max-width:1280px;margin:0 auto;padding:10px 20px 24px;border-bottom:1px solid var(--border)}
+header.hub h1{font-family:var(--serif);font-size:clamp(28px,4vw,44px);font-weight:900;line-height:1.1;letter-spacing:-1px}
+header.hub p{color:var(--muted);font-size:15px;margin-top:10px;max-width:640px}
+.scores{max-width:1280px;margin:22px auto 0;padding:0 20px}
+.scores div{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:12px 18px;display:flex;gap:24px;flex-wrap:wrap;align-items:center;font-size:13px}
+.scores .lbl{font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase}
+.scores .sub{font-size:11px;color:var(--muted)}
+.grid{max-width:1280px;margin:0 auto;padding:24px 20px 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{border-radius:8px;overflow:hidden;position:relative;height:220px;text-decoration:none;display:block}
+.card img{width:100%;height:100%;object-fit:cover;filter:brightness(.5);transition:filter .3s}
+.card:hover img{filter:brightness(.68)}
+.ov{position:absolute;bottom:0;left:0;right:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.9))}
+.badge{display:inline-block;font-size:9px;font-weight:700;letter-spacing:1.5px;padding:2px 7px;border-radius:3px;margin-bottom:6px;text-transform:uppercase;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.card h2{font-family:var(--serif);font-size:17px;font-weight:700;line-height:1.25;color:#fff}
+footer{background:var(--bg2);border-top:1px solid var(--border);margin-top:48px;padding:26px 20px;font-size:12px;color:var(--muted)}
+.foot{max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{text-decoration:none;margin-left:14px}
+.foot a:hover{color:var(--text)}
+@media(max-width:860px){.nav-cats{display:none}}
+</style>
+</head>
+<body>
+<nav class="site" aria-label="Primary">
+  <div class="nav-inner">
+    <a href="/" class="logo" aria-label="Pulse America News home">
+      <span class="logo-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span>
+      <span class="logo-text">Pulse<b>America</b>News</span>
+    </a>
+    <div class="nav-cats">
+      <a href="/world/">World</a>
+      <a href="/usa/">USA</a>
+      <a href="/current-affairs/">Affairs</a>
+      <a href="/sex-education/">Sex Ed</a>
+      <a href="/health/">Health</a>
+      <a href="/technology/">Tech</a>
+      <a href="/sports/" class="active">Sports</a>
+    </div>
+    <a href="/#newsletter" class="btn-sub">Subscribe</a>
+  </div>
+</nav>
+
+<div class="crumb"><a href="/">Home</a> › Sports</div>
+
+<header class="hub">
+  <h1>Sports</h1>
+  <p>Results and reporting across the NBA, international soccer and the tennis tour.</p>
+</header>
+
+<div class="scores">
+  <div>
+    <span class="lbl">Latest</span>
+    <span>Lakers 94 – Celtics 88 <span class="sub">Q4 3:22</span></span>
+    <span>Yankees 3 – Red Sox 1 <span class="sub">7th inning</span></span>
+    <span><span class="sub">Final:</span> Chiefs 27 – Eagles 20</span>
+  </div>
+</div>
+
+<main class="grid">
+  <a class="card" href="/sports/lakers-celtics-game-six.html">
+    <img src="https://images.unsplash.com/photo-1546519638405-a9f9a04bbf1c?w=700&q=70&auto=format" width="700" height="420" loading="lazy" decoding="async" alt="Basketball on a court">
+    <div class="ov"><span class="badge">NBA</span><h2>Lakers–Celtics Game 6 Goes to the Wire in Overtime Thriller</h2></div>
+  </a>
+  <a class="card" href="/sports/usmnt-world-cup-qualification.html">
+    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=700&q=70&auto=format" width="700" height="420" loading="lazy" decoding="async" alt="Football on grass">
+    <div class="ov"><span class="badge">Soccer</span><h2>USMNT Clinches World Cup Qualification With Late Winner</h2></div>
+  </a>
+  <a class="card" href="/sports/sinner-french-open-title.html">
+    <img src="https://images.unsplash.com/photo-1542144582-1ba00456b5e3?w=700&q=70&auto=format" width="700" height="420" loading="lazy" decoding="async" alt="Tennis court">
+    <div class="ov"><span class="badge">Tennis</span><h2>Sinner Defeats Djokovic in Five Sets to Win French Open Title</h2></div>
+  </a>
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 Pulse America News</span>
+    <span>
+      <a href="/about/">About</a>
+      <a href="/editorial-standards/">Standards</a>
+      <a href="/corrections/">Corrections</a>
+      <a href="/contact/">Contact</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
