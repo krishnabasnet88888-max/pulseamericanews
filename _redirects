@@ -20,9 +20,10 @@
 /world/asia-pacific/index.html                   /world/asia-pacific/                               301
 /world/middle-east/index.html                    /world/middle-east/                                301
 /current-affairs/index.html                      /current-affairs/                                  301
-/sports/index.html                               /sports/                                           301
-/sex-education/index.html                        /sex-education/                                    301
+/health/index.html                               /health/                                           301
 /usa/index.html                                  /usa/                                              301
+# no sports section page
+/sports/index.html                               /                                                  301
 
 # --- 2. Author .html → directory ---
 /authors/krishna-basnet.html                     /authors/krishna-basnet/                           301
@@ -32,22 +33,30 @@
 # --- 3. Feed ---
 /feed.xml                                        /rss.xml                                           301
 
-# --- 4. Extensionless → real target ---
-/usa/ohio-electric-bill-increase                 /usa/ohio-electric-bill-increase.html              301
-/usa/data-center-water-permit-loophole           /usa/data-center-water-permit-loophole.html        301
-/usa/electricity-price-by-state                  /usa/electricity-price-by-state.html               301
-/usa/electricity-price-by-state/                 /usa/electricity-price-by-state.html               301
-/usa/supreme-court-immunity-ruling               /usa/supreme-court-immunity-ruling.html            301
-/usa/supreme-court-immunity-ruling/              /usa/supreme-court-immunity-ruling.html            301
-/sex-education/lgbtq-youth-healthcare-access     /sex-education/lgbtq-youth-healthcare-access.html  301
-/sex-education/lgbtq-youth-healthcare-access/    /sex-education/lgbtq-youth-healthcare-access.html  301
-/sex-education/understanding-consent-guide       /sex-education/understanding-consent-guide.html    301
-/sex-education/understanding-consent-guide/      /sex-education/understanding-consent-guide.html    301
-/sports/sinner-french-open-title                  /sports/sinner-french-open-title.html              301
-/sports/sinner-french-open-title/                 /sports/sinner-french-open-title.html              301
-# directory-form article linked with a .html extension
+# --- 4. legacy .html → directory canonical ---
+/usa/supreme-court-immunity-ruling.html          /usa/supreme-court-immunity-ruling/                301
+/usa/supreme-court-immunity-ruling               /usa/supreme-court-immunity-ruling/                301
+/usa/senate-infrastructure-deal.html             /usa/senate-infrastructure-deal/                   301
+/usa/unemployment-falls-3-2-percent.html         /usa/unemployment-falls-3-2-percent/               301
+/usa/ohio-electric-bill-increase.html            /usa/ohio-electric-bill-increase/                  301
+/usa/maryland-electric-bill-increase.html        /usa/maryland-electric-bill-increase/              301
+/usa/naresh-bhatt-green-card-immigration.html    /usa/naresh-bhatt-green-card-immigration/          301
 /usa/water-refugees-drought-home-prices.html     /usa/water-refugees-drought-home-prices/           301
+/usa/data-center-water-permit-loophole.html      /usa/data-center-water-permit-loophole/            301
 
+# --- 4a. sex education folded into health ---
+/sex-education/                                  /health/                                           301
+/sex-education/index.html                        /health/                                           301
+/sex-education/lgbtq-youth-healthcare-access     /health/lgbtq-youth-healthcare-access/             301
+/sex-education/lgbtq-youth-healthcare-access/    /health/lgbtq-youth-healthcare-access/             301
+/sex-education/understanding-consent-guide       /health/understanding-consent-guide/               301
+/sex-education/understanding-consent-guide/      /health/understanding-consent-guide/               301
+
+# --- 4b. sports: no section page ---
+/sports/                                         /                                                  301
+/sports/index.html                               /                                                  301
+/sports/sinner-french-open-title                  /                                                  301
+/sports/sinner-french-open-title/                 /                                                  301
 # --- 5. Canonicalised slugs ---
 /usa/oil-price-household-cost-by-state.html      /usa/average-gas-cost-per-month-by-state.html      301
 /usa/oil-price-household-cost-by-state/          /usa/average-gas-cost-per-month-by-state.html      301
@@ -65,10 +74,7 @@
 /world/south-korea-japan-defense-pact/           /south-korea-japan-defense-pact/                   301
 /south-korea-japan-defense-pact.html             /south-korea-japan-defense-pact/                   301
 
-# --- 7. STOPGAP: category pages not built yet (delete when built) ---
-/world/middle-east/                              /world/                                            302
-/world/africa/                                   /world/                                            302
-/world/asia-pacific/                             /world/                                            302
+# --- 7. STOPGAP: not built yet (delete when built) ---
 /tip-line/                                       /contact/                                          302
 /pgp/                                            /contact/                                          302
 

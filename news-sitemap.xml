@@ -4,6 +4,18 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://pulseamericanews.com/usa/senate-infrastructure-deal.html</loc>
+    <lastmod>2026-11-24T09:00:00-05:00</lastmod>
+    <news:news>
+      <news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-24T09:00:00-05:00</news:publication_date>
+      <news:title>Senate infrastructure deal: $412bn, and the water bill attached to it</news:title>
+      <news:keywords>Senate infrastructure bill, lead service lines, grid transmission, household water bills</news:keywords>
+      <news:genres>PressRelease</news:genres>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://pulseamericanews.com/usa/thanksgiving-gas-prices-2026.html</loc>
     <lastmod>2026-11-24T07:00:00-05:00</lastmod>
     <news:news>
@@ -17,6 +29,18 @@
   </url>
 
   <url>
+    <loc>https://pulseamericanews.com/usa/ohio-electric-bill-increase.html</loc>
+    <lastmod>2026-11-23T08:00:00-05:00</lastmod>
+    <news:news>
+      <news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-23T08:00:00-05:00</news:publication_date>
+      <news:title>Ohio electric bills are up 31% since 2024. The data-centre tariff is most of it</news:title>
+      <news:keywords>Ohio electric bills, PUCO large load tariff, capacity auction, AEP Ohio</news:keywords>
+      <news:genres>Blog</news:genres>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://pulseamericanews.com/usa/average-gas-cost-per-month-by-state.html</loc>
     <lastmod>2026-11-23T09:10:00-05:00</lastmod>
     <news:news>
@@ -24,6 +48,30 @@
       <news:publication_date>2026-11-23T06:40:00-05:00</news:publication_date>
       <news:title>Average gas cost per month is $326 — and a Hormuz closure adds $62</news:title>
       <news:keywords>average gas cost per month, gas prices by state, Strait of Hormuz, household budget</news:keywords>
+      <news:genres>Blog</news:genres>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://pulseamericanews.com/usa/maryland-electric-bill-increase.html</loc>
+    <lastmod>2026-11-22T10:00:00-05:00</lastmod>
+    <news:news>
+      <news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-22T10:00:00-05:00</news:publication_date>
+      <news:title>Maryland electric bills jumped 22% in one auction cycle. Here is the arithmetic</news:title>
+      <news:keywords>Maryland electric bills, PJM capacity auction, BGE, MEAP energy assistance</news:keywords>
+      <news:genres>Blog</news:genres>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://pulseamericanews.com/usa/naresh-bhatt-green-card-immigration.html</loc>
+    <lastmod>2026-11-21T09:00:00-05:00</lastmod>
+    <news:news>
+      <news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-21T09:00:00-05:00</news:publication_date>
+      <news:title>Naresh Bhatt waited 12 years for a green card. The November bulletin moved him backwards</news:title>
+      <news:keywords>Visa Bulletin retrogression, EB-2 India, green card backlog, priority date</news:keywords>
       <news:genres>Blog</news:genres>
     </news:news>
   </url>
@@ -87,7 +135,8 @@
       <news:genres>Blog</news:genres>
     </news:news>
   </url>
-<url>
+
+  <url>
     <loc>https://pulseamericanews.com/usa/data-center-water-permit-loophole.html</loc>
     <news:news>
       <news:publication>

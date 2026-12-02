@@ -121,4 +121,4 @@ Crawl-delay: 1
 Allow: /
 
 Sitemap: https://pulseamericanews.com/sitemap.xml
-Sitemap: https://pulseamericanews.com/news-sitemap.xml
+Sitemap: https://pulseamericanews.com/sitemap-news.xml
