@@ -1,83 +1,130 @@
 # ============================================================
 # pulseamericanews.com — Cloudflare Pages redirects
-# 301 permanent / 302 stopgap. Most specific first.
+# Canonical: hubs at /section/ , articles at /section/slug.html
+# Nothing redirects to a hub except a hub. Order: specific first.
 # ============================================================
 
-# --- 1. Directory index normalisation ---
-/index.html                                      /                                                  301
-/about/index.html                                /about/                                            301
-/contact/index.html                              /contact/                                          301
-/advertise/index.html                            /advertise/                                        301
-/privacy/index.html                              /privacy/                                          301
-/editorial-policy/index.html                     /editorial-policy/                                 301
-/corrections/index.html                          /corrections/                                      301
-/masthead/index.html                             /masthead/                                         301
-/authors/krishna-basnet/index.html               /authors/krishna-basnet/                           301
-/authors/daniel-reyes/index.html                 /authors/daniel-reyes/                             301
-/authors/james-caldwell/index.html               /authors/james-caldwell/                           301
-/world/index.html                                /world/                                            301
-/world/africa/index.html                         /world/africa/                                     301
-/world/asia-pacific/index.html                   /world/asia-pacific/                               301
-/world/middle-east/index.html                    /world/middle-east/                                301
-/current-affairs/index.html                      /current-affairs/                                  301
-/health/index.html                               /health/                                           301
-/usa/index.html                                  /usa/                                              301
-# no sports section page
-/sports/index.html                               /                                                  301
+# --- 0. Root + index normalisation ---
+/index.html                                          /                                                     301
+/about/index.html                                    /about/                                               301
+/contact/index.html                                  /contact/                                             301
+/advertise/index.html                                /advertise/                                           301
+/privacy/index.html                                  /privacy/                                             301
+/terms/index.html                                    /terms/                                               301
+/cookies/index.html                                  /cookies/                                             301
+/editorial-standards/index.html                      /editorial-standards/                                 301
+/corrections/index.html                              /corrections/                                         301
+/authors/index.html                                  /authors/                                             301
+/world/index.html                                    /world/                                               301
+/world/africa/index.html                             /world/africa/                                        301
+/world/asia-pacific/index.html                       /world/asia-pacific/                                  301
+/world/middle-east/index.html                        /world/middle-east/                                   301
+/usa/index.html                                      /usa/                                                 301
+/current-affairs/index.html                          /current-affairs/                                     301
+/health/index.html                                   /health/                                              301
+/technology/index.html                               /technology/                                           301
+/sports/index.html                                   /sports/                                              301
+/sex-education/index.html                            /sex-education/                                       301
 
-# --- 2. Author .html → directory ---
-/authors/krishna-basnet.html                     /authors/krishna-basnet/                           301
-/authors/daniel-reyes.html                       /authors/daniel-reyes/                             301
-/authors/james-caldwell.html                     /authors/james-caldwell/                           301
+# --- 1. Typo + legacy page paths ---
+/editorial-standardsa.html                           /editorial-standards/                                 301
+/editorial-policy/index.html                         /editorial-standards/                                 301
+/editorial-policy/                                   /editorial-standards/                                 301
+/masthead/index.html                                 /authors/                                             301
+/masthead/                                           /authors/                                             301
+
+# --- 2. Authors ---
+/authors/krishna-basnet/index.html                   /authors/krishna-basnet/                              301
+/authors/daniel-reyes/index.html                     /authors/daniel-reyes/                                301
+/authors/james-caldwell/index.html                   /authors/james-caldwell/                              301
+/authors/krishna-basnet.html                         /authors/krishna-basnet/                              301
+/authors/daniel-reyes.html                           /authors/daniel-reyes/                                301
+/authors/james-caldwell.html                         /authors/james-caldwell/                              301
 
 # --- 3. Feed ---
-/feed.xml                                        /rss.xml                                           301
+/feed.xml                                            /rss.xml                                              301
 
-# --- 4. legacy .html → directory canonical ---
-/usa/supreme-court-immunity-ruling.html          /usa/supreme-court-immunity-ruling/                301
-/usa/supreme-court-immunity-ruling               /usa/supreme-court-immunity-ruling/                301
-/usa/senate-infrastructure-deal.html             /usa/senate-infrastructure-deal/                   301
-/usa/unemployment-falls-3-2-percent.html         /usa/unemployment-falls-3-2-percent/               301
-/usa/ohio-electric-bill-increase.html            /usa/ohio-electric-bill-increase/                  301
-/usa/maryland-electric-bill-increase.html        /usa/maryland-electric-bill-increase/              301
-/usa/naresh-bhatt-green-card-immigration.html    /usa/naresh-bhatt-green-card-immigration/          301
-/usa/water-refugees-drought-home-prices.html     /usa/water-refugees-drought-home-prices/           301
-/usa/data-center-water-permit-loophole.html      /usa/data-center-water-permit-loophole/            301
+# --- 4. USA articles: directory form -> .html ---
+/usa/thanksgiving-gas-prices-2026/                   /usa/thanksgiving-gas-prices-2026.html                301
+/usa/average-gas-cost-per-month-by-state/            /usa/average-gas-cost-per-month-by-state.html         301
+/usa/electricity-price-by-state/                     /usa/electricity-price-by-state.html                  301
+/usa/colorado-river-cuts-january-2027-households/    /usa/colorado-river-cuts-january-2027-households.html 301
+/usa/naresh-bhatt-guilty-verdict/                    /usa/naresh-bhatt-guilty-verdict.html                 301
+/usa/naresh-bhatt-sentencing-arithmetic/             /usa/naresh-bhatt-sentencing-arithmetic.html          301
+/usa/murder-conviction-without-body/                 /usa/murder-conviction-without-body.html              301
+/usa/bhatt-trial-timeline/                           /usa/bhatt-trial-timeline.html                        301
+/usa/neema-bhatt-custody-estate/                     /usa/neema-bhatt-custody-estate.html                  301
+/usa/bhatt-landfill-search-timeline/                 /usa/bhatt-landfill-search-timeline.html              301
+/usa/naresh-bhatt-suicide-claim/                     /usa/naresh-bhatt-suicide-claim.html                  301
+/usa/naresh-bhatt-green-card-immigration/            /usa/naresh-bhatt-green-card-immigration.html         301
+/usa/data-center-electric-bill-who-pays/             /usa/data-center-electric-bill-who-pays.html          301
+/usa/state-data-center-tariff-tracker/               /usa/state-data-center-tariff-tracker.html            301
+/usa/data-center-threshold-calculator/               /usa/data-center-threshold-calculator.html            301
+/usa/virginia-gs5-tariff-data-centers/               /usa/virginia-gs5-tariff-data-centers.html            301
+/usa/pennsylvania-electric-bill-increase/            /usa/pennsylvania-electric-bill-increase.html         301
+/usa/maine-electric-bill-increase/                   /usa/maine-electric-bill-increase.html                301
+/usa/rhode-island-electric-bill-increase/            /usa/rhode-island-electric-bill-increase.html         301
+/usa/ohio-electric-bill-increase/                    /usa/ohio-electric-bill-increase.html                 301
+/usa/maryland-electric-bill-increase/                /usa/maryland-electric-bill-increase.html             301
+/usa/senate-infrastructure-deal/                     /usa/senate-infrastructure-deal.html                  301
+/usa/supreme-court-immunity-ruling/                  /usa/supreme-court-immunity-ruling.html               301
+/usa/water-refugees-drought-home-prices/             /usa/water-refugees-drought-home-prices.html          301
+/usa/unemployment-falls-3-2-percent/                 /usa/unemployment-falls-3-2-percent.html              301
+/usa/data-center-water-permit-loophole/              /usa/data-center-water-permit-loophole.html           301
 
-# --- 4a. sex education folded into health ---
-/sex-education/                                  /health/                                           301
-/sex-education/index.html                        /health/                                           301
-/sex-education/lgbtq-youth-healthcare-access     /health/lgbtq-youth-healthcare-access/             301
-/sex-education/lgbtq-youth-healthcare-access/    /health/lgbtq-youth-healthcare-access/             301
-/sex-education/understanding-consent-guide       /health/understanding-consent-guide/               301
-/sex-education/understanding-consent-guide/      /health/understanding-consent-guide/               301
+# --- 5. Health articles ---
+/health/understanding-consent-guide/                 /health/understanding-consent-guide.html              301
+/health/lgbtq-youth-healthcare-access/               /health/lgbtq-youth-healthcare-access.html            301
 
-# --- 4b. sports: no section page ---
-/sports/                                         /                                                  301
-/sports/index.html                               /                                                  301
-/sports/sinner-french-open-title                  /                                                  301
-/sports/sinner-french-open-title/                 /                                                  301
-# --- 5. Canonicalised slugs ---
-/usa/oil-price-household-cost-by-state.html      /usa/average-gas-cost-per-month-by-state.html      301
-/usa/oil-price-household-cost-by-state/          /usa/average-gas-cost-per-month-by-state.html      301
-/usa/thanksgiving-gas-prices-record-2026.html    /usa/thanksgiving-gas-prices-2026.html             301
-/usa/colorado-river-2027-cuts-evaporation/       /usa/colorado-river-cuts-january-2027-households.html  301
-/usa/colorado-river-2027-cuts-evaporation.html   /usa/colorado-river-cuts-january-2027-households.html  301
+# --- 6. Sex education articles (hub stays; duplicates go to health) ---
+/sex-education/understanding-consent-guide/          /health/understanding-consent-guide.html              301
+/sex-education/understanding-consent-guide.html      /health/understanding-consent-guide.html              301
+/sex-education/lgbtq-youth-healthcare-access/        /health/lgbtq-youth-healthcare-access.html            301
+/sex-education/lgbtq-youth-healthcare-access.html    /health/lgbtq-youth-healthcare-access.html            301
 
-# --- 6. World articles that live at root ---
-/world/water-wars-global-crisis/                 /news/water-wars-article.html                      301
-/world/water-wars-global-crisis                  /news/water-wars-article.html                      301
-/world/gaza-ceasefire-third-week/                /gaza-ceasefire-third-week/                        301
-/world/gaza-ceasefire-third-week.html            /gaza-ceasefire-third-week/                        301
-/world/nato-eastern-flank-division/              /nato-eastern-flank-division/                      301
-/world/nato-eastern-flank-division.html          /nato-eastern-flank-division/                      301
-/world/south-korea-japan-defense-pact/           /south-korea-japan-defense-pact/                   301
-/south-korea-japan-defense-pact.html             /south-korea-japan-defense-pact/                   301
+# --- 7. Technology articles ---
+/technology/ai-bar-exam-stanford/                    /technology/ai-bar-exam-stanford.html                 301
+/technology/financial-services-breach-200m/          /technology/financial-services-breach-200m.html       301
+/technology/starship-crewed-lunar-orbit/             /technology/starship-crewed-lunar-orbit.html          301
+/technology/vision-pro-2-sells-out/                  /technology/vision-pro-2-sells-out.html               301
 
-# --- 7. STOPGAP: not built yet (delete when built) ---
-/tip-line/                                       /contact/                                          302
-/pgp/                                            /contact/                                          302
+# --- 8. Current affairs articles ---
+/current-affairs/fed-rate-cuts-q3-signal/            /current-affairs/fed-rate-cuts-q3-signal.html         301
+/current-affairs/gen-z-mental-health-hearing/        /current-affairs/gen-z-mental-health-hearing.html     301
+/current-affairs/student-loan-forgiveness-appeal/    /current-affairs/student-loan-forgiveness-appeal.html 301
 
-# --- 8. Noise ---
-/api/*                                           /api/:splat                                        200
-/cdn-cgi/*                                       /cdn-cgi/:splat                                    200
+# --- 9. Sports articles ---
+/sports/lakers-celtics-game-six/                     /sports/lakers-celtics-game-six.html                  301
+/sports/usmnt-world-cup-qualification/               /sports/usmnt-world-cup-qualification.html            301
+/sports/sinner-french-open-title/                    /sports/sinner-french-open-title.html                 301
+
+# --- 10. World: root directories are canonical ---
+/world/water-wars-global-crisis/                     /news/water-wars-article.html                         301
+/world/water-wars-global-crisis                      /news/water-wars-article.html                         301
+/world/gaza-ceasefire-third-week/                    /gaza-ceasefire-third-week/                           301
+/world/gaza-ceasefire-third-week.html                /gaza-ceasefire-third-week/                           301
+/world/gaza-ceasefire-third-week                     /gaza-ceasefire-third-week/                           301
+/world/nato-eastern-flank-division/                  /nato-eastern-flank-division/                         301
+/world/nato-eastern-flank-division.html              /nato-eastern-flank-division/                         301
+/world/nato-eastern-flank-division                   /nato-eastern-flank-division/                         301
+/world/south-korea-japan-defense-pact/               /south-korea-japan-defense-pact/                      301
+/world/south-korea-japan-defense-pact.html           /south-korea-japan-defense-pact/                      301
+/world/south-korea-japan-defense-pact                /south-korea-japan-defense-pact/                      301
+/gaza-ceasefire-third-week/index.html                /gaza-ceasefire-third-week/                           301
+/nato-eastern-flank-division/index.html              /nato-eastern-flank-division/                         301
+/south-korea-japan-defense-pact/index.html           /south-korea-japan-defense-pact/                      301
+
+# --- 11. Retired slugs ---
+/usa/oil-price-household-cost-by-state.html          /usa/average-gas-cost-per-month-by-state.html         301
+/usa/oil-price-household-cost-by-state/              /usa/average-gas-cost-per-month-by-state.html         301
+/usa/oil-price-household-cost-by-state               /usa/average-gas-cost-per-month-by-state.html         301
+/usa/thanksgiving-gas-prices-record-2026.html        /usa/thanksgiving-gas-prices-2026.html                301
+/usa/thanksgiving-gas-prices-record-2026/            /usa/thanksgiving-gas-prices-2026.html                301
+/usa/colorado-river-2027-cuts-evaporation.html       /usa/colorado-river-cuts-january-2027-households.html 301
+/usa/colorado-river-2027-cuts-evaporation/           /usa/colorado-river-cuts-january-2027-households.html 301
+/usa/colorado-river-2027-cuts-evaporation            /usa/colorado-river-cuts-january-2027-households.html 301
+/usa/Untitled-4.html                                 /usa/                                               301
+
+# --- 12. Stopgaps (delete when built) ---
+/tip-line/                                           /contact/                                             302
+/pgp/                                                /contact/                                             302

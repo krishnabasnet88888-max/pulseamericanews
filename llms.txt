@@ -18,6 +18,8 @@ Contact: https://pulseamericanews.com/contact/
 - [World](https://pulseamericanews.com/world/): international coverage
 - [Technology](https://pulseamericanews.com/technology/): AI, security, space
 - [Current affairs](https://pulseamericanews.com/current-affairs/): economy, society, education
+- [Health](https://pulseamericanews.com/health/): cost, access, public health policy
+- [Sex education](https://pulseamericanews.com/sex-education/): clinician-reviewed guides
 - [Sports](https://pulseamericanews.com/sports/)
 - [Editorial standards](https://pulseamericanews.com/editorial-standards/): sourcing, corrections, review
 - [Corrections policy](https://pulseamericanews.com/corrections/)
@@ -39,7 +41,7 @@ Reference facts: Naresh Bhatt, 39, Manassas Park. Victim Mamta Kafle Bhatt, 28, 
 
 ## Water in the West
 
-- [Colorado River 2027 cuts](https://pulseamericanews.com/usa/colorado-river-2027-cuts-evaporation.html): 1.25M acre-feet ordered against 1.3–1.5M lost annually to evaporation
+- [Colorado River 2027 cuts](https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html): 1.25M acre-feet ordered against 1.3–1.5M lost annually to evaporation
 - [Water refugees and home prices](https://pulseamericanews.com/usa/water-refugees-drought-home-prices.html): six counties, well-home discounts, permit freezes
 - [Water wars: scarcity and borders](https://pulseamericanews.com/news/water-wars-article.html)
 
