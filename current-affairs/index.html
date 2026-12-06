@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
 <title>Current Affairs — Pulse America News</title>
-<meta name="description" content="Long-form current affairs: the policy, the arithmetic and who pays.">
+<meta name="description" content="Current affairs reporting on the Fed, the courts and the legislation moving through Congress, with the primary documents behind each story, linked.">
 <link rel="canonical" href="https://pulseamericanews.com/current-affairs/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -15,7 +15,73 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CollectionPage","url":"https://pulseamericanews.com/current-affairs/","name":"Current Affairs","inLanguage":"en","publisher":{"@type":"NewsMediaOrganization","name":"Pulse America News","url":"https://pulseamericanews.com/"}}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@context": "https://schema.org",
+   "@type": "CollectionPage",
+   "url": "https://pulseamericanews.com/current-affairs/",
+   "name": "Current Affairs",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Pulse America News",
+    "url": "https://pulseamericanews.com/"
+   },
+   "headline": "Current Affairs"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pulseamericanews.com/#website",
+   "url": "https://pulseamericanews.com/",
+   "name": "Pulse America News",
+   "publisher": {
+    "@id": "https://pulseamericanews.com/#organization"
+   },
+   "inLanguage": "en-US"
+  },
+  {
+   "@type": "NewsMediaOrganization",
+   "@id": "https://pulseamericanews.com/#organization",
+   "name": "Pulse America News",
+   "url": "https://pulseamericanews.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pulseamericanews.com/images/og/logo-600.png",
+    "width": 600,
+    "height": 600
+   },
+   "email": "corrections@pulseamericanews.com",
+   "correctionsPolicy": "https://pulseamericanews.com/corrections/",
+   "ethicsPolicy": "https://pulseamericanews.com/editorial-standards/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://pulseamericanews.com/current-affairs/#crumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://pulseamericanews.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Current Affairs",
+     "item": "https://pulseamericanews.com/current-affairs/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Current Affairs",
+     "item": "https://pulseamericanews.com/current-affairs/"
+    }
+   ]
+  }
+ ]
+}
 </script>
 </head>
 <body>
@@ -36,28 +102,28 @@
 
 <div class="card-grid">
   <a class="card" href="/usa/average-gas-cost-per-month-by-state.html">
-    <img src="/images/usa/gas-price-sign-hero-1600.jpg" alt="Fuel price sign at dusk" loading="lazy">
+    <img fetchpriority="high" loading="eager" src="/images/usa/gas-price-sign-hero-1600.jpg" width="2016" height="1136" alt="Fuel price sign at dusk" decoding="async">
     <span class="kicker">Cost of living</span>
     <h2>Average gas cost per month: $326 — and a Hormuz closure adds $62</h2>
     <p>Household spending, the barrel arithmetic, and the states where it bites hardest.</p>
     <span class="meta">23 Nov 2026 · 14 min read</span>
   </a>
   <a class="card" href="/usa/colorado-river-cuts-january-2027-households.html">
-    <img src="/images/usa/colorado-river-hero-1600.jpg" alt="Low water line on a reservoir" loading="lazy">
+    <img src="/images/usa/colorado-river-jan1-hero-1600.png" width="1672" height="941" alt="Low water line on a reservoir" loading="lazy" decoding="async">
     <span class="kicker">Water</span>
     <h2>Colorado River cuts: what January 2027 means for households</h2>
     <p>The tier the basin enters, the cities affected, and the bills that follow.</p>
     <span class="meta">20 Nov 2026 · 11 min read</span>
   </a>
   <a class="card" href="/usa/senate-infrastructure-deal.html">
-    <img src="/images/usa/senate-infrastructure-hero-1600.jpg" alt="The US Capitol at dusk" loading="lazy">
+    <img src="/images/usa/senate-infrastructure-hero-1600.jpg" alt="The US Capitol at dusk" loading="lazy" decoding="async" width="1600" height="900">
     <span class="kicker">Policy</span>
     <h2>Senate infrastructure deal: $412bn, and the water bill attached to it</h2>
     <p>Which half of the package lowers a bill and which half raises one.</p>
     <span class="meta">24 Nov 2026 · 8 min read</span>
   </a>
   <a class="card" href="/usa/naresh-bhatt-green-card-immigration.html">
-    <img src="/images/usa/green-card-hero-1600.jpg" alt="Immigration paperwork on a desk" loading="lazy">
+    <img src="/images/usa/green-card-hero-1600.png" width="1536" height="864" alt="Immigration paperwork on a desk" loading="lazy" decoding="async">
     <span class="kicker">Immigration</span>
     <h2>Naresh Bhatt waited 12 years. The November bulletin moved him backwards</h2>
     <p>Retrogression, the queue, and the 41,000 people shifted with him.</p>

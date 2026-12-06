@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
 <title>Africa — Pulse America News</title>
-<meta name="description" content="Reporting from and about Africa: water, energy, conflict and development.">
+<meta name="description" content="Africa coverage on water, energy, borders and the money behind them: the conflicts, the extraction deals and the communities living through both.">
 <link rel="canonical" href="https://pulseamericanews.com/world/africa/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -15,7 +15,73 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CollectionPage","url":"https://pulseamericanews.com/world/africa/","name":"Africa","inLanguage":"en","publisher":{"@type":"NewsMediaOrganization","name":"Pulse America News","url":"https://pulseamericanews.com/"}}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@context": "https://schema.org",
+   "@type": "CollectionPage",
+   "url": "https://pulseamericanews.com/world/africa/",
+   "name": "Africa",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Pulse America News",
+    "url": "https://pulseamericanews.com/"
+   },
+   "headline": "Africa"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pulseamericanews.com/#website",
+   "url": "https://pulseamericanews.com/",
+   "name": "Pulse America News",
+   "publisher": {
+    "@id": "https://pulseamericanews.com/#organization"
+   },
+   "inLanguage": "en-US"
+  },
+  {
+   "@type": "NewsMediaOrganization",
+   "@id": "https://pulseamericanews.com/#organization",
+   "name": "Pulse America News",
+   "url": "https://pulseamericanews.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pulseamericanews.com/images/og/logo-600.png",
+    "width": 600,
+    "height": 600
+   },
+   "email": "corrections@pulseamericanews.com",
+   "correctionsPolicy": "https://pulseamericanews.com/corrections/",
+   "ethicsPolicy": "https://pulseamericanews.com/editorial-standards/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://pulseamericanews.com/world/africa/#crumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://pulseamericanews.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "World",
+     "item": "https://pulseamericanews.com/world/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Africa",
+     "item": "https://pulseamericanews.com/world/africa/"
+    }
+   ]
+  }
+ ]
+}
 </script>
 </head>
 <body>
@@ -36,7 +102,7 @@
 
 <div class="card-grid">
   <a class="card" href="/news/water-wars-article.html">
-    <img src="/images/world/water-wars-global-crisis-hero-1600.avif" alt="Cracked dry lakebed" loading="lazy">
+    <img fetchpriority="high" loading="eager" src="/images/world/africa-drought-hero-1600.png" width="1536" height="864" alt="Cracked dry lakebed" decoding="async">
     <span class="kicker">Water</span>
     <h2>Water wars: the coming global crisis that will reshape borders</h2>
     <p>The Nile standoff between Egypt, Sudan and Ethiopia, and why no binding framework exists.</p>

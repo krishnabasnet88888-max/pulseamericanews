@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pulseamericanews.com/schemas/newsarticle.schema.json",
+  "title": "Pulse America News page graph",
+  "type": "object",
+  "required": [
+    "@context",
+    "@graph"
+  ],
+  "properties": {
+    "@context": {
+      "const": "https://schema.org"
+    },
+    "@graph": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "@type"
+        ],
+        "properties": {
+          "@type": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "$ref": "#/$defs/WebSite"
+          }
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/Organization"
+          }
+        },
+        {
+          "contains": {
+            "$ref": "#/$defs/BreadcrumbList"
+          }
+        },
+        {
+          "contains": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/NewsArticle"
+              },
+              {
+                "$ref": "#/$defs/CollectionPage"
+              },
+              {
+                "$ref": "#/$defs/WebPage"
+              },
+              {
+                "$ref": "#/$defs/FAQPage"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "NewsArticle": {
+      "type": "object",
+      "required": [
+        "@type",
+        "headline",
+        "datePublished",
+        "dateModified",
+        "author"
+      ],
+      "properties": {
+        "@type": {
+          "const": "NewsArticle"
+        },
+        "headline": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 200
+        },
+        "description": {
+          "type": "string"
+        },
+        "datePublished": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "dateModified": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "author": {
+          "type": "object"
+        },
+        "image": {},
+        "publisher": {
+          "type": "object"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": true
+    },
+    "BreadcrumbList": {
+      "type": "object",
+      "required": [
+        "@type",
+        "itemListElement"
+      ],
+      "properties": {
+        "@type": {
+          "const": "BreadcrumbList"
+        },
+        "itemListElement": {
+          "type": "array",
+          "minItems": 2
+        }
+      },
+      "additionalProperties": true
+    },
+    "WebPage": {
+      "type": "object",
+      "required": [
+        "@type",
+        "url",
+        "name"
+      ],
+      "properties": {
+        "@type": {
+          "const": "WebPage"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "CollectionPage": {
+      "type": "object",
+      "required": [
+        "@type",
+        "url",
+        "name"
+      ],
+      "properties": {
+        "@type": {
+          "const": "CollectionPage"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "FAQPage": {
+      "type": "object",
+      "required": [
+        "@type",
+        "mainEntity"
+      ],
+      "properties": {
+        "@type": {
+          "const": "FAQPage"
+        },
+        "mainEntity": {
+          "type": "array",
+          "minItems": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "WebSite": {
+      "type": "object",
+      "required": [
+        "@type",
+        "url",
+        "name"
+      ],
+      "properties": {
+        "@type": {
+          "const": "WebSite"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "Organization": {
+      "type": "object",
+      "required": [
+        "@type",
+        "name",
+        "url"
+      ],
+      "properties": {
+        "@type": {
+          "enum": [
+            "Organization",
+            "NewsMediaOrganization"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

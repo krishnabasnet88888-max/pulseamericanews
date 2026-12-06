@@ -119,6 +119,9 @@ Allow: /
 User-agent: SemrushBot
 Crawl-delay: 1
 Allow: /
-
+Disallow: /tools/
+Disallow: /schemas/
+Disallow: /build/
+Disallow: /node_modules/
 Sitemap: https://pulseamericanews.com/sitemap.xml
 Sitemap: https://pulseamericanews.com/sitemap-news.xml
