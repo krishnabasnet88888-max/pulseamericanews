@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { SECTIONS, type Section } from '../../config';
+
+export async function getStaticPaths() {
+  return Object.keys(SECTIONS).map((section) => ({ params: { section } }));
+}
+const section = Astro.params.section as Section;
+const items = (await getCollection('articles', (a) => a.data.section === section))
+  .sort((a, b) => b.data.published.getTime() - a.data.published.getTime());
+---
+<Base title={`${SECTIONS[section]} — Pulse America News`} description={`Latest ${SECTIONS[section]} coverage from Pulse America News.`} canonical={new URL(`/${section}/`, Astro.site).toString()}>
+  <h1>{SECTIONS[section]}</h1>
+  <ul style="list-style:none;padding:0">
+    {items.map((a) => (
+      <li style="border-bottom:1px solid var(--rule);padding:.9rem 0">
+        <a href={`/${a.data.section}/${a.id}/`} style="border:0"><strong>{a.data.headline}</strong></a>
+        <p class="meta">{a.data.dek}</p>
+        <p class="meta"><time datetime={a.data.published.toISOString()}>{a.data.published.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}</time></p>
+      </li>
+    ))}
+  </ul>
+</Base>

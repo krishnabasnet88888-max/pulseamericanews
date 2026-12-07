@@ -1,0 +1,19 @@
+---
+import { getCollection } from 'astro:content';
+import Article from '../../layouts/Article.astro';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  const seen = new Set<string>();
+  return articles
+    .filter((a) => {
+      const k = `${a.data.section}/${a.id}`;
+      if (seen.has(k)) throw new Error(`Duplicate URL: /${k}/`);
+      seen.add(k);
+      return true;
+    })
+    .map((entry) => ({ params: { section: entry.data.section, slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+---
+<Article entry={entry} />

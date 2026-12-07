@@ -35,7 +35,6 @@
 <link rel="stylesheet" href="/styles.css">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -53,8 +52,21 @@
     "@id": "https://pulseamericanews.com/usa/#crumb"
    },
    "datePublished": "2026-11-14T06:00:00-05:00",
-   "dateModified": "2026-11-30T06:00:00-05:00",
-   "headline": "USA"
+   "dateModified": "2026-12-07T06:00:00-05:00",
+   "headline": "USA",
+   "hasPart": {
+    "@id": "https://pulseamericanews.com/usa/#flood-cluster"
+   }
+  },
+  {
+   "@type": "CollectionPage",
+   "@id": "https://pulseamericanews.com/usa/#flood-cluster",
+   "url": "https://pulseamericanews.com/usa/#flood-cluster",
+   "name": "Flood Insurance & FHA Rules",
+   "isPartOf": {
+    "@id": "https://pulseamericanews.com/usa/#page"
+   },
+   "inLanguage": "en-US"
   },
   {
    "@type": "BreadcrumbList",
@@ -69,7 +81,8 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "USA"
+     "name": "USA",
+     "item": "https://pulseamericanews.com/usa/"
     }
    ]
   },
@@ -113,6 +126,67 @@
      "position": 6,
      "name": "Congress answered 417-3 on who pays. Then the Senate killed it 57-43",
      "url": "https://pulseamericanews.com/usa/data-center-electric-bill-who-pays.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Flood Insurance & FHA Rules",
+   "itemListOrder": "https://schema.org/ItemListOrderDescending",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "FHA flood disclosure rule: what HUD now requires of lenders and sellers",
+     "url": "https://pulseamericanews.com/usa/fha-flood-disclosure-rule-hud.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "FHA flood certificate: who orders it, who pays, and what it records",
+     "url": "https://pulseamericanews.com/usa/fha-flood-certificate.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Zone X and FHA loans",
+     "url": "https://pulseamericanews.com/usa/zone-x-fha-loan.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "The 30-day NFIP waiting period",
+     "url": "https://pulseamericanews.com/usa/nfip-30-day-wait.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Does NFIP cover basements?",
+     "url": "https://pulseamericanews.com/usa/basement-flood-cover-nfip.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "FEMA map revision delays",
+     "url": "https://pulseamericanews.com/usa/fema-map-revision-delay.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "What FHA flood insurance actually costs a month",
+     "url": "https://pulseamericanews.com/usa/fha-flood-insurance-cost-monthly.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "The FHA flood notice timeline",
+     "url": "https://pulseamericanews.com/usa/fha-flood-notice-timeline.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "Flood zone seller disclosure, state by state",
+     "url": "https://pulseamericanews.com/usa/flood-zone-seller-disclosure-state.html"
     }
    ]
   },
@@ -237,6 +311,28 @@ footer.site a:hover{color:var(--ink)}
 .cf-note{font-size:12.5px;color:var(--mid);padding:12px 0 16px;margin:0}
 .cf-note a{color:var(--accent)}
 
+/* ===== ADDED: flood cluster ===== */
+.cluster{margin:2.4em 0 0}
+.cluster-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.cluster-head h2{margin:0}
+.cluster-head .more{font-size:13px;font-weight:700;color:var(--accent);text-decoration:none;min-height:var(--tap);display:inline-flex;align-items:center}
+.cluster-head .more:hover{text-decoration:underline}
+.cluster-stand{font-size:.95rem;color:var(--mid);margin:.5em 0 1.2em;max-width:42rem}
+.flagship{display:grid;gap:18px;border-bottom:1px solid var(--line);padding-bottom:1.4em;margin-bottom:1.4em}
+@media(min-width:720px){.flagship{grid-template-columns:1.25fr 1fr;align-items:start}}
+.flagship img{border-radius:7px;aspect-ratio:16/9;object-fit:cover;background:var(--wash)}
+.flagship .kick{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--red);font-weight:700}
+.flagship h3{font:900 clamp(1.35rem,3.2vw,1.85rem)/1.14 var(--serif);margin:.3em 0 .4em}
+.flagship h3 a{text-decoration:none}
+.flagship h3 a:hover{color:var(--accent)}
+.flagship p{color:var(--mid);font-size:.97rem;margin:0 0 .6em}
+.flagship .meta{font-size:13px;color:var(--mid)}
+.flagship .go{display:inline-block;margin-top:.6em;font-weight:700;color:var(--accent);text-decoration:none;min-height:var(--tap)}
+.flagship .go:hover{text-decoration:underline}
+.intl{margin-top:1.6em}
+.intl h3{font:900 1.05rem/1.2 var(--serif);margin:0 0 .7em;color:var(--mid)}
+/* ===== END ADDED ===== */
+
 @media(max-width:700px){
   nav.site{display:none}
   .mnav{display:block;position:relative}
@@ -259,7 +355,7 @@ nav.site a{color:var(--mid)}
 .casefile{background:#13161a;border-color:var(--line);border-left-color:var(--red)}
 .cf-status li{background:#0c0e10;border-color:var(--line)}
 .cf-status li.on{color:#0c0e10}
-.cf-row img,.cf-lead .portrait img,.lead img,.card img{background:#1a1d21}
+.cf-row img,.cf-lead .portrait img,.lead img,.card img,.flagship img{background:#1a1d21}
 h2{border-top-color:#3a4046}
 footer.site{border-color:var(--line)}
 footer.site a{color:var(--mid)}
@@ -274,7 +370,7 @@ footer.site a{color:var(--mid)}
   <a class="brand" href="../">Pulse<b>America</b>News</a>
   <nav class="site" aria-label="Sections">
   <a href="/world/">World</a>
-  <a href="/usa/">USA</a>
+  <a href="/usa/" aria-current="page">USA</a>
   <a href="/current-affairs/">Affairs</a>
   <a href="/sex-education/">Sex Ed</a>
   <a href="/health/">Health</a>
@@ -285,7 +381,7 @@ footer.site a{color:var(--mid)}
     <summary>Sections</summary>
     <nav class="site" aria-label="Sections">
   <a href="/world/">World</a>
-  <a href="/usa/">USA</a>
+  <a href="/usa/" aria-current="page">USA</a>
   <a href="/current-affairs/">Affairs</a>
   <a href="/sex-education/">Sex Ed</a>
   <a href="/health/">Health</a>
@@ -299,7 +395,7 @@ footer.site a{color:var(--mid)}
 <p class="crumb"><a href="../">Home</a> › USA</p>
 <h1>USA</h1>
 <p class="sub">Reporting on the fights that reach household bills — gasoline, electricity, water, housing, wages. Every claim sourced. Every correction published and dated.</p>
-<p class="updated">Page updated 30 November 2026, 06:00 ET</p>
+<p class="updated">Page updated 7 December 2026, 06:00 ET</p>
 
 <div class="lead">
   <img fetchpriority="high" loading="eager" src="../images/usa/thanksgiving-gas-record-hero-1600.jpg" width="2016" height="1136" alt="An illuminated roadside fuel price sign at dusk reading $3.64 for regular and $5.64 for diesel, centred with empty sky either side." decoding="async">
@@ -376,6 +472,78 @@ footer.site a{color:var(--mid)}
 
   <p class="cf-note">Naresh Bhatt, 39, is held without bond. Every figure in this file traces to the court record — start with the <a href="naresh-bhatt-guilty-verdict.html">verdict</a>, then the <a href="naresh-bhatt-sentencing-arithmetic.html">sentencing arithmetic</a>.</p>
 </section>
+
+<!-- ===== ADDED: FLOOD CLUSTER ===== -->
+<section class="cluster" id="flood-cluster" aria-labelledby="flood-h">
+  <div class="cluster-head">
+    <h2 id="flood-h">Flood Insurance &amp; FHA Rules</h2>
+    <a class="more" href="/usa/">All US guides →</a>
+  </div>
+  <p class="cluster-stand">Nine plain-language guides to the rules that decide whether a flood zone reaches your mortgage. HUD's disclosure rule, FHA certificates, Zone X, the NFIP waiting period and what each state forces a seller to say.</p>
+
+  <article class="flagship">
+    <a href="fha-flood-disclosure-rule-hud.html" tabindex="-1" aria-hidden="true">
+      <img src="../images/usa/flood-disclosure-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A suburban house with a muddy flood waterline running across its pale siding.">
+    </a>
+    <div>
+      <span class="kick">HUD rule · Explained</span>
+      <h3><a href="fha-flood-disclosure-rule-hud.html">FHA flood disclosure rule: what HUD now requires of lenders and sellers</a></h3>
+      <p>What the rule actually changes, who it binds, the notice that has to be delivered, and the timeline it has to be delivered on.</p>
+      <p class="meta">Guide · 14 min read · updated 7 December</p>
+      <a class="go" href="fha-flood-disclosure-rule-hud.html">Read the guide →</a>
+    </div>
+  </article>
+
+  <div class="grid">
+    <a class="card" href="fha-flood-certificate.html">
+      <img src="../images/usa/fha-flood-certificate-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A clipboard with an inspection form resting on a wet porch railing.">
+      <div class="body"><span class="kick">Paperwork</span><h3>FHA flood certificate: who orders it, who pays, and what it records</h3><span class="meta">Guide · 8 min read</span></div>
+    </a>
+    <a class="card" href="zone-x-fha-loan.html">
+      <img src="../images/usa/zone-x-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A house on a flat lawn with a storm drain grate at the curb.">
+      <div class="body"><span class="kick">Zone X</span><h3>Zone X and FHA loans: what the low-risk designation does and does not waive</h3><span class="meta">Guide · 7 min read</span></div>
+    </a>
+    <a class="card" href="nfip-30-day-wait.html">
+      <img src="../images/usa/nfip-waiting-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Floodwater at the threshold of an open front door.">
+      <div class="body"><span class="kick">NFIP</span><h3>The 30-day NFIP waiting period, and the closing exception that overrides it</h3><span class="meta">Guide · 6 min read</span></div>
+    </a>
+    <a class="card" href="basement-flood-cover-nfip.html">
+      <img src="../images/usa/flood-disclosure-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A house with a muddy flood waterline across the siding.">
+      <div class="body"><span class="kick">Coverage</span><h3>Does NFIP cover basements? The limits, the exceptions and the sub-grade gap</h3><span class="meta">Guide · 7 min read</span></div>
+    </a>
+    <a class="card" href="fema-map-revision-delay.html">
+      <img src="../images/usa/fema-map-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A flood zone map spread open on a desk beside reading glasses.">
+      <div class="body"><span class="kick">Maps</span><h3>FEMA map revision delays: the appeal clock, the interim rules and what applies mid-change</h3><span class="meta">Guide · 8 min read</span></div>
+    </a>
+    <a class="card" href="fha-flood-insurance-cost-monthly.html">
+      <img src="../images/usa/fha-flood-certificate-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="An inspection form and pen on a wet porch railing.">
+      <div class="body"><span class="kick">Cost</span><h3>What FHA flood insurance actually costs a month, by zone and by state</h3><span class="meta">Data · 9 min read</span></div>
+    </a>
+    <a class="card" href="fha-flood-notice-timeline.html">
+      <img src="../images/usa/nfip-waiting-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Floodwater lapping at an open doorway.">
+      <div class="body"><span class="kick">Timeline</span><h3>The FHA flood notice timeline, from application to closing day</h3><span class="meta">Guide · 6 min read</span></div>
+    </a>
+    <a class="card" href="flood-zone-seller-disclosure-state.html">
+      <img src="../images/usa/flood-disclosure-state-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A signpost on the lawn of a suburban house.">
+      <div class="body"><span class="kick">By state</span><h3>Flood zone seller disclosure, state by state — and where there is no duty at all</h3><span class="meta">Data · 11 min read</span></div>
+    </a>
+  </div>
+
+  <div class="intl">
+    <h3>How it compares abroad</h3>
+    <div class="grid">
+      <a class="card" href="../au/lmi-vs-fha-flood.html">
+        <img src="../images/usa/australia-suburb-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Aerial view of an Australian suburb with red-brown tiled roofs.">
+        <div class="body"><span class="kick">Australia</span><h3>LMI versus FHA flood rules: two systems, two risk models</h3><span class="meta">Comparison · 10 min read</span></div>
+      </a>
+      <a class="card" href="../uk/cmhc-vs-fha-flood.html">
+        <img src="../images/usa/canada-suburb-hero-1600.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A snowy Canadian suburban street of detached houses.">
+        <div class="body"><span class="kick">Canada</span><h3>CMHC versus FHA flood rules: where the two diverge</h3><span class="meta">Comparison · 10 min read</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- ===== END ADDED ===== -->
 
 <h2>Where your bill is rising</h2>
 <div class="grid">

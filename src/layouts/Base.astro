@@ -1,0 +1,81 @@
+---
+import { SITE, ADS, SECTIONS, NAV } from '../config';
+interface Props { title: string; description: string; canonical: string; image?: string; type?: string; }
+const { title, description, canonical, image, type = 'website' } = Astro.props;
+const ogImage = image ? new URL(image, SITE.domain).toString() : `${SITE.domain}/brand/og-default.png`;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta property="og:type" content={type} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:site_name" content={SITE.name} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content={SITE.twitter} />
+  <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="sitemap" href="/sitemap-news.xml" />
+  <style is:global>
+    :root { --ink:#111; --muted:#5a5a5a; --rule:#e3e3e3; --accent:#b3121a; --max:760px; }
+    * { box-sizing: border-box; }
+    body { margin:0; font: 17px/1.65 Georgia, 'Times New Roman', serif; color:var(--ink); }
+    a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--rule); }
+    a:hover { border-color:var(--accent); }
+    h1,h2,h3 { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; line-height:1.2; letter-spacing:-0.01em; }
+    h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); margin:.3em 0; }
+    .wrap { max-width:var(--max); margin:0 auto; padding:0 20px; }
+    .wide { max-width:1080px; margin:0 auto; padding:0 20px; }
+    .meta { color:var(--muted); font-size:.85rem; font-family:-apple-system, Helvetica, sans-serif; }
+    .dek { font-size:1.12rem; color:#333; }
+    .credit { font-size:.72rem; color:var(--muted); margin-top:-.4rem; }
+    figure { margin:0; }
+    img { max-width:100%; height:auto; display:block; }
+    .ad { margin:1.8rem 0; min-height:100px; display:flex; align-items:center; justify-content:center; }
+    .kicker { font: 700 .72rem/1 -apple-system, Helvetica, sans-serif; text-transform:uppercase; letter-spacing:.09em; color:var(--accent); }
+    header.site { border-bottom:2px solid var(--ink); }
+    header.site .wide { display:flex; justify-content:space-between; align-items:center; padding:12px 20px; }
+    header.site a { border:0; font: 800 1.05rem/1 -apple-system, Helvetica, sans-serif; letter-spacing:-.02em; }
+    nav.sections { border-bottom:1px solid var(--rule); overflow-x:auto; }
+    nav.sections .wide { display:flex; gap:18px; padding:10px 20px; white-space:nowrap; }
+    nav.sections a { border:0; font: 600 .8rem/1 -apple-system, Helvetica, sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+    nav.sections a[aria-current] { color:var(--accent); }
+    footer.site { border-top:1px solid var(--rule); margin-top:3rem; padding:2rem 0; font-size:.8rem; color:var(--muted); }
+    .faq h3 { font-size:1rem; margin-bottom:.2rem; }
+  </style>
+  {ADS.enabled && <script is:inline type="text/javascript" src={ADS.socialBar} async></script>}
+</head>
+<body>
+  <header class="site"><div class="wide">
+    <a href="/">{SITE.name}</a>
+    <span class="meta">{new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}</span>
+  </div></header>
+  <nav class="sections"><div class="wide">
+    {NAV.map((k) => (
+      <a href={`/${k}/`} aria-current={Astro.url.pathname.startsWith(`/${k}/`) ? 'page' : undefined}>{SECTIONS[k]}</a>
+    ))}
+  </div></nav>
+  <main class="wrap"><slot /></main>
+  <footer class="site"><div class="wrap">
+    <p>{SITE.name} · <a href="/about/">About</a> · <a href="/standards/">Standards</a> · <a href="/corrections/">Corrections</a> · <a href={`mailto:${SITE.corrections}`}>{SITE.corrections}</a></p>
+    <p>Every figure carries its source. Every correction is dated and published.</p>
+  </div></footer>
+  {ADS.enabled && <script is:inline define:vars={{ pop: ADS.popunder, cap: ADS.popunderCapHours * 3600e3 }}>
+    (() => {
+      const last = +localStorage.getItem('pu_last') || 0;
+      if (Date.now() - last < cap) return;
+      localStorage.setItem('pu_last', Date.now());
+      const s = document.createElement('script');
+      s.src = pop; s.async = true; document.body.appendChild(s);
+    })();
+  </script>}
+</body>
+</html>

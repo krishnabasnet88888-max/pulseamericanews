@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+const all = await getCollection('articles');
+const now = Date.now();
+const rows = all.map((a) => {
+  const age = (now - a.data.published.getTime()) / 864e5;
+  return { id: a.id, headline: a.data.headline, age: age.toFixed(1), cpm: a.data.cpm, kill: age > 5 && a.data.cpm < 1.5 };
+});
+const kills = rows.filter((r) => r.kill);
+---
+<html><body style="font:14px monospace;padding:2rem">
+  <h1>Audit — {all.length} articles</h1>
+  <h2>{kills.length} to review</h2>
+  <table border="1" cellpadding="6">
+    <tr><th>slug</th><th>age (d)</th><th>cpm</th><th>headline</th></tr>
+    {kills.map((r) => <tr><td>{r.id}</td><td>{r.age}</td><td>{r.cpm}</td><td>{r.headline}</td></tr>)}
+  </table>
+</body></html>

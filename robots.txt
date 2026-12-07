@@ -123,5 +123,9 @@ Disallow: /tools/
 Disallow: /schemas/
 Disallow: /build/
 Disallow: /node_modules/
+User-agent: *
+Allow: /
+Disallow: /search?
+Sitemap: https://pulseamericanews.com/sitemap-index.xml
 Sitemap: https://pulseamericanews.com/sitemap.xml
 Sitemap: https://pulseamericanews.com/sitemap-news.xml

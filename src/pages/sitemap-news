@@ -1,0 +1,31 @@
+import type { APIRoute } from 'astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../config';
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+export const GET: APIRoute = async () => {
+  const cutoff = Date.now() - 48 * 3600 * 1000;
+  const items = (await getCollection('articles'))
+    .filter((a) => a.data.published.getTime() > cutoff)
+    .sort((a, b) => b.data.published.getTime() - a.data.published.getTime())
+    .slice(0, 1000);
+
+  const urls = items
+    .map(
+      (a) => `  <url>
+    <loc>${new URL(`/${a.data.section}/${a.id}/`, SITE.domain)}</loc>
+    <news:news>
+      <news:publication><news:name>${esc(SITE.name)}</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>${a.data.published.toISOString()}</news:publication_date>
+      <news:title>${esc(a.data.headline)}</news:title>
+    </news:news>
+  </url>`
+    )
+    .join('\n');
+
+  return new Response(
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${urls}\n</urlset>`,
+    { headers: { 'Content-Type': 'application/xml; charset=utf-8' } }
+  );
+};
