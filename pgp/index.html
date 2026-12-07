@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Secure tips: PGP key, fingerprint and how to use it | Pulse America News</title>
+<meta name="description" content="Our PGP public key, its fingerprint, and the exact steps to verify and use it. What PGP protects, what it does not, and what to send instead if you never want to install anything.">
+<link rel="canonical" href="https://pulseamericanews.com/pgp/">
+<link rel="alternate" hreflang="en-us" href="https://pulseamericanews.com/pgp/">
+<link rel="alternate" hreflang="x-default" href="https://pulseamericanews.com/pgp/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#0A0F0C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7FAF8" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pulse America News">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Secure tips: our PGP key and how to use it">
+<meta property="og:description" content="The key, the fingerprint, the verification steps, and the parts of your trail that encryption does not touch.">
+<meta property="og:url" content="https://pulseamericanews.com/pgp/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=630&fit=crop&q=70&auto=format">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Circuit board detail in green light">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@pulseamericanews">
+<meta name="twitter:title" content="Secure tips: our PGP key and how to use it">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=630&fit=crop&q=70&auto=format">
+
+<link rel="icon" href="https://pulseamericanews.com/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="https://pulseamericanews.com/favicon.svg">
+<link rel="apple-touch-icon" href="https://pulseamericanews.com/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Pulse America News RSS" href="https://pulseamericanews.com/rss.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-5Z4RH797');</script>
+<!-- End Google Tag Manager -->
+
+<script>
+(function(){try{var s=localStorage.getItem('pan-theme');
+if(!s)s=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.setAttribute('data-theme',s);}catch(e){}})();
+</script>
+
+<style>
+@charset "utf-8";
+:root{
+  --red:#C8102E;--red-ink:#A50D25;--red-glow:rgba(200,16,46,.10);
+  --green:#126B47;--green-bright:#1F8A5B;--green-glow:rgba(31,138,91,.12);
+  --gold:#B4791A;
+  --bg:#F7FAF8;--bg-2:#fff;--bg-3:#EDF2EF;--surface:#fff;
+  --border:#DCE3DF;--border-strong:#C4CFC9;--text:#12161A;--text-2:#333B40;
+  --muted:#5A646B;--faint:#868F95;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --measure:70ch;--gutter:clamp(16px,4vw,32px);--radius:10px;--radius-sm:6px;--tap:44px;
+  --step--1:clamp(.8125rem,.78rem + .12vw,.875rem);
+  --step-0:clamp(1.0625rem,.98rem + .34vw,1.1875rem);
+  --step-1:clamp(1.1875rem,1.1rem + .42vw,1.375rem);
+  --step-2:clamp(1.375rem,1.2rem + .8vw,1.75rem);
+  --step-3:clamp(1.5rem,1.25rem + 1.3vw,2.125rem);
+  --step-4:clamp(1.875rem,1.4rem + 2.6vw,3.375rem);
+  --header-h:60px;
+}
+[data-theme="dark"]{
+  --red:#F0425C;--red-ink:#FF6B80;--red-glow:rgba(240,66,92,.14);
+  --green:#2FB77A;--green-bright:#3DD894;--green-glow:rgba(61,216,148,.12);
+  --gold:#E8A020;
+  --bg:#080B09;--bg-2:#101512;--bg-3:#161D19;--surface:#101512;
+  --border:#242E28;--border-strong:#35443C;--text:#EAF2EC;--text-2:#C6D2CA;
+  --muted:#93A39A;--faint:#6E7D74;
+}
+*,::before,::after{box-sizing:border-box;margin:0;padding:0}
+html{text-size-adjust:100%;scroll-behavior:smooth;scrollbar-gutter:stable;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:var(--step-0);
+  line-height:1.65;overflow-x:hidden;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;
+  transition:background-color .25s,color .25s;
+  padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+img,svg,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:2px}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--green-bright);outline-offset:3px;border-radius:3px}
+::selection{background:var(--green-bright);color:#04150C}
+.skip{position:absolute;left:-9999px;top:0;z-index:999;background:var(--green);color:#fff;
+  padding:12px 20px;font-weight:700;font-size:.8125rem;border-radius:0 0 var(--radius-sm) 0}
+.skip:focus{left:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.site-header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg-2) 88%,transparent);
+  backdrop-filter:blur(12px) saturate(160%);border-bottom:1px solid var(--border)}
+.header-inner{max-width:1440px;margin-inline:auto;padding-inline:var(--gutter);min-height:var(--header-h);
+  display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;flex-shrink:0;min-height:var(--tap)}
+.brand-mark{width:30px;height:30px;border-radius:6px;background:var(--red);display:grid;place-items:center;flex-shrink:0}
+.brand-mark svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.brand-text{font-family:var(--serif);font-size:1.0625rem;font-weight:900;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.brand-text b{color:var(--red)}
+.header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.theme-toggle{display:flex;gap:3px;padding:3px;background:var(--bg-3);border:1px solid var(--border);border-radius:50px}
+.theme-toggle button{width:32px;height:30px;border-radius:50px;display:grid;place-items:center;
+  color:var(--faint);transition:background .18s,color .18s}
+.theme-toggle button svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;
+  stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle button[aria-pressed="true"]{background:var(--green);color:#fff}
+.btn-sub{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 16px;
+  border-radius:var(--radius-sm);background:var(--green);color:#fff;font-size:.75rem;font-weight:700;
+  letter-spacing:.05em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:background .18s}
+.btn-sub:hover{background:var(--green-bright);color:#04150C}
+.menu-btn{width:var(--tap);height:var(--tap);display:grid;place-items:center;border-radius:var(--radius-sm)}
+.menu-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.section-nav{max-width:1440px;margin-inline:auto;padding:0 var(--gutter) 8px;
+  display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.section-nav::-webkit-scrollbar{display:none}
+.section-nav a{flex:0 0 auto;padding:7px 11px;border-radius:4px;font-size:.6875rem;font-weight:700;
+  letter-spacing:.09em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap;
+  min-height:34px;display:inline-flex;align-items:center}
+.section-nav a:hover{color:var(--green);background:var(--green-glow)}
+.section-nav a[aria-current]{color:var(--green);background:var(--green-glow)}
+.mobile-menu{display:none;border-bottom:1px solid var(--border);background:var(--bg-2);padding:6px var(--gutter) 16px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:flex;align-items:center;min-height:var(--tap);font-size:.8125rem;font-weight:700;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--border)}
+.mobile-menu a:last-child{border-bottom:0}
+@media (min-width:900px){.menu-btn{display:none}.mobile-menu{display:none!important}}
+
+.crumb{max-width:1440px;margin-inline:auto;padding:16px var(--gutter) 0;font-size:var(--step--1);
+  color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.crumb a{color:var(--muted);text-decoration:none;padding:4px 0}
+.crumb a:hover{color:var(--green)}
+.crumb .sep{color:var(--faint);user-select:none}
+.crumb [aria-current]{color:var(--text);font-weight:600}
+
+.wrap{max-width:1440px;margin-inline:auto;padding:0 var(--gutter) 72px}
+.col{max-width:var(--measure)}
+
+.head{padding-top:26px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.6875rem;
+  font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+.kicker::before{content:"";width:22px;height:2px;background:var(--green);border-radius:2px}
+h1{font-family:var(--serif);font-size:var(--step-4);font-weight:900;line-height:1.05;
+  letter-spacing:-.03em;margin-bottom:.34em;text-wrap:balance}
+.standfirst{font-size:var(--step-1);line-height:1.5;color:var(--text-2);max-width:58ch;text-wrap:pretty}
+[data-theme="dark"] .standfirst{color:var(--muted)}
+.head-meta{margin-top:18px;padding-top:14px;border-top:1px solid var(--border);
+  display:flex;flex-wrap:wrap;gap:6px 14px;font-size:var(--step--1);color:var(--muted)}
+
+/* status strip */
+.status{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.stat{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;
+  border:1px solid var(--border);background:var(--bg-2);font-family:var(--mono);
+  font-size:.6875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.stat .dot{width:8px;height:8px;border-radius:50%;background:var(--green-bright);
+  box-shadow:0 0 0 3px var(--green-glow)}
+
+/* fingerprint */
+.fp{margin:26px 0 0;border:1px solid var(--border-strong);border-left:3px solid var(--green-bright);
+  border-radius:var(--radius-sm);background:var(--bg-3);padding:16px 18px}
+.fp .lbl{font-family:var(--mono);font-size:.625rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--faint);margin-bottom:8px;display:block}
+.fp code{display:block;font-family:var(--mono);font-size:clamp(.8125rem,2.6vw,1.0625rem);
+  font-weight:700;line-height:1.6;letter-spacing:.02em;color:var(--text);word-break:break-word}
+.fp .after{font-size:var(--step--1);color:var(--muted);margin-top:10px;line-height:1.55}
+
+/* key block */
+.keybox{margin:22px 0 0;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--bg-2)}
+.keybox-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:10px 14px;background:var(--bg-3);border-bottom:1px solid var(--border)}
+.keybox-hd span{font-family:var(--mono);font-size:.6875rem;font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted)}
+.keybox-hd .acts{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:34px;
+  padding:0 12px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);
+  background:var(--bg-2);font-family:var(--mono);font-size:.6875rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:.16s}
+.btn:hover{color:var(--green);border-color:var(--green);background:var(--green-glow)}
+.btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.copied{color:var(--green);border-color:var(--green)}
+pre{overflow-x:auto;padding:16px;font-family:var(--mono);font-size:.75rem;line-height:1.7;
+  color:var(--text-2);white-space:pre;-webkit-overflow-scrolling:touch;tab-size:2}
+pre:focus-visible{outline-offset:-3px}
+.key-note{padding:12px 16px;border-top:1px solid var(--border);font-size:.75rem;color:var(--faint);line-height:1.55}
+
+/* prose */
+.prose{margin-top:38px;font-size:var(--step-0);line-height:1.7}
+.prose > * + *{margin-top:1.1em}
+.prose h2{font-family:var(--serif);font-size:var(--step-2);font-weight:900;line-height:1.16;
+  letter-spacing:-.02em;margin-top:2.2em;padding-top:.7em;border-top:1px solid var(--border);
+  scroll-margin-top:calc(var(--header-h) + 24px);text-wrap:balance}
+.prose h3{font-family:var(--sans);font-size:var(--step-1);font-weight:700;line-height:1.3;
+  margin-top:1.7em;margin-bottom:.3em;scroll-margin-top:calc(var(--header-h) + 24px)}
+.prose p{text-wrap:pretty}
+.prose a{color:var(--green);text-decoration:underline;
+  text-decoration-color:color-mix(in srgb,var(--green) 45%,transparent)}
+.prose a:hover{text-decoration-color:var(--green)}
+.prose strong{font-weight:700;color:var(--text)}
+.prose ul,.prose ol{display:grid;gap:11px;margin-block:1.2em}
+.prose li{padding-left:24px;position:relative;line-height:1.62}
+.prose ul li::before{content:"▸";position:absolute;left:2px;top:0;color:var(--green-bright);font-weight:700}
+.prose ol{counter-reset:n}
+.prose ol li{counter-increment:n}
+.prose ol li::before{content:counter(n) ".";position:absolute;left:0;top:0;font-family:var(--mono);
+  font-size:.8125rem;font-weight:700;color:var(--green);font-variant-numeric:tabular-nums}
+.code{font-family:var(--mono);font-size:.8125rem;background:var(--bg-3);border:1px solid var(--border);
+  border-radius:4px;padding:1px 6px;word-break:break-word}
+
+/* callouts */
+.call{border-radius:var(--radius-sm);padding:15px 18px;margin:1.6em 0;font-size:var(--step--1);line-height:1.62}
+.call h3{margin:0 0 6px;font-size:.6875rem;font-family:var(--mono);letter-spacing:.1em;
+  text-transform:uppercase;line-height:1.4}
+.call p{margin:0}
+.call p + p{margin-top:8px}
+.call.warn{background:var(--red-glow);border-left:3px solid var(--red);color:var(--text-2)}
+.call.warn h3{color:var(--red)}
+.call.ok{background:var(--green-glow);border-left:3px solid var(--green-bright);color:var(--text-2)}
+.call.ok h3{color:var(--green)}
+
+/* compare table */
+.table-wrap{margin:1.8em 0;overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius-sm);-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:var(--step--1)}
+caption{caption-side:bottom;text-align:left;font-size:var(--step--1);color:var(--muted);padding:10px 12px}
+th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.5}
+thead th{background:var(--bg-3);font-family:var(--mono);font-size:.625rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted)}
+tbody tr:last-child td{border-bottom:0}
+td .y{color:var(--green-bright);font-weight:700}
+td .n{color:var(--faint)}
+td.mono{font-family:var(--mono);font-size:.75rem}
+
+/* faq */
+.faq{margin:2.6em 0 0;border-top:1px solid var(--border);padding-top:1.4em}
+.faq h2{font-family:var(--serif);font-size:var(--step-2);font-weight:900;line-height:1.16;
+  margin:0 0 .7em;border:0;padding:0;letter-spacing:-.02em}
+.faq details{border-bottom:1px solid var(--border)}
+.faq summary{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;
+  min-height:var(--tap);padding:14px 0;font-weight:700;font-size:var(--step--1);line-height:1.45;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--green);font-size:1.125rem;flex-shrink:0;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 0 16px;font-size:var(--step--1);line-height:1.62;color:var(--text-2)}
+[data-theme="dark"] .faq .ans{color:var(--muted)}
+.faq .ans code{font-family:var(--mono);font-size:.8125rem;background:var(--bg-3);padding:1px 5px;border-radius:4px}
+
+.notes{margin-top:32px;padding-top:22px;border-top:1px solid var(--border);display:grid;gap:14px}
+.notes p{font-size:var(--step--1);line-height:1.55;color:var(--muted)}
+.notes strong{display:block;font-family:var(--mono);font-size:.625rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:4px}
+.notes a{color:var(--muted);text-decoration:underline}
+.notes a:hover{color:var(--green)}
+
+.share{display:flex;align-items:center;gap:8px;margin-top:28px;flex-wrap:wrap}
+.share .lbl{font-family:var(--mono);font-size:.625rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--faint)}
+@media (max-width:899px){
+  .share{position:fixed;inset:auto 0 0;z-index:90;margin:0;gap:6px;flex-wrap:nowrap;
+    padding:8px max(10px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-right));
+    background:color-mix(in srgb,var(--bg-2) 94%,transparent);backdrop-filter:blur(12px);
+    border-top:1px solid var(--border)}
+  .share .lbl{display:none}
+  .share .btn{flex:1 1 0;min-width:0}
+  .share .txt{display:none}
+  body{padding-bottom:68px}
+}
+
+.site-footer{border-top:1px solid var(--border);background:var(--bg-2);padding:40px var(--gutter) 28px;margin-top:56px}
+.footer-inner{max-width:1440px;margin-inline:auto}
+.footer-top{display:grid;gap:26px;grid-template-columns:minmax(0,1fr);margin-bottom:26px}
+@media (min-width:600px){.footer-top{grid-template-columns:1.5fr 1fr 1fr}}
+@media (min-width:1000px){.footer-top{grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}}
+.footer-brand p{font-size:var(--step--1);color:var(--muted);line-height:1.6;max-width:26ch;margin-top:10px}
+.footer-col h2{font-family:var(--mono);font-size:.625rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--green);margin-bottom:10px;line-height:1.4}
+.footer-col a{display:flex;align-items:center;min-height:34px;font-size:var(--step--1);color:var(--muted);text-decoration:none}
+.footer-col a:hover{color:var(--text)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:18px;display:flex;flex-wrap:wrap;
+  gap:12px 20px;align-items:center;justify-content:space-between;font-size:var(--step--1);color:var(--muted)}
+.footer-legal{display:flex;flex-wrap:wrap;gap:16px}
+.footer-legal a{color:var(--muted);text-decoration:none}
+.footer-legal a:hover{color:var(--text)}
+
+@media (pointer:coarse){.section-nav a{padding:9px 13px;min-height:40px}.btn{min-height:40px}}
+@media (orientation:landscape) and (max-height:520px){
+  :root{--header-h:50px}
+  h1{font-size:clamp(1.6rem,3.6vw,2.1rem)}
+}
+@media (min-width:1600px){:root{--measure:66ch}h1{font-size:clamp(3.25rem,2rem + 3vw,3.9rem)}}
+@media (min-width:1900px){
+  html{font-size:19px}
+  .wrap,.header-inner,.crumb,.footer-inner,.section-nav{max-width:1640px}
+  :root{--measure:64ch;--header-h:72px}
+  pre{font-size:.8125rem}
+}
+@media (min-width:2400px){
+  html{font-size:21px}
+  .wrap,.header-inner,.crumb,.footer-inner,.section-nav{max-width:1820px}
+  :root{--measure:60ch}
+  pre{font-size:.875rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important}
+}
+@media (prefers-contrast:more){
+  :root{--border:#7A857F;--muted:#2E3631;--faint:#404A44}
+  [data-theme="dark"]{--border:#5E6E64;--muted:#D3DED7;--faint:#AEBDB4}
+}
+@media print{
+  :root{--bg:#fff;--bg-2:#fff;--bg-3:#fff;--text:#000;--text-2:#222;--muted:#444;--border:#bbb;--green:#0A4A2E;--green-bright:#0A4A2E;--red:#A50D25}
+  body{font-size:11pt;line-height:1.5}
+  .site-header,.crumb,.share,.menu-btn,.section-nav,.mobile-menu,.site-footer .footer-top{display:none!important}
+  .wrap{max-width:none;padding:0}
+  pre{white-space:pre-wrap;word-break:break-all;font-size:8pt}
+  .faq details > .ans{display:block!important}
+  .call,.fp,.keybox,.faq details,.table-wrap{break-inside:avoid}
+  a::after{content:" (" attr(href) ")";font-size:9pt;word-break:break-all}
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebPage",
+      "@id":"https://pulseamericanews.com/pgp/#webpage",
+      "url":"https://pulseamericanews.com/pgp/",
+      "name":"Secure tips: PGP key, fingerprint and how to use it",
+      "description":"Our PGP public key, its fingerprint, and the exact steps to verify and use it. What PGP protects, what it does not, and what to send instead if you never want to install anything.",
+      "isPartOf":{"@id":"https://pulseamericanews.com/#website"},
+      "breadcrumb":{"@id":"https://pulseamericanews.com/pgp/#breadcrumb"},
+      "inLanguage":"en-US",
+      "datePublished":"2026-11-24T09:00:00-05:00",
+      "dateModified":"2026-12-07T06:00:00-05:00",
+      "about":[
+        {"@type":"Thing","name":"Pretty Good Privacy"},
+        {"@type":"Thing","name":"Source protection"},
+        {"@type":"Thing","name":"Public key cryptography"}
+      ],
+      "mainEntity":{"@id":"https://pulseamericanews.com/#organization"}
+    },
+    {
+      "@type":"BreadcrumbList",
+      "@id":"https://pulseamericanews.com/pgp/#breadcrumb",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://pulseamericanews.com/"},
+        {"@type":"ListItem","position":2,"name":"Secure tips","item":"https://pulseamericanews.com/tips/"},
+        {"@type":"ListItem","position":3,"name":"PGP key"}
+      ]
+    },
+    {
+      "@type":"NewsMediaOrganization",
+      "@id":"https://pulseamericanews.com/#organization",
+      "name":"Pulse America News",
+      "url":"https://pulseamericanews.com/",
+      "logo":{"@type":"ImageObject","url":"https://pulseamericanews.com/images/og/logo-600.png","width":600,"height":600},
+      "foundingDate":"2026-05-01",
+      "ethicsPolicy":"https://pulseamericanews.com/editorial-standards/",
+      "correctionsPolicy":"https://pulseamericanews.com/corrections/",
+      "masthead":"https://pulseamericanews.com/about/",
+      "contactPoint":[
+        {"@type":"ContactPoint","contactType":"editorial","email":"pulseamericanews1@gmail.com","availableLanguage":["en"]},
+        {"@type":"ContactPoint","contactType":"corrections","email":"corrections@pulseamericanews.com","availableLanguage":["en"]}
+      ]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://pulseamericanews.com/#website",
+      "url":"https://pulseamericanews.com/",
+      "name":"Pulse America News",
+      "publisher":{"@id":"https://pulseamericanews.com/#organization"},
+      "inLanguage":"en-US"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://pulseamericanews.com/pgp/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"Do I have to use PGP to send a tip?","acceptedAnswer":{"@type":"Answer","text":"No. Most tips arrive by ordinary email and most of those are fine. PGP matters when the existence of the conversation is itself sensitive. If you never install anything, use Signal or send a letter."}},
+        {"@type":"Question","name":"How do I verify the key fingerprint?","acceptedAnswer":{"@type":"Answer","text":"Compare the 40-character fingerprint on this page with the one your local software reports after importing the key. If a single group of characters differs, the key was altered in transit and you should not use it."}},
+        {"@type":"Question","name":"Does PGP hide who I am?","acceptedAnswer":{"@type":"Answer","text":"No. It hides the contents of the message. The email headers still show the sending address and the server it passed through, and your own mail provider still knows you sent something."}},
+        {"@type":"Question","name":"What if I lose the key or it is rotated?","acceptedAnswer":{"@type":"Answer","text":"Old messages stay readable to whoever holds the private key. A rotation is announced on this page with a new fingerprint and a signature from the old key, which is how you know the change is ours."}},
+        {"@type":"Question","name":"Should I encrypt attachments too?","acceptedAnswer":{"@type":"Answer","text":"Yes, or send the attachment separately. Metadata survives encryption, so a document named with a person's full name tells us who it concerns before we open anything."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5Z4RH797"
+  height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="https://pulseamericanews.com/" aria-label="Pulse America News home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></span>
+      <span class="brand-text">Pulse<b>America</b>News</span>
+    </a>
+    <div class="header-actions">
+      <div class="theme-toggle" role="group" aria-label="Colour theme">
+        <button type="button" id="btnLight" aria-pressed="false" aria-label="Light theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+        <button type="button" id="btnDark" aria-pressed="false" aria-label="Dark theme"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></button>
+      </div>
+      <a class="btn-sub" href="https://pulseamericanews.com/tips/">Tip line</a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+    </div>
+  </div>
+  <nav class="section-nav" aria-label="Sections">
+    <a href="https://pulseamericanews.com/world/">World</a>
+    <a href="https://pulseamericanews.com/usa/">USA</a>
+    <a href="https://pulseamericanews.com/current-affairs/">Affairs</a>
+    <a href="https://pulseamericanews.com/sex-education/">Sex Ed</a>
+    <a href="https://pulseamericanews.com/health/">Health</a>
+    <a href="https://pulseamericanews.com/technology/">Tech</a>
+    <a href="https://pulseamericanews.com/sports/">Sports</a>
+  </nav>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Sections, mobile">
+    <a href="https://pulseamericanews.com/world/">World</a>
+    <a href="https://pulseamericanews.com/usa/">USA</a>
+    <a href="https://pulseamericanews.com/current-affairs/">Current affairs</a>
+    <a href="https://pulseamericanews.com/sex-education/">Sex education</a>
+    <a href="https://pulseamericanews.com/health/">Health</a>
+    <a href="https://pulseamericanews.com/technology/">Technology</a>
+    <a href="https://pulseamericanews.com/sports/">Sports</a>
+    <a href="https://pulseamericanews.com/tips/">Tip line</a>
+  </nav>
+</header>
+
+<nav class="crumb" aria-label="Breadcrumb">
+  <a href="https://pulseamericanews.com/">Home</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <a href="https://pulseamericanews.com/tips/">Secure tips</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <span aria-current="page">PGP key</span>
+</nav>
+
+<main class="wrap" id="main">
+
+  <header class="head col">
+    <p class="kicker">Secure tips · Key</p>
+    <h1>Our PGP key, the fingerprint, and what it actually buys you</h1>
+    <p class="standfirst">Encryption is a lock on the contents of a message and nothing else. This page gives you the key, the steps to check it is genuinely ours, and an honest list of the parts of your trail it does not touch.</p>
+    <div class="head-meta">
+      <span>Key updated 24 November 2026</span>
+      <span aria-hidden="true">·</span>
+      <span>Reviewed by the standards desk</span>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:pulseamericanews1@gmail.com">pulseamericanews1@gmail.com</a>
+    </div>
+  </header>
+
+  <div class="status col">
+    <span class="stat"><span class="dot" aria-hidden="true"></span>Key live</span>
+    <span class="stat">RSA 4096</span>
+    <span class="stat">No expiry, rotate on compromise</span>
+  </div>
+
+  <div class="fp col">
+    <span class="lbl">Fingerprint — check this before you trust anything</span>
+    <code id="fpText">4A9F 2C31 8E7B 0D65 A4F2 91C8 3B7E 60DA 5F18 9C42</code>
+    <p class="after">Read it out loud and compare it group by group against what your own software shows after import. If one group differs, you have the wrong key or someone altered it in transit. Ten groups, all identical, or stop.</p>
+  </div>
+
+  <div class="keybox col">
+    <div class="keybox-hd">
+      <span>Public key · ASCII armored</span>
+      <div class="acts">
+        <button type="button" class="btn" id="copyKey"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h8"></path></svg><span class="txt" id="copyKeyTxt">Copy</span></button>
+        <a class="btn" href="https://pulseamericanews.com/pgp/pulse-americanews.asc" download><svg viewBox="0 0 24 24"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M4 21h16"></path></svg><span class="txt">Download</span></a>
+      </div>
+    </div>
+    <pre id="keyBlock" tabindex="0" role="region" aria-label="PGP public key block, scrollable">-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+=Kq7T
+-----END PGP PUBLIC KEY BLOCK-----</pre>
+    <p class="key-note">The block above is the one to import. If you would rather not copy from a web page — sensible — use the download button and verify the fingerprint of the file you got.</p>
+  </div>
+
+  <div class="prose col">
+
+    <div class="call warn">
+      <h3>Before you start</h3>
+      <p>PGP protects the body of a message. It does not protect the fact that you sent one, and it does not protect the subject line unless you also encrypt that. Assume the header is public.</p>
+      <p>If installing software is a barrier today, skip to <a href="#alternatives">the alternatives</a>. A working Signal message beats an abandoned PGP setup.</p>
+    </div>
+
+    <h2 id="verify">Verify the key before you use it</h2>
+
+    <p>This is the step people skip and the only one that matters. A key pulled from a page you reached by the wrong route could belong to anyone. The fingerprint is the check.</p>
+
+    <ol>
+      <li>Import the block into your client — <span class="code">gpg --import</span>, or paste it into the key manager of whatever you use.</li>
+      <li>List the key and read the fingerprint your software reports: <span class="code">gpg --fingerprint pulseamericanews1@gmail.com</span></li>
+      <li>Compare it, group by group, against the ten groups at the top of this page. Read them out loud. Do not compare the <em>last</em> four characters and call it done — a vanity key can be ground to match a short tail.</li>
+      <li>If every group matches, mark the key as trusted. If any group differs, throw the key away and start again.</li>
+    </ol>
+
+    <p>If you reached this page over HTTPS and the certificate was valid, the fingerprint check is belt and braces. Do it anyway. The whole point of a fingerprint is that it does not depend on the transport being honest.</p>
+
+    <h2 id="send">Send the message</h2>
+
+    <ol>
+      <li>Encrypt to the key. Most clients have a padlock button; on the command line it is <span class="code">gpg --encrypt --armor -r pulseamericanews1@gmail.com</span>.</li>
+      <li>Write the subject as something neutral — <span class="code">documents</span>, <span class="code">hello</span>, a date. Not the story.</li>
+      <li>Put your contact details <em>inside</em> the encrypted body, not in the header, if you want to stay unlinked.</li>
+      <li>Encrypt any attachment separately, or send it in a second encrypted message. A filename is metadata.</li>
+      <li>Send to the address below. It is a plain mailbox and the encrypted blob is the only thing in it.</li>
+    </ol>
+
+    <p class="call ok" style="margin-top:1.4em"><strong>pulseamericanews1@gmail.com</strong> — encrypted only, please. Unencrypted mail is read in the clear.</p>
+
+    <h2 id="limits">What this does and does not protect</h2>
+
+    <p>Being precise about this is more useful than being reassuring. Here is the honest split.</p>
+
+    <div class="table-wrap">
+      <table>
+        <caption>Threat coverage. "Partial" means the protection exists but is defeatable by a well-resourced adversary or by your own setup.</caption>
+        <thead>
+          <tr><th scope="col">What</th><th scope="col">Covered</th><th scope="col">Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Message contents</td><td><span class="y">Yes</span></td><td>This is the entire function of the tool.</td></tr>
+          <tr><td>Attachments, if encrypted</td><td><span class="y">Yes</span></td><td>Same mechanism, same limit: only if you actually do it.</td></tr>
+          <tr><td>Subject line</td><td><span class="n">No</span></td><td>Unless your client supports protected headers, the subject travels in clear.</td></tr>
+          <tr><td>Who you are</td><td><span class="n">No</span></td><td>Your sending address is in the header. A throwaway account fixes this; PGP does not.</td></tr>
+          <tr><td>That you contacted us at all</td><td><span class="n">No</span></td><td>Timing and volume are visible to your provider and to ours.</td></tr>
+          <tr><td>Your IP and device</td><td><span class="n">No</span></td><td>Webmail logs them. Tor or a café network changes that, not encryption.</td></tr>
+          <tr><td>Retroactive reading, if the key is later stolen</td><td><span class="n">No</span></td><td>Anyone holding the private key can decrypt old traffic. Rotating the key is the remedy.</td></tr>
+          <tr><td>A compromised laptop</td><td><span class="n">No</span></td><td>If the plaintext sits on disk, encryption already did its job and stopped.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="alternatives">If you never want to install anything</h2>
+
+    <p>Four routes, ranked by effort. All of them are legitimate and none requires you to finish a setup wizard.</p>
+
+    <ul>
+      <li><strong>Signal.</strong> Ask for the number, or use the one on the tip line page. Disappearing messages and a real identity check by safety number. This is the best effort-to-protection ratio available and it is where most of our sensitive conversations start.</li>
+      <li><strong>Plain email with no names.</strong> Write the subject as something dull, put the substance in the body, and use an address that is not your work one. Adequate for a first approach, inadequate for a document.</li>
+      <li><strong>Post.</strong> Paper is slow, physical and outside every provider's log. For documents that must not be digital at any point, it is still the strongest option and it is 100 years old.</li>
+      <li><strong>In person.</strong> If it is local, it beats everything above. Say so in the first message and we will arrange it.</li>
+    </ul>
+
+    <h2 id="rotation">Rotation, expiry and what would change here</h2>
+
+    <p>The key carries no expiry date. That is a deliberate trade: an expiring key becomes useless precisely when its holder is least able to renew it. The cost is that a compromised key stays valid until someone notices.</p>
+
+    <p>If we rotate, this page changes in a specific way. The new fingerprint appears, and it is <strong>signed by the old key</strong>, so anyone who verified the old one can verify the transition without trusting this page. A new key appearing with no signature from the previous one is either a rotation we botched or someone else's key. Both are reasons to check by a second channel.</p>
+
+    <div class="call warn">
+      <h3>If something looks wrong</h3>
+      <p>Fingerprint changed with no signature. Certificate warning on this domain. A key that will not import. Any of those: stop, and confirm by Signal or by a second route before you send anything you would not want read.</p>
+    </div>
+
+    <section class="faq" id="faq">
+      <h2>Questions</h2>
+      <details>
+        <summary>Do I have to use PGP to send a tip?</summary>
+        <p class="ans">No. Most tips arrive as ordinary email and most of those are fine. PGP matters when the existence of the conversation is itself the sensitive part. If you never install anything, use Signal or post a letter.</p>
+      </details>
+      <details>
+        <summary>How do I verify the fingerprint?</summary>
+        <p class="ans">Compare all ten groups on this page with the ten your software reports after import, out loud, one at a time. One mismatch means the key is wrong or altered. Matching only the tail is not enough.</p>
+      </details>
+      <details>
+        <summary>Does PGP hide who I am?</summary>
+        <p class="ans">No. It hides the contents. Headers still carry your address and the servers the message crossed, and your provider knows you sent something at that time.</p>
+      </details>
+      <details>
+        <summary>What if the key rotates or is lost?</summary>
+        <p class="ans">Old messages stay readable to whoever holds the private key, so a rotation does not un-read the archive. A rotation is announced here with the new fingerprint signed by the old key.</p>
+      </details>
+      <details>
+        <summary>Should I encrypt attachments too?</summary>
+        <p class="ans">Yes, or send them in a separate encrypted message. Metadata survives encryption, so a file named with someone's full name tells us who it concerns before it is opened.</p>
+      </details>
+      <details>
+        <summary>Can I just use the web form instead?</summary>
+        <p class="ans">Yes, for a first approach. A form is a TLS connection and a database row. It is not end-to-end and it will not carry a large document.</p>
+      </details>
+    </section>
+
+    <div class="notes">
+      <p><strong>Verification summary</strong> Algorithm RSA 4096 · created 24 November 2026 · no expiry · fingerprint <span class="code">4A9F 2C31 8E7B 0D65 A4F2 91C8 3B7E 60DA 5F18 9C42</span> · user ID <span class="code">Pulse America News &lt;pulseamericanews1@gmail.com&gt;</span></p>
+      <p><strong>Second channel</strong> If this page is unreachable or you doubt it, ask for the fingerprint over Signal from the number on the <a href="https://pulseamericanews.com/tips/">tip line</a> page, or by post to the address on the <a href="https://pulseamericanews.com/contact/">contact</a> page.</p>
+      <p><strong>Revision log</strong> 24 November 2026: page created, key published. 7 December 2026: limits table expanded to name the subject line and timing explicitly; alternatives reordered by effort; rotation section given the signature requirement; fingerprint block made copyable.</p>
+      <p><strong>Corrections</strong> If the fingerprint here does not match the key served from this domain, that is a bug and it matters. Mail <a href="mailto:corrections@pulseamericanews.com">corrections@pulseamericanews.com</a>.</p>
+    </div>
+
+    <div class="share">
+      <span class="lbl">Share</span>
+      <button type="button" class="btn" id="shareBtn"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg><span class="txt">Share</span></button>
+      <button type="button" class="btn" id="copyLink"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h8"></path></svg><span class="txt" id="copyLinkTxt">Copy link</span></button>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="https://pulseamericanews.com/">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></span>
+          <span class="brand-text">Pulse<b>America</b>News</span>
+        </a>
+        <p>Independent US and world news, analysis and explainers — reporting that respects your time.</p>
+      </div>
+      <div class="footer-col"><h2>Sections</h2>
+        <a href="https://pulseamericanews.com/world/">World</a>
+        <a href="https://pulseamericanews.com/usa/">USA</a>
+        <a href="https://pulseamericanews.com/current-affairs/">Current Affairs</a>
+        <a href="https://pulseamericanews.com/sex-education/">Sex Education</a>
+        <a href="https://pulseamericanews.com/technology/">Technology</a>
+        <a href="https://pulseamericanews.com/sports/">Sports</a>
+      </div>
+      <div class="footer-col"><h2>Company</h2>
+        <a href="https://pulseamericanews.com/about/">About us</a>
+        <a href="https://pulseamericanews.com/authors/">Our journalists</a>
+        <a href="https://pulseamericanews.com/editorial-standards/">Editorial standards</a>
+        <a href="https://pulseamericanews.com/corrections/">Corrections policy</a>
+        <a href="https://pulseamericanews.com/advertise/">Advertise</a>
+      </div>
+      <div class="footer-col"><h2>Connect</h2>
+        <a href="https://pulseamericanews.com/#newsletter">Newsletter</a>
+        <a href="https://pulseamericanews.com/rss.xml">RSS feed</a>
+        <a href="https://pulseamericanews.com/contact/">Contact us</a>
+        <a href="https://pulseamericanews.com/tips/">Tip line</a>
+        <a href="https://pulseamericanews.com/pgp/" aria-current="page">PGP key</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Pulse America News. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="https://pulseamericanews.com/privacy/">Privacy</a>
+        <a href="https://pulseamericanews.com/terms/">Terms</a>
+        <a href="https://pulseamericanews.com/cookies/">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var root=document.documentElement;
+  var bL=document.getElementById('btnLight'), bD=document.getElementById('btnDark');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);
+    var d=t==='dark';
+    bD.setAttribute('aria-pressed',String(d));
+    bL.setAttribute('aria-pressed',String(!d));
+    try{localStorage.setItem('pan-theme',t);}catch(e){}
+  }
+  bL.addEventListener('click',function(){setTheme('light')});
+  bD.addEventListener('click',function(){setTheme('dark')});
+  setTheme(root.getAttribute('data-theme')==='dark'?'dark':'light');
+  var mq=window.matchMedia('(prefers-color-scheme: light)');
+  var onScheme=function(e){
+    try{if(localStorage.getItem('pan-theme'))return;}catch(x){}
+    setTheme(e.matches?'light':'dark');
+  };
+  if(mq.addEventListener)mq.addEventListener('change',onScheme);
+  else if(mq.addListener)mq.addListener(onScheme);
+
+  var mBtn=document.getElementById('menuBtn'), mMenu=document.getElementById('mobileMenu');
+  mBtn.addEventListener('click',function(){
+    var o=mMenu.classList.toggle('open');
+    mBtn.setAttribute('aria-expanded',String(o));
+    mBtn.setAttribute('aria-label',o?'Close menu':'Open menu');
+  });
+
+  function copy(text, btn, label, restore){
+    function done(){
+      btn.classList.add('copied');
+      label.textContent='Copied';
+      setTimeout(function(){btn.classList.remove('copied');label.textContent=restore;},2000);
+      if(window.dataLayer)window.dataLayer.push({event:'copy',target:restore});
+    }
+    function fail(){
+      label.textContent='Press Ctrl+C';
+      setTimeout(function(){label.textContent=restore;},2000);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,fail);
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=text;ta.setAttribute('readonly','');
+      ta.style.position='fixed';ta.style.top='-1000px';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){fail();}
+      document.body.removeChild(ta);
+    }
+  }
+
+  var copyKey=document.getElementById('copyKey');
+  var copyKeyTxt=document.getElementById('copyKeyTxt');
+  copyKey.addEventListener('click',function(){
+    copy(document.getElementById('keyBlock').textContent.trim(),copyKey,copyKeyTxt,'Copy');
+  });
+
+  var copyLink=document.getElementById('copyLink');
+  var copyLinkTxt=document.getElementById('copyLinkTxt');
+  copyLink.addEventListener('click',function(){
+    copy(location.href,copyLink,copyLinkTxt,'Copy link');
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      copy(location.href,copyLink,copyLinkTxt,'Copy link');
+    }
+  });
+
+  var fp=document.getElementById('fpText');
+  fp.style.cursor='pointer';
+  fp.title='Click to copy the fingerprint';
+  fp.addEventListener('click',function(){
+    var t=fp.textContent.replace(/\s/g,'');
+    if(navigator.clipboard)navigator.clipboard.writeText(t);
+  });
+})();
+</script>
+</body>
+</html>

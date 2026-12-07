@@ -1,136 +1,818 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-US" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
-<title>Current Affairs — Pulse America News</title>
-<meta name="description" content="Current affairs reporting on the Fed, the courts and the legislation moving through Congress, with the primary documents behind each story, linked.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5Z4RH797');</script>
+<!-- End Google Tag Manager -->
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+  gtag('js', new Date());
+  window.grantAnalyticsConsent = function(){
+    gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+  };
+</script>
+
+<title>Current Affairs: the paperwork that reaches your bill | Pulse America News</title>
+<meta name="description" content="Dockets, tariffs, thresholds, agency rules and the court orders behind them. What the current-affairs desk is tracking, what has a date on it, and how we report the machinery rather than the press conference.">
+<meta name="keywords" content="current affairs, US policy explainers, regulatory dockets, utility tariffs, court rulings, agency rules, public records">
 <link rel="canonical" href="https://pulseamericanews.com/current-affairs/">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="alternate" hreflang="en-us" href="https://pulseamericanews.com/current-affairs/">
+<link rel="alternate" hreflang="x-default" href="https://pulseamericanews.com/current-affairs/">
+<link rel="author" href="https://pulseamericanews.com/authors/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot-news" content="index, follow">
+
+<meta property="og:locale" content="en_US">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pulse America News">
-<meta property="og:title" content="Current Affairs — Pulse America News">
 <meta property="og:url" content="https://pulseamericanews.com/current-affairs/">
-<meta property="og:image" content="https://pulseamericanews.com/images/og-default.jpg">
-<link rel="icon" href="/favicon.ico">
-<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="Current Affairs: the paperwork that reaches your bill">
+<meta property="og:description" content="Dockets, tariffs, thresholds and the court orders behind them. What the desk is tracking, and what has a date on it.">
+<meta property="og:image" content="https://pulseamericanews.com/images/site/current-affairs-og-1200x630.png">
+<meta property="og:image:secure_url" content="https://pulseamericanews.com/images/site/current-affairs-og-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A stack of stapled regulatory filings on a desk under a work lamp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@pulseamericanews">
+<meta name="twitter:title" content="Current Affairs: the paperwork that reaches your bill">
+<meta name="twitter:description" content="What the desk is tracking, and what has a date on it.">
+<meta name="twitter:image" content="https://pulseamericanews.com/images/site/current-affairs-og-1200x630.png">
+
+<link rel="icon" href="https://pulseamericanews.com/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="https://pulseamericanews.com/favicon.svg">
+<link rel="apple-touch-icon" href="https://pulseamericanews.com/apple-touch-icon.png">
+<link rel="manifest" href="https://pulseamericanews.com/site.webmanifest">
+<meta name="theme-color" content="#C8102E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap">
+<link rel="alternate" type="application/rss+xml" title="Pulse America News RSS" href="https://pulseamericanews.com/rss.xml">
+<link rel="preload" as="image" href="https://pulseamericanews.com/images/site/current-affairs-hero-1600.png" fetchpriority="high">
+
+<script>
+(function(){try{var t=localStorage.getItem('pan-theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+
+<style>
+/* ============================================================
+   pulseamericanews.com — section hub template (self-contained)
+   ============================================================ */
+*,::before,::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#C8102E;--red-dark:#8B0A1E;--gold:#E8A020;
+  --bg:#0A0A0F;--bg2:#12121A;--bg3:#1C1C28;--border:#2A2A38;
+  --text:#F0EEE8;--muted:#9896A4;--card-bg:#12121A;--input-bg:#0A0A0F;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --shell:1280px;--measure:44rem;--radius:8px;--tap:44px;
+  --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);--safe-b:env(safe-area-inset-bottom,0px);
+}
+[data-theme="light"]{--bg:#F5F4F0;--bg2:#FFFFFF;--bg3:#ECEAE4;--border:#D8D6CE;--text:#1A1A22;--muted:#5E5C6B;--card-bg:#FFFFFF;--input-bg:#F5F4F0}
+html{scroll-behavior:smooth;text-size-adjust:100%;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:1rem;line-height:1.6;overflow-x:hidden;transition:background .3s,color .3s;-webkit-font-smoothing:antialiased;padding-left:var(--safe-l);padding-right:var(--safe-r)}
+img,picture,video,svg{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--red);color:#fff;padding:12px 18px;z-index:999;font-weight:700;font-size:.8125rem}
+.skip:focus{left:8px;top:8px}
+@media (prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+
+.ticker-wrap{background:var(--red);overflow:hidden;position:relative;display:flex;align-items:center;padding:7px 0}
+.ticker-label{background:var(--bg);color:var(--text);font-size:.625rem;font-weight:700;letter-spacing:2px;padding:3px 10px;margin:0 14px 0 12px;text-transform:uppercase;flex-shrink:0}
+.ticker-view{overflow:hidden;flex:1}
+.ticker-track{display:flex;animation:tick 60s linear infinite;white-space:nowrap;width:max-content}
+.ticker-track:hover,.ticker-track.paused{animation-play-state:paused}
+.ticker-item{font-size:.75rem;font-weight:600;padding:0 36px;color:#fff}
+.ticker-item::before{content:"\25CF";margin-right:8px;opacity:.6}
+.ticker-pause{background:rgba(0,0,0,.22);border:0;color:#fff;width:26px;height:22px;margin-left:12px;margin-right:12px;border-radius:3px;cursor:pointer;font-size:.625rem;flex-shrink:0}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+nav.site{background:var(--bg2);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav-inner{max-width:var(--shell);margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;flex-shrink:0}
+.logo-box{width:34px;height:34px;background:var(--red);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-box svg{width:18px;height:18px}
+.logo-text{font-family:var(--serif);font-size:1.125rem;font-weight:900;letter-spacing:-.5px;white-space:nowrap}
+.logo-text b{color:var(--red)}
+.nav-cats{display:none;gap:2px;flex-wrap:wrap}
+.nav-cats a{color:var(--muted);font-size:.75rem;font-weight:700;text-decoration:none;padding:6px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.7px;white-space:nowrap}
+.nav-cats a:hover,.nav-cats a[aria-current="page"]{color:var(--red);background:rgba(200,16,46,.08)}
+.nav-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.theme-toggle{background:var(--bg3);border:1px solid var(--border);border-radius:50px;padding:4px;display:flex;gap:3px}
+.theme-btn{width:30px;height:28px;border-radius:46px;border:0;cursor:pointer;font-size:.8125rem;display:flex;align-items:center;justify-content:center;background:transparent}
+.theme-btn.active{background:var(--red);color:#fff}
+.theme-btn:not(.active){color:var(--muted)}
+.btn-sub{background:var(--red);color:#fff;border:0;padding:8px 16px;border-radius:4px;font-size:.75rem;font-weight:700;cursor:pointer;letter-spacing:.5px;text-decoration:none;display:none}
+.hamburger{display:block;background:none;border:0;cursor:pointer;padding:8px;margin:-8px -8px -8px 0}
+.hamburger svg{width:22px;height:22px}
+.mobile-menu{display:none;background:var(--bg2);border-bottom:1px solid var(--border);padding:10px 16px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;color:var(--muted);font-size:.8125rem;font-weight:700;text-decoration:none;padding:13px 0;border-bottom:1px solid var(--border);text-transform:uppercase;letter-spacing:.7px}
+.mobile-menu a:last-child{border-bottom:0}
+.mobile-menu a[aria-current="page"]{color:var(--red)}
+
+.datebar{max-width:var(--shell);margin:0 auto;padding:10px 16px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:var(--bg2);border-bottom:1px solid var(--border)}
+.datebar span{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.8px}
+
+main{display:block}
+.wrap{max-width:var(--shell);margin:0 auto;padding:0 16px}
+.crumb{font-size:.75rem;color:var(--muted);padding:14px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.crumb a{color:var(--muted);text-decoration:none}
+.crumb a:hover{color:var(--red)}
+.crumb span[aria-current]{color:var(--text)}
+
+.sec-head{padding:20px 0 0;max-width:var(--measure)}
+.kicker{display:inline-block;background:var(--red);color:#fff;font-size:.625rem;font-weight:700;letter-spacing:1.5px;padding:3px 9px;border-radius:3px;margin-bottom:12px;text-transform:uppercase}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(1.7rem,5.6vw,2.9rem);line-height:1.1;letter-spacing:-.5px;margin-bottom:14px;text-wrap:balance}
+.dek{font-size:clamp(1rem,2.6vw,1.15rem);line-height:1.55;color:var(--muted);margin-bottom:18px;border-left:3px solid var(--red);padding-left:14px}
+.deskl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:.8125rem;color:var(--muted);padding:13px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.deskl a{color:var(--text);font-weight:700;text-decoration:none}
+.deskl a:hover{color:var(--red)}
+.deskl .dot{width:3px;height:3px;border-radius:50%;background:var(--muted)}
+
+.hero-fig{margin:22px 0 0}
+.hero-fig img{width:100%;border-radius:var(--radius);object-fit:cover;background:var(--bg3);aspect-ratio:16/9}
+.hero-fig figcaption{font-size:.75rem;color:var(--muted);padding-top:8px;line-height:1.5}
+.hero-fig figcaption b{color:var(--text);font-weight:600}
+
+.intro{max-width:var(--measure);padding:24px 0 0}
+.intro>*+*{margin-top:1.05em}
+.intro p{font-size:1.0625rem;line-height:1.72;text-wrap:pretty}
+.intro p:first-child{font-size:1.125rem}
+.intro strong{font-weight:700}
+.intro a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:2px}
+
+h2.blk{font-family:var(--serif);font-weight:900;font-size:clamp(1.3rem,3.8vw,1.75rem);line-height:1.2;margin-top:2.2em;display:flex;gap:10px;align-items:baseline;text-wrap:balance;max-width:var(--measure)}
+h2.blk::before{content:"";flex-shrink:0;width:4px;height:.95em;background:var(--red);border-radius:2px;transform:translateY(.06em)}
+p.blknote{font-size:.9375rem;color:var(--muted);max-width:var(--measure);margin-top:.6em;line-height:1.6}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:1.2em 0 0;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.fbtn{background:var(--bg3);border:1px solid var(--border);border-radius:50px;min-height:40px;padding:0 16px;font-size:.8125rem;font-weight:700;cursor:pointer;letter-spacing:.4px}
+.fbtn:hover{border-color:var(--red);color:var(--red)}
+.fbtn[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+
+.cards{display:grid;gap:20px;margin-top:22px;grid-template-columns:1fr}
+.card{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);overflow:hidden;text-decoration:none;transition:border-color .2s}
+.card:hover{border-color:var(--red)}
+.card[hidden]{display:none}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--bg3)}
+.card .cbody{padding:14px 15px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card .ccat{font-size:.625rem;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--gold)}
+.card .ctitle{font-family:var(--serif);font-weight:700;font-size:1.0625rem;line-height:1.3}
+.card:hover .ctitle{color:var(--red)}
+.card .cdek{font-size:.8125rem;color:var(--muted);line-height:1.5}
+.card .cmeta{margin-top:auto;padding-top:8px;font-size:.6875rem;color:var(--muted);letter-spacing:.4px;text-transform:uppercase}
+
+.cal{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-top:1.4em;background:var(--card-bg)}
+.cal li{list-style:none;display:grid;grid-template-columns:5.2rem 1fr;gap:12px;padding:13px 15px;border-bottom:1px solid var(--border);align-items:start}
+.cal li:last-child{border-bottom:0}
+.cal .d{font-family:var(--serif);font-weight:900;font-size:1rem;color:var(--red);line-height:1.25}
+.cal .d small{display:block;font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.cal .t{font-size:.9375rem;line-height:1.5}
+.cal .t b{font-weight:700}
+.cal .t span{display:block;font-size:.75rem;color:var(--muted);margin-top:3px}
+.cal a{color:var(--red)}
+
+.callout{border-left:3px solid var(--gold);background:var(--bg2);border-radius:0 var(--radius) var(--radius) 0;padding:16px 18px;margin-top:1.6em;max-width:var(--measure)}
+.callout h2{font-family:var(--serif);font-size:1.1rem;margin-bottom:8px}
+.callout p{font-size:.9375rem;line-height:1.6}
+.callout p+p{margin-top:.8em}
+
+.know{background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;font-size:.875rem;line-height:1.6;margin-top:1.6em;max-width:var(--measure)}
+.know h2{font-family:var(--sans);font-size:.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted);margin:0 0 8px}
+.know a{color:var(--red)}
+
+.nl-box{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:0;text-align:center;margin:34px 0 0;overflow:hidden}
+.nl-img{width:100%;aspect-ratio:4/5;object-fit:cover;max-height:26rem}
+.nl-body{padding:22px 18px}
+.nl-box h2{font-family:var(--serif);font-size:1.35rem;margin-bottom:6px}
+.nl-box p{color:var(--muted);font-size:.875rem;margin-bottom:18px}
+.nl-form{display:flex;flex-direction:column;gap:9px;max-width:26rem;margin:0 auto}
+.nl-form input{flex:1;min-height:var(--tap);background:var(--input-bg);border:1px solid var(--border);color:var(--text);padding:11px 14px;border-radius:4px;font-size:1rem}
+.nl-form input:focus{border-color:var(--red);outline:none}
+.nl-form button{min-height:var(--tap);background:var(--red);color:#fff;border:0;padding:11px 18px;border-radius:4px;font-size:.9375rem;font-weight:700;cursor:pointer}
+.nl-note{font-size:.6875rem;color:var(--muted);margin-top:10px}
+
+footer{background:var(--bg2);border-top:1px solid var(--border);margin-top:48px;padding:32px 16px calc(18px + var(--safe-b))}
+.footer-inner{max-width:var(--shell);margin:0 auto}
+.footer-top{display:grid;grid-template-columns:1fr;gap:26px;margin-bottom:26px}
+.footer-brand-desc{font-size:.8125rem;color:var(--muted);margin-top:9px;line-height:1.6;max-width:24rem}
+.footer-col h4{font-size:.625rem;font-weight:700;letter-spacing:1.5px;color:var(--red);text-transform:uppercase;margin-bottom:12px}
+.footer-col a{display:block;color:var(--muted);font-size:.8125rem;text-decoration:none;margin-bottom:9px}
+.footer-col a:hover{color:var(--text)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:18px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.footer-bottom p{font-size:.75rem;color:var(--muted)}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.footer-links a{font-size:.75rem;color:var(--muted);text-decoration:none}
+.social-links{display:flex;gap:8px}
+.soc-link{width:var(--tap);height:var(--tap);background:var(--bg3);border:1px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;font-size:.6875rem;font-weight:700}
+.soc-link:hover{color:var(--text);border-color:var(--red)}
+
+.consent{position:fixed;left:12px;right:12px;bottom:calc(12px + var(--safe-b));z-index:300;background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;box-shadow:0 12px 40px rgba(0,0,0,.5);display:none;gap:12px;align-items:center;flex-wrap:wrap}
+.consent.show{display:flex}
+.consent p{font-size:.75rem;color:var(--muted);flex:1;min-width:12rem;line-height:1.5}
+.consent a{color:var(--red)}
+.consent button{border:1px solid var(--border);background:var(--bg3);border-radius:4px;padding:9px 14px;font-size:.75rem;font-weight:700;cursor:pointer;min-height:36px}
+.consent button.pri{background:var(--red);border-color:var(--red);color:#fff}
+
+@media (max-width:379px){
+  .intro p{font-size:1rem}
+  .logo-text{font-size:1rem}
+  .ticker-label{display:none}
+  .cal li{grid-template-columns:4.4rem 1fr;gap:10px}
+}
+@media (min-width:480px){
+  .nl-form{flex-direction:row}
+  .nl-form button{flex-shrink:0}
+  .footer-bottom{flex-direction:row;justify-content:space-between;align-items:center}
+  .consent{left:16px;right:auto;max-width:26rem}
+}
+@media (min-width:560px){
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media (min-width:640px){
+  .wrap,.nav-inner,.datebar,footer{padding-left:24px;padding-right:24px}
+  .datebar{flex-direction:row;justify-content:space-between;align-items:center}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .hero-fig{margin-top:26px}
+  .nl-img{aspect-ratio:16/9}
+}
+@media (min-width:768px){
+  body{font-size:1.0625rem}
+  .intro p{font-size:1.125rem}
+  .callout,.know{padding:20px 22px}
+  .nl-body{padding:28px}
+  .footer-top{grid-template-columns:1.4fr 1fr 1fr}
+  h1{font-size:clamp(1.9rem,4.4vw,2.9rem)}
+}
+@media (min-width:900px){
+  .nav-cats{display:flex}
+  .hamburger{display:none}
+  .mobile-menu{display:none!important}
+  .btn-sub{display:inline-block}
+  .cards{grid-template-columns:repeat(3,1fr);gap:24px}
+}
+@media (min-width:1024px){
+  .wrap,.nav-inner,.datebar,footer{padding-left:32px;padding-right:32px}
+  .footer-top{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+  .intro p{font-size:1.1875rem}
+  .hero-fig img{aspect-ratio:21/9}
+}
+@media (min-width:1200px){
+  h1{font-size:3.1rem}
+  .cards{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:1600px){
+  :root{--shell:1480px;--measure:48rem}
+  body{font-size:1.1875rem;line-height:1.7}
+  .intro p{font-size:1.375rem;line-height:1.75}
+  h1{font-size:3.5rem}
+  .dek{font-size:1.375rem}
+  .deskl,.crumb,.hero-fig figcaption{font-size:1rem}
+  .ticker-item{font-size:1rem;padding:0 48px}
+  .nav-inner{height:76px}
+  .logo-text{font-size:1.5rem}
+  .nav-cats a{font-size:.9375rem;padding:9px 14px}
+  .card .ctitle{font-size:1.1875rem}
+  .card .cdek{font-size:.9375rem}
+  .cal .t{font-size:1.0625rem}
+  .share a,.soc-link{min-width:56px;min-height:56px}
+  :focus-visible{outline:4px solid var(--red);outline-offset:5px}
+  .wrap,.nav-inner,.datebar,footer{padding-left:3vw;padding-right:3vw}
+}
+@media (min-width:2400px){
+  :root{--shell:1800px;--measure:54rem}
+  body{font-size:1.375rem}
+  .intro p{font-size:1.625rem}
+  h1{font-size:4.2rem}
+  .dek{font-size:1.625rem}
+  .cards{grid-template-columns:repeat(4,1fr);gap:32px}
+  .ticker-item{font-size:1.125rem}
+}
+@media (pointer:coarse){a,button{-webkit-tap-highlight-color:rgba(200,16,46,.2)}.fbtn{min-height:44px}}
+@media (hover:none){.card .ctitle{text-decoration:underline 1px;text-underline-offset:3px}}
+@media (prefers-contrast:more){:root{--muted:#C9C7D2;--border:#4A4A5E}[data-theme="light"]{--muted:#3A3844;--border:#9E9C94}}
+@media print{
+  .ticker-wrap,nav.site,.datebar,.filters,footer,.nl-box,.consent{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  a{color:#000;text-decoration:underline}
+  .cards{grid-template-columns:1fr 1fr}
+  .card{break-inside:avoid;border-color:#999}
+  .hero-fig img{max-height:3in}
+}
+</style>
+
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@context": "https://schema.org",
-   "@type": "CollectionPage",
-   "url": "https://pulseamericanews.com/current-affairs/",
-   "name": "Current Affairs",
-   "inLanguage": "en",
-   "publisher": {
-    "@type": "NewsMediaOrganization",
-    "name": "Pulse America News",
-    "url": "https://pulseamericanews.com/"
-   },
-   "headline": "Current Affairs"
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://pulseamericanews.com/#website",
-   "url": "https://pulseamericanews.com/",
-   "name": "Pulse America News",
-   "publisher": {
-    "@id": "https://pulseamericanews.com/#organization"
-   },
-   "inLanguage": "en-US"
-  },
-  {
-   "@type": "NewsMediaOrganization",
-   "@id": "https://pulseamericanews.com/#organization",
-   "name": "Pulse America News",
-   "url": "https://pulseamericanews.com/",
-   "logo": {
-    "@type": "ImageObject",
-    "url": "https://pulseamericanews.com/images/og/logo-600.png",
-    "width": 600,
-    "height": 600
-   },
-   "email": "corrections@pulseamericanews.com",
-   "correctionsPolicy": "https://pulseamericanews.com/corrections/",
-   "ethicsPolicy": "https://pulseamericanews.com/editorial-standards/"
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://pulseamericanews.com/current-affairs/#crumb",
-   "itemListElement": [
+  "@context":"https://schema.org",
+  "@graph":[
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://pulseamericanews.com/"
+      "@type":"CollectionPage",
+      "@id":"https://pulseamericanews.com/current-affairs/#webpage",
+      "url":"https://pulseamericanews.com/current-affairs/",
+      "name":"Current Affairs — Pulse America News",
+      "description":"Dockets, tariffs, thresholds, agency rules and the court orders behind them. The current-affairs desk reports the machinery, not the press conference.",
+      "isPartOf":{"@id":"https://pulseamericanews.com/#website"},
+      "inLanguage":"en-US",
+      "dateModified":"2026-12-07T12:15:00-05:00",
+      "breadcrumb":{"@id":"https://pulseamericanews.com/current-affairs/#breadcrumb"},
+      "about":{"@id":"https://pulseamericanews.com/#organization"},
+      "mainEntity":{"@id":"https://pulseamericanews.com/current-affairs/#list"}
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Current Affairs",
-     "item": "https://pulseamericanews.com/current-affairs/"
+      "@type":"BreadcrumbList",
+      "@id":"https://pulseamericanews.com/current-affairs/#breadcrumb",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://pulseamericanews.com/"},
+        {"@type":"ListItem","position":2,"name":"Current Affairs","item":"https://pulseamericanews.com/current-affairs/"}
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Current Affairs",
-     "item": "https://pulseamericanews.com/current-affairs/"
+      "@type":"ItemList",
+      "@id":"https://pulseamericanews.com/current-affairs/#list",
+      "name":"Current affairs reporting",
+      "itemListOrder":"Descending",
+      "numberOfItems":8,
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"url":"https://pulseamericanews.com/usa/supreme-court-immunity-ruling.html","name":"The immunity ruling is closing the courthouse on everyone else"},
+        {"@type":"ListItem","position":2,"url":"https://pulseamericanews.com/world/water-wars-global-crisis/","name":"More water treaties are being suspended than signed"},
+        {"@type":"ListItem","position":3,"url":"https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html","name":"The Colorado River cuts start January 1. The deal isn't signed"},
+        {"@type":"ListItem","position":4,"url":"https://pulseamericanews.com/usa/data-center-electric-bill-who-pays.html","name":"Who pays for data center electricity?"},
+        {"@type":"ListItem","position":5,"url":"https://pulseamericanews.com/usa/water-refugees-drought-home-prices.html","name":"Water refugees: where drought is moving American home prices"},
+        {"@type":"ListItem","position":6,"url":"https://pulseamericanews.com/usa/naresh-bhatt-guilty-verdict.html","name":"Jury convicts Naresh Bhatt on all three counts"},
+        {"@type":"ListItem","position":7,"url":"https://pulseamericanews.com/south-korea-japan-defense-pact/","name":"Every measure from the 2019 rupture has been reversed. The exception can be killed in 90 days"},
+        {"@type":"ListItem","position":8,"url":"https://pulseamericanews.com/usa/data-center-threshold-calculator.html","name":"The data center threshold calculator"}
+      ]
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://pulseamericanews.com/#organization",
+      "name":"Pulse America News",
+      "url":"https://pulseamericanews.com/",
+      "email":"tips@pulseamericanews.com",
+      "ethicsPolicy":"https://pulseamericanews.com/editorial-standards/",
+      "correctionsPolicy":"https://pulseamericanews.com/corrections/"
     }
-   ]
-  }
- ]
+  ]
 }
 </script>
 </head>
+
 <body>
-<header id="site-header"></header>
-<main id="main">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5Z4RH797" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="ticker-wrap">
+  <span class="ticker-label">Watching</span>
+  <div class="ticker-view">
+    <div class="ticker-track" id="ticker">
+      <span class="ticker-item">Colorado River cuts take effect 1 January; the successor deal is unsigned</span>
+      <span class="ticker-item">Three cert petitions on officer immunity due 23 January</span>
+      <span class="ticker-item">Nine state legislatures open in the first two weeks of January</span>
+      <span class="ticker-item">Large-load tariff dockets live in six states</span>
+      <span class="ticker-item">Colorado River cuts take effect 1 January; the successor deal is unsigned</span>
+      <span class="ticker-item">Three cert petitions on officer immunity due 23 January</span>
+      <span class="ticker-item">Nine state legislatures open in the first two weeks of January</span>
+      <span class="ticker-item">Large-load tariff dockets live in six states</span>
+    </div>
+  </div>
+  <button class="ticker-pause" id="tickerPause" aria-label="Pause the watchlist ticker">&#10074;&#10074;</button>
+</div>
+
+<header>
 <nav class="site" aria-label="Sections">
-  <a href="/world/">World</a>
-  <a href="/usa/">USA</a>
-  <a href="/current-affairs/">Affairs</a>
-  <a href="/sex-education/">Sex Ed</a>
-  <a href="/health/">Health</a>
-  <a href="/technology/">Tech</a>
-  <a href="/sports/">Sports</a>
+  <div class="nav-inner">
+    <a class="logo" href="https://pulseamericanews.com/" aria-label="Pulse America News home">
+      <span class="logo-box" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+      </span>
+      <span class="logo-text">Pulse<b>America</b>News</span>
+    </a>
+    <div class="nav-cats">
+      <a href="https://pulseamericanews.com/world/">World</a>
+      <a href="https://pulseamericanews.com/usa/">USA</a>
+      <a href="https://pulseamericanews.com/current-affairs/" aria-current="page">Affairs</a>
+      <a href="https://pulseamericanews.com/sex-education/">Sex Ed</a>
+      <a href="https://pulseamericanews.com/health/">Health</a>
+      <a href="https://pulseamericanews.com/technology/">Tech</a>
+      <a href="https://pulseamericanews.com/sports/">Sports</a>
+    </div>
+    <div class="nav-right">
+      <div class="theme-toggle" role="group" aria-label="Colour theme">
+        <button type="button" class="theme-btn" id="btnLight" aria-pressed="false" aria-label="Light theme">&#9788;</button>
+        <button type="button" class="theme-btn active" id="btnDark" aria-pressed="true" aria-label="Dark theme">&#9790;</button>
+      </div>
+      <a class="btn-sub" href="#newsletter">Subscribe</a>
+      <button type="button" class="hamburger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="https://pulseamericanews.com/world/">World</a>
+    <a href="https://pulseamericanews.com/usa/">USA</a>
+    <a href="https://pulseamericanews.com/current-affairs/" aria-current="page">Affairs</a>
+    <a href="https://pulseamericanews.com/sex-education/">Sex Ed</a>
+    <a href="https://pulseamericanews.com/health/">Health</a>
+    <a href="https://pulseamericanews.com/technology/">Tech</a>
+    <a href="https://pulseamericanews.com/sports/">Sports</a>
+  </div>
 </nav>
+<div style="background:var(--bg2);border-bottom:1px solid var(--border);transition:background .3s">
+  <div class="datebar">
+    <span><time id="today" datetime="2026-12-07">Monday, 7 December 2026</time></span>
+    <span>Desk updated 12:15 PM ET &middot; Washington D.C.</span>
+  </div>
+</div>
+</header>
 
-<h1>Current Affairs</h1>
-<p class="dek">The stories that cost households money, followed through to the arithmetic.</p>
+<main id="main">
+<div class="wrap">
 
-<div class="card-grid">
-  <a class="card" href="/usa/average-gas-cost-per-month-by-state.html">
-    <img fetchpriority="high" loading="eager" src="/images/usa/gas-price-sign-hero-1600.jpg" width="2016" height="1136" alt="Fuel price sign at dusk" decoding="async">
-    <span class="kicker">Cost of living</span>
-    <h2>Average gas cost per month: $326 — and a Hormuz closure adds $62</h2>
-    <p>Household spending, the barrel arithmetic, and the states where it bites hardest.</p>
-    <span class="meta">23 Nov 2026 · 14 min read</span>
-  </a>
-  <a class="card" href="/usa/colorado-river-cuts-january-2027-households.html">
-    <img src="/images/usa/colorado-river-jan1-hero-1600.png" width="1672" height="941" alt="Low water line on a reservoir" loading="lazy" decoding="async">
-    <span class="kicker">Water</span>
-    <h2>Colorado River cuts: what January 2027 means for households</h2>
-    <p>The tier the basin enters, the cities affected, and the bills that follow.</p>
-    <span class="meta">20 Nov 2026 · 11 min read</span>
-  </a>
-  <a class="card" href="/usa/">
-    <img src="/images/usa/senate-infrastructure-hero-1600.png" alt="The US Capitol at dusk" loading="lazy" decoding="async" width="1600" height="900">
-    <span class="kicker">Policy</span>
-    <h2>Senate infrastructure deal: $412bn, and the water bill attached to it</h2>
-    <p>Which half of the package lowers a bill and which half raises one.</p>
-    <span class="meta">24 Nov 2026 · 8 min read</span>
-  </a>
-  <a class="card" href="/usa/naresh-bhatt-green-card-immigration.html">
-    <img src="/images/usa/green-card-hero-1600.png" width="1536" height="864" alt="Immigration paperwork on a desk" loading="lazy" decoding="async">
-    <span class="kicker">Immigration</span>
-    <h2>Naresh Bhatt waited 12 years. The November bulletin moved him backwards</h2>
-    <p>Retrogression, the queue, and the 41,000 people shifted with him.</p>
-    <span class="meta">21 Nov 2026 · 9 min read</span>
-  </a>
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="https://pulseamericanews.com/">Home</a>
+    <span aria-hidden="true">&rsaquo;</span>
+    <span aria-current="page">Current Affairs</span>
+  </nav>
+
+  <div class="sec-head">
+    <span class="kicker">Current Affairs</span>
+    <h1>The paperwork that reaches your bill</h1>
+    <p class="dek">A tariff schedule, a threshold in a utility docket, a footnote in a dismissal order. This desk covers the documents that decide what things cost and who can complain about it &mdash; and the dates they land on.</p>
+
+    <div class="deskl">
+      <span>Edited by <a href="https://pulseamericanews.com/authors/">the current-affairs desk</a></span>
+      <span class="dot" aria-hidden="true"></span>
+      <span>Watchlist rebuilt weekly</span>
+      <span class="dot" aria-hidden="true"></span>
+      <time datetime="2026-12-07T12:15:00-05:00">Updated 7 December 2026</time>
+    </div>
+  </div>
+
+  <figure class="hero-fig">
+    <img src="https://pulseamericanews.com/images/site/current-affairs-hero-1600.png" width="1600" height="900" fetchpriority="high" decoding="async" alt="A stack of stapled regulatory filings and a highlighted docket sheet on a desk under a work lamp">
+    <figcaption>Every figure in this section traces to a filing, a docket number or an order. <b>Photo: Pulse America News (illustration)</b></figcaption>
+  </figure>
+
+  <div class="intro">
+    <p><strong>Most coverage of government covers the announcement. Very little of it covers the document underneath the announcement, which is usually the part with the numbers in it.</strong></p>
+
+    <p>A press conference tells you a state is &ldquo;attracting data centres.&rdquo; The tariff docket tells you who pays for the substation, at what megawatt threshold the obligation starts, and which intervenor asked for it to be higher. The first is a mood. The second is a bill.</p>
+
+    <p>This section exists for the second thing. It covers four beats that share a structure &mdash; a filing, a comment period, a decision, and somebody&rsquo;s household budget on the other end: <strong>courts and the law</strong>, <strong>water and drought</strong>, <strong>energy and utility bills</strong>, and <strong>housing and land</strong>.</p>
+
+    <p>The method is the same in each. Find the docket. Read it. Count what is countable. Name the people the decision lands on. Say plainly what is our figure and what is an agency&rsquo;s, and date every correction. Where a claim is ours and provisional, it says so on the page rather than in a hedge halfway through a sentence.</p>
+
+    <p>What the desk will not do: treat a lawsuit as a verdict, a filing as a ruling, or a proposal as a policy. Half of what follows is a date on which something might happen. That is the point of publishing it.</p>
+  </div>
+
+  <h2 class="blk" id="watch">What has a date on it</h2>
+  <p class="blknote">Six things with a calendar entry, in order. Status is as of 7 December.</p>
+
+  <ul class="cal">
+    <li>
+      <div class="d">1 Jan<small>2027</small></div>
+      <div class="t"><b>Colorado River shortage cuts take effect.</b> <span>Applies to Arizona, Nevada and California allocations. The successor agreement to the 2026 interim deal is unsigned, so the cuts land on the default schedule. <a href="https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html">Read the reporting</a></span></div>
+    </li>
+    <li>
+      <div class="d">6 Jan<small>2027</small></div>
+      <div class="t"><b>Nine state legislatures open.</b> <span>Large-load tariff bills are pre-filed in four of them. Committee assignments decide whether any move.</span></div>
+    </li>
+    <li>
+      <div class="d">23 Jan<small>2027</small></div>
+      <div class="t"><b>Cert petitions due in the immunity cases.</b> <span>Three, including the Solicitor General&rsquo;s, which asks the Court to narrow the functional test to presidential directives. <a href="https://pulseamericanews.com/usa/supreme-court-immunity-ruling.html">Background</a></span></div>
+    </li>
+    <li>
+      <div class="d">Feb<small>2027</small></div>
+      <div class="t"><b>Ninth Circuit en banc call.</b> <span>Two certified questions on whether the immunity test reaches &sect;&nbsp;1983 and <em>Bivens</em> claims. A grant would put a circuit split on the record before the cert deadline closes.</span></div>
+    </li>
+    <li>
+      <div class="d">Q1<small>2027</small></div>
+      <div class="t"><b>Six large-load tariff dockets at hearing.</b> <span>VA, PA, OH, MD, GA, NC. Thresholds between 20 and 25 MW. <a href="https://pulseamericanews.com/usa/data-center-threshold-calculator.html">Calculate where a project sits</a></span></div>
+    </li>
+    <li>
+      <div class="d">Rolling<small>2027</small></div>
+      <div class="t"><b>Water treaty suspensions.</b> <span>Forty-one instruments suspended since 2020, twenty-nine signed. The ledger is contracting. <a href="https://pulseamericanews.com/world/water-wars-global-crisis/">The count</a></span></div>
+    </li>
+  </ul>
+
+  <h2 class="blk" id="stories">Reporting</h2>
+  <p class="blknote">Filter by beat. Every piece states its own sourcing and revision history.</p>
+
+  <div class="filters" role="group" aria-label="Filter reporting by beat">
+    <button type="button" class="fbtn" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" class="fbtn" data-filter="courts" aria-pressed="false">Courts</button>
+    <button type="button" class="fbtn" data-filter="water" aria-pressed="false">Water</button>
+    <button type="button" class="fbtn" data-filter="energy" aria-pressed="false">Energy</button>
+    <button type="button" class="fbtn" data-filter="housing" aria-pressed="false">Housing</button>
+    <button type="button" class="fbtn" data-filter="world" aria-pressed="false">Abroad</button>
+  </div>
+  <p class="sr-only" id="filterLive" role="status" aria-live="polite"></p>
+
+  <div class="cards" id="cards">
+
+    <a class="card" href="https://pulseamericanews.com/usa/supreme-court-immunity-ruling.html" data-cat="courts">
+      <img src="https://pulseamericanews.com/images/usa/supreme-court-immunity-hero-1600.png" width="640" height="400" loading="lazy" decoding="async" alt="Marble courthouse steps at dawn with a folded summons">
+      <div class="cbody">
+        <span class="ccat">Courts</span>
+        <span class="ctitle">The immunity ruling is closing the courthouse on everyone else</span>
+        <span class="cdek">368 dismissals in three weeks, none of them against a president. Our count across eleven districts.</span>
+        <span class="cmeta">7 Dec &middot; 13 min</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html" data-cat="water">
+      <img src="https://pulseamericanews.com/images/usa/colorado-river-jan1-hero-1200x1500.png" width="640" height="400" loading="lazy" decoding="async" alt="Pale mineral stain above low river water">
+      <div class="cbody">
+        <span class="ccat">Water</span>
+        <span class="ctitle">The Colorado River cuts start January 1. The deal isn&rsquo;t signed</span>
+        <span class="cdek">What the default schedule does to three states, and who absorbs it first.</span>
+        <span class="cmeta">5 Dec &middot; 14 min</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://pulseamericanews.com/usa/data-center-electric-bill-who-pays.html" data-cat="energy">
+      <img src="https://pulseamericanews.com/images/usa/data-center-substation-hero-1600.png" width="640" height="400" loading="lazy" decoding="async" alt="Substation transformers feeding a data centre campus">
+      <div class="cbody">
+        <span class="ccat">Energy</span>
+        <span class="ctitle">Who pays for data center electricity?</span>
+        <span class="cdek">Six tariff dockets, one threshold, and the line item that moves to residential bills.</span>
+        <span class="cmeta">2 Dec &middot; 11 min</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://pulseamericanews.com/usa/water-refugees-drought-home-prices.html" data-cat="housing">
+      <img src="https://pulseamericanews.com/images/usa/water-refugees-hero-1600.png" width="640" height="400" loading="lazy" decoding="async" alt="For sale sign in cracked ground">
+      <div class="cbody">
+        <span class="ccat">Housing</span>
+        <span class="ctitle">Water refugees: where drought is moving American home prices</span>
+        <span class="cdek">County-level price movement against basin stress, 2019 to 2026.</span>
+        <span class="cmeta">28 Nov &middot; 12 min</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://pulseamericanews.com/usa/naresh-bhatt-guilty-verdict.html" data-cat="courts">
+      <img src="https://pulseamericanews.com/images/usa/mamta-kafle-bhatt-1x1.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Mamta Kafle Bhatt">
+      <div class="cbody">
+        <span class="ccat">Courts</span>
+        <span class="ctitle">Jury convicts Naresh Bhatt on all three counts</span>
+        <span class="cdek">The verdict, the timeline, and what the case file shows about the search.</span>
+        <span class="cmeta">24 Nov &middot; 9 min</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://pulseamericanews.com/world/water-wars-global-crisis/" data-cat="world water">
+      <img src="https://pulseamericanews.com/images/world/water-wars-global-crisis-hero-1600.png" width="640" height="400" loading="lazy" decoding="async" alt="A braided river drying into sandbars and cracked mud">
+      <div class="cbody">
+        <span class="ccat">Abroad</span>
+        <span class="ctitle">More water treaties are being suspended than signed</span>
+        <span class="cdek">41 against 29 since 2020. Eleven basins and the three clauses that decide which survive.</span>
+        <span class="cmeta">13 Nov &middot; 12 min</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://pulseamericanews.com/south-korea-japan-defense-pact/" data-cat="world">
+      <img src="https://pulseamericanews.com/images/world/south-korea-japan-defense-pact-hero-1600.png" width="640" height="400" loading="lazy" decoding="async" alt="Two warships moored bow to bow at dawn">
+      <div class="cbody">
+        <span class="ccat">Abroad</span>
+        <span class="ctitle">Every measure from the 2019 rupture has been reversed. The exception can be killed in 90 days</span>
+        <span class="cdek">Six reversals, one suspension, and a fuel pact drafted on the same fuse.</span>
+        <span class="cmeta">30 Jun &middot; 12 min</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://pulseamericanews.com/usa/data-center-threshold-calculator.html" data-cat="energy">
+      <img src="https://pulseamericanews.com/images/usa/data-center-substation-hero-1600.png" width="640" height="400" loading="lazy" decoding="async" alt="Transformers and switchgear at a substation">
+      <div class="cbody">
+        <span class="ccat">Tool</span>
+        <span class="ctitle">The data center threshold calculator</span>
+        <span class="cdek">Enter a project size and a state. See the tariff tier it lands in and the federal floor.</span>
+        <span class="cmeta">Interactive</span>
+      </div>
+    </a>
+
+  </div>
+
+  <h2 class="blk" id="method">How the desk works</h2>
+
+  <div class="callout">
+    <h2>Three rules we hold ourselves to</h2>
+    <p><strong>1. Count, don&rsquo;t characterise.</strong> Where a claim can be a number, it is a number, with the source and the date. Where it can&rsquo;t, it is attributed to somebody who said it.</p>
+    <p><strong>2. Separate ours from theirs.</strong> Every piece has a &ldquo;How we know&rdquo; block that distinguishes agency figures from our own tallies, and says which of our own figures are provisional. If we got one wrong, the correction is dated on the page rather than quietly overwritten.</p>
+    <p><strong>3. Name the person it lands on.</strong> A threshold is an abstraction until somebody&rsquo;s rent goes up. Where a decision has a household on the other end, we find that household and quote them by name, with permission.</p>
+  </div>
+
+  <div class="know">
+    <h2>What you can hold us to</h2>
+    <p>Docket numbers are given in the text so any figure can be checked against the public record. Data sets behind our counts are described in the piece and available on request. Corrections go to <a href="mailto:corrections@pulseamericanews.com">corrections@pulseamericanews.com</a> and are reviewed by the standards desk. Our full practice is in the <a href="https://pulseamericanews.com/editorial-standards/">editorial standards</a>.</p>
+    <p>If you have a document &mdash; a docket sheet, a rate filing, an internal memo, a bill that arrived and shouldn&rsquo;t have &mdash; the <a href="https://pulseamericanews.com/tip-line/">tip line</a> explains how to send it and what each channel leaves behind.</p>
+  </div>
+
+  <section class="nl-box" id="newsletter">
+    <img class="nl-img" src="https://pulseamericanews.com/images/site/current-affairs-hero-1600.png" width="1600" height="900" loading="lazy" decoding="async" alt="Regulatory filings under a work lamp">
+    <div class="nl-body">
+      <h2>One email a day on the fights that reach your bills</h2>
+      <p>The day's most important headlines, in your inbox at 7 AM ET. No spam, ever.</p>
+      <form class="nl-form" action="https://formsubmit.co/news@pulseamericanews.com" method="POST">
+        <input type="hidden" name="_subject" value="Newsletter signup via current-affairs hub">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://pulseamericanews.com/current-affairs/?sent=1">
+        <label for="nlEmail" class="sr-only">Email address</label>
+        <input type="email" id="nlEmail" name="email" placeholder="Your email address" required autocomplete="email">
+        <button type="submit">Subscribe free</button>
+      </form>
+      <p class="nl-note">Unsubscribe anytime &middot; No third-party selling</p>
+    </div>
+  </section>
+
 </div>
 </main>
-<footer id="site-footer"></footer>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <a href="https://pulseamericanews.com/" style="display:flex;align-items:center;gap:8px;text-decoration:none">
+          <span class="logo-box" style="width:28px;height:28px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+          </span>
+          <span style="font-family:var(--serif);font-size:15px;font-weight:900">Pulse<span style="color:var(--red)">America</span>News</span>
+        </a>
+        <p class="footer-brand-desc">Independent US and world news, analysis and explainers &mdash; reporting that respects your time.</p>
+        <p class="footer-brand-desc">Tips and corrections: <a href="mailto:corrections@pulseamericanews.com" style="color:var(--red)">corrections@pulseamericanews.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="https://pulseamericanews.com/world/">World News</a>
+        <a href="https://pulseamericanews.com/usa/">USA News</a>
+        <a href="https://pulseamericanews.com/current-affairs/">Current Affairs</a>
+        <a href="https://pulseamericanews.com/sex-education/">Sex Education</a>
+        <a href="https://pulseamericanews.com/technology/">Technology</a>
+        <a href="https://pulseamericanews.com/sports/">Sports</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="https://pulseamericanews.com/about/">About Us</a>
+        <a href="https://pulseamericanews.com/authors/">Our Journalists</a>
+        <a href="https://pulseamericanews.com/editorial-standards/">Editorial Standards</a>
+        <a href="https://pulseamericanews.com/corrections/">Corrections Policy</a>
+        <a href="https://pulseamericanews.com/advertise/">Advertise</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="#newsletter">Newsletter</a>
+        <a href="https://pulseamericanews.com/rss.xml">RSS Feed</a>
+        <a href="https://pulseamericanews.com/contact/">Contact Us</a>
+        <a href="https://pulseamericanews.com/tip-line/">Tip Line</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pulse America News. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://pulseamericanews.com/privacy/">Privacy</a>
+        <a href="https://pulseamericanews.com/terms/">Terms</a>
+        <a href="https://pulseamericanews.com/cookies/">Cookies</a>
+        <div class="social-links">
+          <a href="https://twitter.com/pulseamericanews" class="soc-link" aria-label="X">X</a>
+          <a href="https://www.facebook.com/pulseamericanews" class="soc-link" aria-label="fb">fb</a>
+          <a href="https://www.instagram.com/pulseamericanews" class="soc-link" aria-label="ig">ig</a>
+          <a href="https://www.youtube.com/@pulseamericanews" class="soc-link" aria-label="yt">yt</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="consent" id="consent" role="region" aria-label="Cookie choice">
+  <p>We use analytics to see which stories get read. <a href="https://pulseamericanews.com/cookies/">Details</a></p>
+  <button type="button" id="consentNo">Essential only</button>
+  <button type="button" class="pri" id="consentYes">Accept</button>
+</div>
+
+<script>
+(function(){
+  try{
+    var d = new Date(), t = document.getElementById('today');
+    if (t){ t.textContent = d.toLocaleDateString('en-US',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); t.setAttribute('datetime', d.toISOString().slice(0,10)); }
+  }catch(e){}
+})();
+
+(function(){
+  var dk = document.getElementById('btnDark'), lt = document.getElementById('btnLight');
+  if (!dk || !lt) return;
+  function setTheme(theme){
+    document.documentElement.setAttribute('data-theme', theme);
+    dk.classList.toggle('active', theme === 'dark');
+    lt.classList.toggle('active', theme === 'light');
+    dk.setAttribute('aria-pressed', String(theme === 'dark'));
+    lt.setAttribute('aria-pressed', String(theme === 'light'));
+    try{ localStorage.setItem('pan-theme', theme); }catch(e){}
+  }
+  dk.addEventListener('click', function(){ setTheme('dark'); });
+  lt.addEventListener('click', function(){ setTheme('light'); });
+  setTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+})();
+
+(function(){
+  var b = document.getElementById('burger'), m = document.getElementById('mobileMenu');
+  if (!b || !m) return;
+  function setMenu(open){
+    m.classList.toggle('open', open);
+    b.setAttribute('aria-expanded', String(open));
+    b.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  b.addEventListener('click', function(){ setMenu(b.getAttribute('aria-expanded') !== 'true'); });
+  m.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && b.getAttribute('aria-expanded') === 'true'){ setMenu(false); b.focus(); }
+  });
+  window.addEventListener('resize', function(){ if (window.innerWidth >= 900) setMenu(false); });
+})();
+
+(function(){
+  var btn = document.getElementById('tickerPause'), tr = document.getElementById('ticker');
+  if (!btn || !tr) return;
+  btn.addEventListener('click', function(){
+    var p = tr.classList.toggle('paused');
+    btn.textContent = p ? '▶' : '❚❚';
+    btn.setAttribute('aria-label', p ? 'Resume the watchlist ticker' : 'Pause the watchlist ticker');
+  });
+})();
+
+/* beat filter */
+(function(){
+  var btns = document.querySelectorAll('.fbtn');
+  var cards = document.querySelectorAll('#cards .card');
+  var live = document.getElementById('filterLive');
+  if (!btns.length || !cards.length) return;
+
+  function apply(filter){
+    var shown = 0;
+    cards.forEach(function(c){
+      var cats = (c.getAttribute('data-cat') || '').split(' ');
+      var hit = filter === 'all' || cats.indexOf(filter) !== -1;
+      if (hit){ c.removeAttribute('hidden'); shown++; } else { c.setAttribute('hidden',''); }
+    });
+    if (live) live.textContent = shown + ' of ' + cards.length + ' pieces shown.';
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      apply(b.getAttribute('data-filter'));
+    });
+  });
+})();
+
+/* newsletter confirmation */
+(function(){
+  if (!/[?&]sent=1/.test(location.search)) return;
+  var f = document.querySelector('.nl-box');
+  if (!f) return;
+  var p = document.createElement('p');
+  p.style.cssText = 'border-left:3px solid #3CB478;background:rgba(60,180,120,.1);padding:12px 14px;border-radius:0 8px 8px 0;font-size:.875rem;margin:0 auto 14px;max-width:26rem;text-align:left';
+  p.textContent = 'Check your inbox for a confirmation click. Nothing else will arrive until you make it.';
+  var body = f.querySelector('.nl-body');
+  if (body) body.insertBefore(p, body.firstChild.nextSibling);
+})();
+
+(function(){
+  var box = document.getElementById('consent');
+  var yes = document.getElementById('consentYes'), no = document.getElementById('consentNo');
+  if (!box || !yes || !no) return;
+  var stored = null;
+  try{ stored = localStorage.getItem('pan-consent'); }catch(e){}
+  if (stored === 'granted' && window.grantAnalyticsConsent){ window.grantAnalyticsConsent(); return; }
+  if (stored === 'denied') return;
+  box.classList.add('show');
+  function close(val){
+    box.classList.remove('show');
+    try{ localStorage.setItem('pan-consent', val); }catch(e){}
+  }
+  yes.addEventListener('click', function(){
+    if (window.grantAnalyticsConsent) window.grantAnalyticsConsent();
+    close('granted');
+  });
+  no.addEventListener('click', function(){ close('denied'); });
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0TooZzc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"019bf496a6d84be69aad142663527d2c","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

@@ -1,0 +1,11 @@
+name = "threshold-alert"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "SUBS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+routes = [
+  { pattern = "pulseamericanews.com/api/threshold-alert*", zone_name = "pulseamericanews.com" }
+]
