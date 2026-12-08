@@ -1,22 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://pulseamericanews.com/usa/fha-flood-disclosure-rule-hud</loc>
-    <lastmod>2026-12-07T09:00:00-05:00</lastmod>
-    <news:news>
-      <news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:12:00-05:00</news:publication_date>
-      <news:title>HUD's flood rule shrinks the map, not the water</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pulseamericanews.com/usa/fha-flood-notice-timeline</loc>
-    <lastmod>2026-12-07T10:00:00-05:00</lastmod>
-    <news:news>
-      <news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T10:00:00-05:00</news:publication_date>
-      <news:title>When the FHA flood notice is issued</news:title>
-    </news:news>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+<url><loc>https://pulseamericanews.com/sports/bates-jaguars-extension-guarantee.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T13:00:00-05:00</news:publication_date><news:title>Jacksonville paid a safety $66m and guaranteed 55%</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/technology/neocloud-capex-forecast-cut.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T12:10:00-05:00</news:publication_date><news:title>$129bn a year of planned data-center spend moved out</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/current-affairs/baaja-section-2107-ferc-clock.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T11:05:00-05:00</news:publication_date><news:title>Forty-three states wrote the power rule Washington hasn't</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/culture/box-office-concentration-post-holiday.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T10:50:00-05:00</news:publication_date><news:title>One film took 30% of a halved weekend</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/usa/khaya-cook-county-ar15-reach.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T10:15:00-05:00</news:publication_date><news:title>Eleven states ban this rifle. The Court sounded ready to end that</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/world/naftogaz-strike-casualty-rate.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T09:40:00-05:00</news:publication_date><news:title>Russia lost 343 soldiers a day for four years and barely slowed</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/sex-education/comprehensive-sex-ed-five-states.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T09:00:00-05:00</news:publication_date><news:title>Forty-two states require sex ed and five a real one</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/health/gazyva-lupus-approval-nnt.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T08:20:00-05:00</news:publication_date><news:title>Four patients treated for one extra response is the whole gain</news:title></news:news></url>
+<url><loc>https://pulseamericanews.com/climate/november-2c-copernicus-first-month.html</loc><news:news><news:publication><news:name>Pulse America News</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-08T07:45:00-05:00</news:publication_date><news:title>November crossed 2°C and the year still won't</news:title></news:news></url>
 </urlset>
