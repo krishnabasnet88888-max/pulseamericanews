@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://pulseamericanews.com/about/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/advertise/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -18,10 +18,10 @@
 <url><loc>https://pulseamericanews.com/economy/november-payrolls-participation-drop.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
 <url><loc>https://pulseamericanews.com/editorial-standards/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/editorial-standardsa.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/google6630b22b8a26c07b.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+
 <url><loc>https://pulseamericanews.com/health/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-<url><loc>https://pulseamericanews.com/lite/usa/fha-flood-disclosure-rule-hud.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+
 <url><loc>https://pulseamericanews.com/news/water-wars-article.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
 <url><loc>https://pulseamericanews.com/pgp/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/privacy/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -39,46 +39,46 @@
 <url><loc>https://pulseamericanews.com/tip-line/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/tips/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/uk/cmhc-vs-fha-flood.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/average-gas-cost-per-month-by-state.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/basement-flood-cover-nfip.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/bhatt-landfill-search-timeline.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/bhatt-trial-timeline.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/data-center-electric-bill-who-pays.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/data-center-threshold-calculator.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/data-center-water-permit-loophole.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/electricity-price-by-state.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/elevation-certificate-cost.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/fema-map-revision-backlog.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/fema-map-revision-delay.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/fha-flood-certificate.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/fha-flood-disclosure-rule-hud.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/fha-flood-insurance-cost-monthly.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/fha-flood-notice-timeline.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/fha-mmi-fund-fy2026.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/flood-zone-seller-disclosure-state.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/average-gas-cost-per-month-by-state.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/basement-flood-cover-nfip.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/bhatt-landfill-search-timeline.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/bhatt-trial-timeline.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html</loc><lastmod>2026-12-07T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/data-center-electric-bill-who-pays.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/data-center-threshold-calculator.html</loc><lastmod>2026-12-07T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/data-center-water-permit-loophole.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/electricity-price-by-state.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/elevation-certificate-cost.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/fema-map-revision-backlog.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/fema-map-revision-delay.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/fha-flood-certificate.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/fha-flood-disclosure-rule-hud.html</loc><lastmod>2026-12-07T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/fha-flood-insurance-cost-monthly.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/fha-flood-notice-timeline.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/fha-mmi-fund-fy2026.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/flood-zone-seller-disclosure-state.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
 <url><loc>https://pulseamericanews.com/usa/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-<url><loc>https://pulseamericanews.com/usa/khaya-cook-county-ar15-reach.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/maine-electric-bill-increase.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/maryland-electric-bill-increase.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/murder-conviction-without-body.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-green-card-immigration.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-guilty-verdict.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-sentencing-arithmetic.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-suicide-claim.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/neema-bhatt-custody-estate.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/nfip-30-day-wait.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/nfip-premium-cap-2027.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/ohio-electric-bill-increase.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/oil-price-household-cost-by-state.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/pennsylvania-electric-bill-increase.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/rhode-island-electric-bill-increase.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/state-data-center-tariff-tracker.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/supreme-court-immunity-ruling.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/thanksgiving-gas-prices-2026.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/virginia-gs5-tariff-data-centers.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/water-refugees-drought-home-prices.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-<url><loc>https://pulseamericanews.com/usa/zone-x-fha-loan.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/khaya-cook-county-ar15-reach.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/maine-electric-bill-increase.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/maryland-electric-bill-increase.html</loc><lastmod>2026-12-06T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/murder-conviction-without-body.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-green-card-immigration.html</loc><lastmod>2026-12-06T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-guilty-verdict.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-sentencing-arithmetic.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/naresh-bhatt-suicide-claim.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/neema-bhatt-custody-estate.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/nfip-30-day-wait.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/nfip-premium-cap-2027.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/ohio-electric-bill-increase.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/oil-price-household-cost-by-state.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/pennsylvania-electric-bill-increase.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/rhode-island-electric-bill-increase.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/state-data-center-tariff-tracker.html</loc><lastmod>2026-12-06T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/supreme-court-immunity-ruling.html</loc><lastmod>2026-12-07T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/thanksgiving-gas-prices-2026.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/virginia-gs5-tariff-data-centers.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/water-refugees-drought-home-prices.html</loc><lastmod>2026-12-05T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+<url><loc>https://pulseamericanews.com/usa/zone-x-fha-loan.html</loc><lastmod>2026-12-08T06:00:00-05:00</lastmod><priority>0.6</priority></url>
 <url><loc>https://pulseamericanews.com/world/africa/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/world/americas/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/world/asia-pacific/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
@@ -89,4 +89,16 @@
 <url><loc>https://pulseamericanews.com/world/middle-east/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
 <url><loc>https://pulseamericanews.com/world/naftogaz-strike-casualty-rate.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
 <url><loc>https://pulseamericanews.com/world/water-wars-global-crisis/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://pulseamericanews.com/usa/flood-zone-disclosure-by-state-table.html</loc><lastmod>2026-12-16T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+  <url><loc>https://pulseamericanews.com/usa/fha-flood-certificate-vs-elevation-certificate.html</loc><lastmod>2026-12-16T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+  <url><loc>https://pulseamericanews.com/usa/nfip-claim-denial-reasons.html</loc><lastmod>2026-12-16T06:00:00-05:00</lastmod><priority>0.6</priority></url>
+  <url><loc>https://pulseamericanews.com/tag/flood-zone/</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://pulseamericanews.com/tag/nfip/</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://pulseamericanews.com/tag/fema/</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://pulseamericanews.com/tag/fha/</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://pulseamericanews.com/tag/flood-insurance/</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://pulseamericanews.com/tag/elevation-certificate/</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+
+
 </urlset>
+
