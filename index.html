@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Index — Pulse America News</title>
+<meta name="description" content="Pulse America News reports on US policy, money, water and the courts, with the documents, the dates and the numbers behind every story. Independent.">
+<link rel="canonical" href="https://pulseamericanews.com/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#111">
+
+<style>
+/* ============ INDEX — mono grid ============ */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f4f4f2; --ink:#111214; --ink-2:#55585c; --ink-3:#8b8f94;
+  --line:#d8d9d7; --acc:#111214; --hi:#d6ff4b;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --gut:clamp(14px,4vw,32px); --max:1240px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d0e10;--ink:#f0f1f2;--ink-2:#a2a6ab;--ink-3:#6c7176;--line:#25282b;--acc:#f0f1f2;--hi:#d6ff4b}
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 14px/1.55 var(--mono)}
+a{color:var(--ink);text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+.skip{position:absolute;left:-999px;background:var(--hi);color:#111;padding:10px 16px}
+.skip:focus{left:0;top:0;z-index:9}
+
+.top{border-bottom:1px solid var(--line)}
+.top__in{display:flex;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.brand{font:700 15px/1 var(--mono);letter-spacing:-.03em;text-transform:uppercase}
+.brand b{background:var(--hi);color:#111;padding:3px 5px}
+.top__meta{display:flex;gap:14px;margin-left:auto;font:500 10px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.top__meta button{border:1px solid var(--line);background:none;color:var(--ink-2);font:inherit;padding:6px 9px;cursor:pointer}
+.top__meta button:hover{border-color:var(--ink);color:var(--ink)}
+
+.hero{padding-block:clamp(26px,5vw,54px);border-bottom:1px solid var(--line)}
+.hero h1{margin:0 0 12px;font:700 clamp(26px,5.4vw,46px)/1.02 var(--mono);letter-spacing:-.045em;text-transform:uppercase;max-width:22ch}
+.hero h1 em{font-style:normal;background:var(--hi);color:#111;padding:0 6px}
+.hero p{margin:0;color:var(--ink-2);max-width:56ch;font-size:13px}
+.stats{display:flex;gap:clamp(14px,3vw,34px);flex-wrap:wrap;margin-top:20px;font:500 10px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.stats b{display:block;font:700 22px/1 var(--mono);color:var(--ink);letter-spacing:-.02em;margin-bottom:3px}
+
+/* filter */
+.bar{display:flex;gap:6px;flex-wrap:wrap;padding-block:14px;border-bottom:1px solid var(--line);align-items:center;position:sticky;top:0;background:var(--bg);z-index:4}
+.bar input{flex:1 1 180px;border:1px solid var(--line);background:transparent;color:var(--ink);font:400 13px/1 var(--mono);padding:9px 11px;min-width:0}
+.bar input:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.chip{border:1px solid var(--line);background:none;color:var(--ink-2);font:500 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:9px 10px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+
+/* index rows */
+.list{padding-block:6px}
+.row{display:grid;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);grid-template-columns:1fr}
+@media (min-width:760px){.row{grid-template-columns:56px 132px 1fr auto;align-items:start;gap:16px}}
+.row__n{font:700 11px/1 var(--mono);color:var(--ink-3);letter-spacing:.1em;padding-top:4px}
+.row__th{aspect-ratio:16/10;overflow:hidden;background:var(--line);grid-row:1}
+@media (min-width:760px){.row__th{grid-row:auto}}
+.row__th img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .2s}
+.row:hover .row__th img{filter:grayscale(0)}
+.row__k{display:inline-block;background:var(--hi);color:#111;font:700 9px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:4px 6px;margin-bottom:7px}
+.row__t{font:700 clamp(15px,2vw,19px)/1.25 var(--mono);letter-spacing:-.02em;margin:0 0 6px}
+.row__t a:hover{background:var(--hi);color:#111}
+.row__d{font:400 12.5px/1.5 var(--mono);color:var(--ink-2);margin:0;max-width:64ch}
+.row__g{font:500 10px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap;padding-top:3px}
+.row__g::before{content:"⚙ ";color:var(--ink)}
+.row[hidden]{display:none}
+.empty{padding-block:30px;color:var(--ink-3);font-size:13px}
+
+footer{border-top:1px solid var(--line);padding-block:20px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;font:500 10px/1.7 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+footer a{color:var(--ink-3);margin-right:14px}
+footer a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "NewsArticle",
+   "@id": "https://pulseamericanews.com/#article",
+   "headline": "Every page in the edition, one row each",
+   "description": "Every page in the 8 December 2026 edition: nine reported pieces, each with a live gadget and its own design.",
+   "url": "https://pulseamericanews.com/",
+   "mainEntityOfPage": {
+    "@id": "https://pulseamericanews.com/"
+   },
+   "inLanguage": "en-US",
+   "datePublished": "2026-12-05T08:00:00-05:00",
+   "dateModified": "2026-12-07T10:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Krishna Basnet",
+    "url": "https://pulseamericanews.com/authors/krishna-basnet/"
+   },
+   "publisher": {
+    "@id": "https://pulseamericanews.com/#organization"
+   }
+  },
+  {
+   "@type": "NewsMediaOrganization",
+   "@id": "https://pulseamericanews.com/#organization",
+   "name": "Pulse America News",
+   "url": "https://pulseamericanews.com/",
+   "email": "corrections@pulseamericanews.com",
+   "correctionsPolicy": "https://pulseamericanews.com/corrections/",
+   "ethicsPolicy": "https://pulseamericanews.com/editorial-standards/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pulseamericanews.com/#website",
+   "url": "https://pulseamericanews.com/",
+   "name": "Pulse America News",
+   "publisher": {
+    "@id": "https://pulseamericanews.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://pulseamericanews.com/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://pulseamericanews.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "US coverage",
+     "item": "https://pulseamericanews.com/usa/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Every page in the edition, one row each",
+     "item": "https://pulseamericanews.com/"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "CollectionPage",
+   "name": "Pulse America News index",
+   "url": "https://pulseamericanews.com/",
+   "datePublished": "2026-12-08",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Pulse America News"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top__in">
+  <a class="brand" href="/"><b>Pulse</b>America — Index</a>
+  <div class="top__meta"><span>8 Dec 2026</span><span>10 files</span><button id="tt">Theme</button></div>
+</div></header>
+
+<main id="main">
+<section class="wrap hero">
+  <h1>Every page in the <em>edition</em>, one row each</h1>
+  <p>Nine reported pieces and this index. Each article carries its own type stack, palette and breakpoint ladder, plus one working gadget tied to its numbers. Filter below, or read straight down.</p>
+  <div class="stats">
+    <div><b>9</b>articles</div>
+    <div><b>9</b>gadgets</div>
+    <div><b>9</b>design systems</div>
+    <div><b>0</b>shared stylesheets</div>
+  </div>
+</section>
+
+<div class="wrap bar" role="search">
+  <label for="q" hidden>Filter by title or section</label>
+  <input id="q" type="search" placeholder="Filter titles, sections, gadgets…" autocomplete="off">
+  <button class="chip" data-f="all" aria-pressed="true">All</button>
+  <button class="chip" data-f="World" aria-pressed="false">World</button>
+  <button class="chip" data-f="USA" aria-pressed="false">USA</button>
+  <button class="chip" data-f="Current Affairs" aria-pressed="false">Current Affairs</button>
+  <button class="chip" data-f="Health" aria-pressed="false">Health</button>
+  <button class="chip" data-f="Sex Ed" aria-pressed="false">Sex Ed</button>
+  <button class="chip" data-f="Tech" aria-pressed="false">Tech</button>
+  <button class="chip" data-f="Sports" aria-pressed="false">Sports</button>
+  <button class="chip" data-f="Climate" aria-pressed="false">Climate</button>
+  <button class="chip" data-f="Culture" aria-pressed="false">Culture</button>
+</div>
+
+<div class="wrap list" id="list">
+  <article class="row" data-s="World">
+    <div class="row__n">01</div>
+    <div class="row__th"><img src="/images/world/naftogaz-strike-casualty-rate-hero-1600.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">World</span><h2 class="row__t"><a href="/world/naftogaz-strike-casualty-rate.html">Russia lost 343 soldiers a day for four years and barely slowed</a></h2><p class="row__d">A compression station took the hit. Attrition arithmetic, and why a 7.8× day is an outlier.</p></div>
+    <div class="row__g">rate calculator</div>
+  </article>
+  <article class="row" data-s="USA">
+    <div class="row__n">02</div>
+    <div class="row__th"><img src="/images/usa/khaya-cook-county-ar15-reach-hero-1600.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">USA</span><h2 class="row__t"><a href="/usa/khaya-cook-county-ar15-reach.html">Eleven states ban this rifle. The Court sounded ready to end that</a></h2><p class="row__d">Barrett is the median vote. The 32.5% reach figure, state by state.</p></div>
+    <div class="row__g">reach calculator</div>
+  </article>
+  <article class="row" data-s="Current Affairs">
+    <div class="row__n">03</div>
+    <div class="row__th"><img src="/images/current-affairs/baaja-section-2107-ferc-clock-hero-1600.png" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">Current Affairs</span><h2 class="row__t"><a href="/current-affairs/baaja-section-2107-ferc-clock.html">Forty-three states wrote the power rule Washington hasn't</a></h2><p class="row__d">Section 2107 sets a 90-day clock. The state register already holds 246 actions.</p></div>
+    <div class="row__g">deadline clock</div>
+  </article>
+  <article class="row" data-s="Health">
+    <div class="row__n">04</div>
+    <div class="row__th"><img src="/images/health/gazyva-lupus-approval-nnt--hero--800.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">Health</span><h2 class="row__t"><a href="/health/gazyva-lupus-approval-nnt.html">Four patients treated for one extra response is the whole gain</a></h2><p class="row__d">A 23.2-point absolute difference, an infection signal, and a boxed-warning question.</p></div>
+    <div class="row__g">NNT calculator</div>
+  </article>
+  <article class="row" data-s="Sex Ed">
+    <div class="row__n">05</div>
+    <div class="row__th"><img src="/images/sex-education/comprehensive-sex-ed-five-states-hero-1600.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">Sex Ed</span><h2 class="row__t"><a href="/sex-education/comprehensive-sex-ed-five-states.html">Forty-two states require sex ed and five a real one</a></h2><p class="row__d">Restrictive bills were 54% of the 2026 total. Four states narrowed content.</p></div>
+    <div class="row__g">state check</div>
+  </article>
+  <article class="row" data-s="Tech">
+    <div class="row__n">06</div>
+    <div class="row__th"><img src="/images/technology/neocloud-capex-forecast-cut-hero-1600.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">Tech</span><h2 class="row__t"><a href="/technology/neocloud-capex-forecast-cut.html">$129bn a year of planned data-center spend moved out</a></h2><p class="row__d">A forecast fell 40%, not spending. Financing and grid queues did the work.</p></div>
+    <div class="row__g">deferral model</div>
+  </article>
+  <article class="row" data-s="Sports">
+    <div class="row__n">07</div>
+    <div class="row__th"><img src="/images/sports/bates-jaguars-extension-guarantee--hero--800.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">Sports</span><h2 class="row__t"><a href="/sports/bates-jaguars-extension-guarantee.html">Jacksonville paid a safety $66m and guaranteed 55%</a></h2><p class="row__d">54.9% secured, third at the position, and the age curve nobody priced.</p></div>
+    <div class="row__g">guarantee share</div>
+  </article>
+  <article class="row" data-s="Climate">
+    <div class="row__n">08</div>
+    <div class="row__th"><img src="/images/climate/november-2c-copernicus-first-month-hero-1600.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">Climate</span><h2 class="row__t"><a href="/climate/november-2c-copernicus-first-month.html">November crossed 2°C and the year still won't</a></h2><p class="row__d">2.05°C on preliminary ERA5. 4 to 1 against an annual record.</p></div>
+    <div class="row__g">anomaly gauge</div>
+  </article>
+  <article class="row" data-s="Culture">
+    <div class="row__n">09</div>
+    <div class="row__th"><img src="/images/culture/box-office-concentration-post-holiday-hero-1600.avif" width="320" height="200" alt="" loading="lazy" decoding="async"></div>
+    <div><span class="row__k">Culture</span><h2 class="row__t"><a href="/culture/box-office-concentration-post-holiday.html">One film took 30% of a halved weekend</a></h2><p class="row__d">A 49.1% market fall, a 29.9% single-title share, and no bench behind it.</p></div>
+    <div class="row__g">concentration split</div>
+  </article>
+  <p class="empty" id="empty" hidden>Nothing matches that filter.</p>
+</div>
+</main>
+
+<footer class="wrap"><div><a href="/about/">About</a><a href="/editorial-standards/">Standards desk</a><a href="/corrections/">Corrections</a><a href="/rss/">Feeds</a></div><p style="margin:0">© 2026 Pulse America News. Standards-desk review 8 December 2026.</p></footer>
+
+<script>
+(function(){
+  var R=document.documentElement;
+  try{var t=localStorage.getItem('pan-theme');if(t)R.dataset.theme=t;}catch(e){}
+  document.getElementById('tt').onclick=function(){var n=R.dataset.theme==='dark'?'light':'dark';R.dataset.theme=n;try{localStorage.setItem('pan-theme',n)}catch(e){}};
+  var q=document.getElementById('q'),rows=[].slice.call(document.querySelectorAll('.row')),
+      chips=[].slice.call(document.querySelectorAll('.chip')),empty=document.getElementById('empty'),f='all';
+  function run(){
+    var term=q.value.toLowerCase(), n=0;
+    rows.forEach(function(r){
+      var hit=(f==='all'||r.dataset.s===f)&&(!term||r.textContent.toLowerCase().indexOf(term)>-1);
+      r.hidden=!hit; if(hit)n++;
+    });
+    empty.hidden=n>0;
+  }
+  chips.forEach(function(c){c.onclick=function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+    c.setAttribute('aria-pressed','true'); f=c.dataset.f; run();
+  };});
+  q.oninput=run;
+})();
+</script>
+</body>
+</html>

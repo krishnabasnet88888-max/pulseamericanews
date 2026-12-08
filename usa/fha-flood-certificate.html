@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-US">
-<head><meta charset="UTF-8">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Data Center Threshold Calculator: Federal vs State</title>
-<meta name="description" content="Enter a project size and a state. See whether the dead federal bill or an active state tariff would have covered it. Every threshold sourced.">
+<title>FHA Flood Certificate: What Form FEMA 81-93 Requires</title>
+<meta name="description" content="FHA lenders must obtain a flood determination and, where required, an elevation certificate before closing. What each form covers and who pays for it.">
 <link rel="canonical" href="https://pulseamericanews.com/usa/fha-flood-certificate.html">
+<link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -12,14 +14,15 @@
   {
    "@type": "NewsArticle",
    "@id": "https://pulseamericanews.com/usa/fha-flood-certificate.html#article",
-   "headline": "Data center threshold calculator",
-   "description": "Enter a project size and a state. See whether the dead federal bill or an active state tariff would have covered it. Every threshold sourced.",
-   "datePublished": "2026-11-15T09:00:00-05:00",
-   "dateModified": "2026-12-06T12:00:00-05:00",
+   "headline": "The FHA flood certificate, and the form behind it",
+   "description": "FHA lenders must obtain a flood determination and, where required, an elevation certificate before closing. What each form covers and who pays for it.",
+   "datePublished": "2026-12-05T08:00:00-05:00",
+   "dateModified": "2026-12-07T10:00:00-05:00",
    "url": "https://pulseamericanews.com/usa/fha-flood-certificate.html",
    "mainEntityOfPage": {
     "@id": "https://pulseamericanews.com/usa/fha-flood-certificate.html"
    },
+   "inLanguage": "en-US",
    "author": {
     "@type": "Person",
     "name": "Krishna Basnet",
@@ -27,6 +30,9 @@
    },
    "publisher": {
     "@id": "https://pulseamericanews.com/#organization"
+   },
+   "isPartOf": {
+    "@id": "https://pulseamericanews.com/#website"
    }
   },
   {
@@ -34,6 +40,10 @@
    "@id": "https://pulseamericanews.com/#organization",
    "name": "Pulse America News",
    "url": "https://pulseamericanews.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pulseamericanews.com/images/logo.png"
+   },
    "email": "corrections@pulseamericanews.com",
    "correctionsPolicy": "https://pulseamericanews.com/corrections/",
    "ethicsPolicy": "https://pulseamericanews.com/editorial-standards/"
@@ -49,6 +59,7 @@
   },
   {
    "@type": "BreadcrumbList",
+   "@id": "https://pulseamericanews.com/usa/fha-flood-certificate.html#breadcrumb",
    "itemListElement": [
     {
      "@type": "ListItem",
@@ -59,7 +70,13 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Data center threshold calculator",
+     "name": "US coverage",
+     "item": "https://pulseamericanews.com/usa/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "The FHA flood certificate, and the form behind it",
      "item": "https://pulseamericanews.com/usa/fha-flood-certificate.html"
     }
    ]
@@ -69,53 +86,14 @@
 </script>
 </head>
 <body>
-<h1>Data center threshold calculator</h1>
-<form id="alertForm" novalidate>
-  <label for="alEmail" class="sr-only">Email address</label>
-  <input id="alEmail" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
-  <input type="hidden" name="state" id="alState">
-  <input type="hidden" name="mw" id="alMw">
-  <input type="text" name="company" tabindex="-1" autocomplete="off"
-         style="position:absolute;left:-9999px" aria-hidden="true">
-  <button type="submit">Email me when this changes</button>
-  <p id="alStatus" role="status" aria-live="polite"></p>
-</form>
-
-<script>
-(function(){
-  var f = document.getElementById('alertForm');
-  if (!f) return;
-  var status = document.getElementById('alStatus');
-  f.addEventListener('submit', function(e){
-    e.preventDefault();
-    var btn = f.querySelector('button');
-    btn.disabled = true;
-    status.textContent = 'Sendingâ€¦';
-
-    fetch('/api/threshold-alert', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({
-        email: f.email.value,
-        state: document.getElementById('alState').value,
-        mw: document.getElementById('alMw').value,
-        company: f.company.value
-      })
-    })
-    .then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); })
-    .then(function(res){
-      if (!res.ok) throw new Error(res.j.error || 'Something went wrong.');
-      status.textContent = 'Check your inbox â€” one click confirms it.';
-      f.reset();
-    })
-    .catch(function(err){
-      status.textContent = err.message + ' Or email tips@pulseamericanews.com.';
-      btn.disabled = false;
-    });
-  });
-})();
-</script>
-<p class="related-inline"><strong>Related:</strong> <a href="/usa/">US coverage</a> &middot; <a href="/usa/electricity-price-by-state.html">Electricity prices by state</a> &middot; <a href="/about/">About Pulse America News</a></p>
+<main>
+<h1>The FHA flood certificate, and the form behind it</h1>
+<p>Two documents get confused in FHA lending. The flood determination states whether the property sits in a Special Flood Hazard Area. The elevation certificate records how high the lowest floor sits above the base flood elevation. Only one of them is usually required, and only in specific circumstances.</p>
+<h2>What the determination covers</h2>
+<p>A flood determination is ordered by the lender from a vendor and states the zone, the panel number and the date of the map used. It is a yes-or-no document. It does not measure anything and it does not price anything.</p>
+<h2>When an elevation certificate is needed</h2>
+<p>An elevation certificate is generally required for new construction and substantial improvement in a Special Flood Hazard Area, and for post-firm construction rated under the full-risk rules. Existing low-risk properties usually close without one.</p>
+<p class="related-inline"><strong>Related:</strong> <a href="/usa/fha-flood-disclosure-rule-hud.html">The disclosure rule itself</a> · <a href="/usa/elevation-certificate-cost.html">Elevation certificate costs</a> · <a href="/usa/basement-flood-cover-nfip.html">Basement cover under NFIP</a> · <a href="/usa/">All US coverage</a></p>
+</main>
 </body>
 </html>
-

@@ -2,11 +2,77 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{TAG}} — Pulse America News</title>
-<meta name="description" content="Every Pulse America News piece tagged {{TAG}}.">
-<link rel="canonical" href="https://pulseamericanews.com/tag/{{SLUG}}/">
+<meta name="description" content="Tag archive template for Pulse America News. Every tag page lists articles on one subject in reverse date order, with a heading and a link to the section hub.">
+<link rel="canonical" href="https://pulseamericanews.com/seo/tags/tag.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://pulseamericanews.com/seo/tags/tag.html#page",
+   "name": "{{TAG}}",
+   "description": "Tag archive template for Pulse America News. Every tag page lists articles on one subject in reverse date order, with a heading, a count and a link to the section hub.",
+   "url": "https://pulseamericanews.com/seo/tags/tag.html",
+   "mainEntityOfPage": {
+    "@id": "https://pulseamericanews.com/seo/tags/tag.html"
+   },
+   "datePublished": "2026-12-05T08:00:00-05:00",
+   "dateModified": "2026-12-07T10:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Krishna Basnet",
+    "url": "https://pulseamericanews.com/authors/krishna-basnet/"
+   }
+  },
+  {
+   "@type": "NewsMediaOrganization",
+   "@id": "https://pulseamericanews.com/#organization",
+   "name": "Pulse America News",
+   "url": "https://pulseamericanews.com/",
+   "email": "corrections@pulseamericanews.com",
+   "correctionsPolicy": "https://pulseamericanews.com/corrections/",
+   "ethicsPolicy": "https://pulseamericanews.com/editorial-standards/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pulseamericanews.com/#website",
+   "url": "https://pulseamericanews.com/",
+   "name": "Pulse America News",
+   "publisher": {
+    "@id": "https://pulseamericanews.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://pulseamericanews.com/seo/tags/tag.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://pulseamericanews.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Authors",
+     "item": "https://pulseamericanews.com/authors/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "{{TAG}}",
+     "item": "https://pulseamericanews.com/seo/tags/tag.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header><a href="/">Pulse America News</a></header>
@@ -15,6 +81,7 @@
 <p>{{INTRO}}</p>
 <ul>{{ITEMS}}</ul>
 <p><a href="/usa/fha-flood-disclosure-rule-hud.html">FHA flood disclosure rule</a></p>
+<p class="related-inline"><strong>Related:</strong> <a href="/">Home</a> · <a href="/usa/">US coverage</a> · <a href="/sitemap.html">Sitemap</a></p>
 </main>
 </body>
 </html>
