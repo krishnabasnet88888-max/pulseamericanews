@@ -68,7 +68,7 @@ img{display:block;max-width:100%;height:auto}
 .tick{display:flex;align-items:stretch;gap:0;border-bottom:1px solid var(--line);background:var(--panel);overflow:hidden}
 .tick__rail{flex:1;overflow:hidden;position:relative}
 .tick__track{display:flex;gap:0;width:max-content;animation:slide 38s linear infinite;font:600 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
-.tick__track span{padding:11px 26px;border-right:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.tick__track a{color:inherit;text-decoration:none}.tick__track a:hover{background:none;color:var(--acc);text-decoration:underline}.tick__track span{padding:11px 26px;border-right:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
 .tick__track span::before{content:"▸ ";color:var(--acc)}
 .tick__btn{border:0;border-left:1px solid var(--line);background:var(--panel);color:var(--ink-2);font:600 10px/1 var(--mono);letter-spacing:.12em;padding:0 14px;text-transform:uppercase;cursor:pointer}
 .tick__btn:hover{color:var(--acc)}
@@ -188,7 +188,7 @@ footer a:hover{color:var(--acc);background:none}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="tick" role="region" aria-label="Top stories">
-  <div class="tick__rail"><div class="tick__track" id="tick"><span>Naftogaz strike kills one worker</span><span>Payrolls fall 6,000</span><span>November breaches 2°C</span><span>Naftogaz strike kills one worker</span><span>Payrolls fall 6,000</span><span>November breaches 2°C</span></div></div>
+  <div class="tick__rail"><div class="tick__track" id="tick"><span><a href="/world/naftogaz-strike-casualty-rate.html">Naftogaz strike kills one worker</a></span><span><a href="/economy/november-payrolls-participation-drop.html">Payrolls fall 6,000</a></span><span><a href="/climate/november-2c-copernicus-first-month.html">November breaches 2°C</a></span><span aria-hidden="true"><a href="/world/naftogaz-strike-casualty-rate.html" tabindex="-1">Naftogaz strike kills one worker</a></span><span aria-hidden="true"><a href="/economy/november-payrolls-participation-drop.html" tabindex="-1">Payrolls fall 6,000</a></span><span aria-hidden="true"><a href="/climate/november-2c-copernicus-first-month.html" tabindex="-1">November breaches 2°C</a></span></div></div>
   <button class="tick__btn" id="tp" aria-pressed="false">Pause</button>
 </div>
 <header class="wrap"><div class="mast">
