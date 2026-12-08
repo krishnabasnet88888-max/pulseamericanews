@@ -3,3 +3,4 @@ build/
 .lighthouseci/
 images/out/
 inbox.md
+_refs.txt
