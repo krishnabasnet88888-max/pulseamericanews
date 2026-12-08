@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-const SKIP = new Set(['tools','images','build','schemas','data','assets','node_modules']);
+const SKIP = new Set(['tools','public','images','build','schemas','data','assets','node_modules']);
 function walk(d, o = []) {
   for (const e of fs.readdirSync(d, { withFileTypes: true })) {
     if (e.name.startsWith('.') && e.name !== '.nojekyll') continue;

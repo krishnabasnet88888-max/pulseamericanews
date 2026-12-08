@@ -1,0 +1,40 @@
+﻿User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_astro/
+Disallow: /*?utm_
+Disallow: /*?s=
+Content-Signal: search=yes, ai-input=yes, ai-train=yes, use=reference
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://pulseamericanews.com/sitemap-index.xml
+Sitemap: https://pulseamericanews.com/sitemap-news.xml

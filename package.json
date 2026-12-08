@@ -3,9 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
     "images": "node tools/images.mjs",
     "whitelist": "node tools/whitelist.mjs",
     "check": "node tools/check-all.mjs",
@@ -14,18 +11,27 @@
     "schema": "node tools/schema.mjs",
     "sitemap": "node tools/sitemap.mjs",
     "report": "npm run whitelist && npm run check && npm run links && npm run schema",
-    "gate": "npm run build && npm run whitelist && npm run check:strict && npm run links -- --strict && npm run schema -- --strict",
+    "gate": "npm run whitelist && npm run check:strict && npm run links -- --strict && npm run schema -- --strict",
     "lh": "npx @lhci/cli autorun"
   },
-  "dependencies": {
-    "astro": "^5.2.0",
-    "@astrojs/mdx": "^4.0.0",
-    "@astrojs/sitemap": "^3.2.1"
-  },
   "devDependencies": {
-    "sharp": "0.33.5",
-    "@lhci/cli": "0.14.0",
-    "ajv": "8.17.1",
-    "ajv-formats": "3.0.1"
-  }
+    "@lhci/cli": "^0.14.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "sharp": "^0.33.5"
+  },
+  "version": "1.0.0",
+  "description": "News",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krishnabasnet88888-max/pulseamericanews.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/krishnabasnet88888-max/pulseamericanews/issues"
+  },
+  "homepage": "https://github.com/krishnabasnet88888-max/pulseamericanews#readme"
 }

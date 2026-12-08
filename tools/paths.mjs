@@ -1,7 +1,7 @@
 import { readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 
-const SKIP = new Set(['node_modules', '.git', '.github', 'build', 'images', 'tools', '.lighthouseci']);
+const SKIP = new Set(['public', 'node_modules', '.git', '.github', 'build', 'images', 'tools', '.lighthouseci']);
 
 export async function walkHtml(root = '.') {
   const out = [];

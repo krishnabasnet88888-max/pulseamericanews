@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="en-US">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data Center Threshold Calculator: Federal vs State</title>
+<meta name="description" content="Enter a project size and a state. See whether the dead federal bill or an active state tariff would have covered it. Every threshold sourced.">
+<link rel="canonical" href="https://pulseamericanews.com/usa/nfip-premium-cap-2027.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "NewsArticle",
+   "@id": "https://pulseamericanews.com/usa/nfip-premium-cap-2027.html#article",
+   "headline": "Data center threshold calculator",
+   "description": "Enter a project size and a state. See whether the dead federal bill or an active state tariff would have covered it. Every threshold sourced.",
+   "datePublished": "2026-11-15T09:00:00-05:00",
+   "dateModified": "2026-12-06T12:00:00-05:00",
+   "url": "https://pulseamericanews.com/usa/nfip-premium-cap-2027.html",
+   "mainEntityOfPage": {
+    "@id": "https://pulseamericanews.com/usa/nfip-premium-cap-2027.html"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Krishna Basnet",
+    "url": "https://pulseamericanews.com/authors/krishna-basnet/"
+   },
+   "publisher": {
+    "@id": "https://pulseamericanews.com/#organization"
+   }
+  },
+  {
+   "@type": "NewsMediaOrganization",
+   "@id": "https://pulseamericanews.com/#organization",
+   "name": "Pulse America News",
+   "url": "https://pulseamericanews.com/",
+   "email": "corrections@pulseamericanews.com",
+   "correctionsPolicy": "https://pulseamericanews.com/corrections/",
+   "ethicsPolicy": "https://pulseamericanews.com/editorial-standards/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pulseamericanews.com/#website",
+   "url": "https://pulseamericanews.com/",
+   "name": "Pulse America News",
+   "publisher": {
+    "@id": "https://pulseamericanews.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://pulseamericanews.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Data center threshold calculator",
+     "item": "https://pulseamericanews.com/usa/nfip-premium-cap-2027.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<h1>Data center threshold calculator</h1>
+<form id="alertForm" novalidate>
+  <label for="alEmail" class="sr-only">Email address</label>
+  <input id="alEmail" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+  <input type="hidden" name="state" id="alState">
+  <input type="hidden" name="mw" id="alMw">
+  <input type="text" name="company" tabindex="-1" autocomplete="off"
+         style="position:absolute;left:-9999px" aria-hidden="true">
+  <button type="submit">Email me when this changes</button>
+  <p id="alStatus" role="status" aria-live="polite"></p>
+</form>
+
+<script>
+(function(){
+  var f = document.getElementById('alertForm');
+  if (!f) return;
+  var status = document.getElementById('alStatus');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var btn = f.querySelector('button');
+    btn.disabled = true;
+    status.textContent = 'Sendingâ€¦';
+
+    fetch('/api/threshold-alert', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        email: f.email.value,
+        state: document.getElementById('alState').value,
+        mw: document.getElementById('alMw').value,
+        company: f.company.value
+      })
+    })
+    .then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); })
+    .then(function(res){
+      if (!res.ok) throw new Error(res.j.error || 'Something went wrong.');
+      status.textContent = 'Check your inbox â€” one click confirms it.';
+      f.reset();
+    })
+    .catch(function(err){
+      status.textContent = err.message + ' Or email tips@pulseamericanews.com.';
+      btn.disabled = false;
+    });
+  });
+})();
+</script>
+<p class="related-inline"><strong>Related:</strong> <a href="/usa/">US coverage</a> &middot; <a href="/usa/electricity-price-by-state.html">Electricity prices by state</a> &middot; <a href="/about/">About Pulse America News</a></p>
+</body>
+</html>
+

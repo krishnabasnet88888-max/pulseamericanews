@@ -1,1 +1,0 @@
-npm run new -- colorado-river-cuts-january-2027-households

@@ -1,0 +1,10 @@
+{
+ "name": "Pulse America News",
+ "short_name": "Pulse America",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#111111",
+ "description": "Independent US reporting on policy, money, water and the courts."
+}
