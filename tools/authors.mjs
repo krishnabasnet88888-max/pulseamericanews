@@ -79,7 +79,7 @@ for (const [slug, name, beat, topics, hub] of PEOPLE) {
 // templates: viewport, description, canonical, graph
 const STUBS = {
   'lite/fallback.html': 'Fallback shell for the lite version of Pulse America News: a stripped page with no scripts, no fonts and no tracking, served when the full page cannot load.',
-  'seo/tags/tag.html': 'Tag archive template for Pulse America News. Every tag page lists articles on one subject in reverse date order, with a heading, a count and a link to the section hub.',
+  'seo/tags/tag.html': 'Tag archive template for Pulse America News. Every tag page lists articles on one subject in reverse date order, with a heading and a link to the section hub.',
 };
 for (const [rel, desc] of Object.entries(STUBS)) {
   if (!fs.existsSync(rel)) continue;

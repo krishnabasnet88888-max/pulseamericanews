@@ -203,7 +203,7 @@ pre:focus-visible{outline-offset:-3px}
 .prose strong{font-weight:700;color:var(--text)}
 .prose ul,.prose ol{display:grid;gap:11px;margin-block:1.2em}
 .prose li{padding-left:24px;position:relative;line-height:1.62}
-.prose ul li::before{content:"â–¸";position:absolute;left:2px;top:0;color:var(--green-bright);font-weight:700}
+.prose ul li::before{content:"▸";position:absolute;left:2px;top:0;color:var(--green-bright);font-weight:700}
 .prose ol{counter-reset:n}
 .prose ol li{counter-increment:n}
 .prose ol li::before{content:counter(n) ".";position:absolute;left:0;top:0;font-family:var(--mono);
@@ -243,7 +243,7 @@ td.mono{font-family:var(--mono);font-size:.75rem}
   min-height:var(--tap);padding:14px 0;font-weight:700;font-size:var(--step--1);line-height:1.45;cursor:pointer;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";color:var(--green);font-size:1.125rem;flex-shrink:0;line-height:1}
-.faq details[open] summary::after{content:"â€“"}
+.faq details[open] summary::after{content:"–"}
 .faq .ans{padding:0 0 16px;font-size:var(--step--1);line-height:1.62;color:var(--text-2)}
 [data-theme="dark"] .faq .ans{color:var(--muted)}
 .faq .ans code{font-family:var(--mono);font-size:.8125rem;background:var(--bg-3);padding:1px 5px;border-radius:4px}
@@ -438,23 +438,23 @@ td.mono{font-family:var(--mono);font-size:.75rem}
 
 <nav class="crumb" aria-label="Breadcrumb">
   <a href="https://pulseamericanews.com/">Home</a>
-  <span class="sep" aria-hidden="true">â€º</span>
+  <span class="sep" aria-hidden="true">º</span>
   <a href="https://pulseamericanews.com/tips/">Secure tips</a>
-  <span class="sep" aria-hidden="true">â€º</span>
+  <span class="sep" aria-hidden="true">º</span>
   <span aria-current="page">PGP key</span>
 </nav>
 
 <main class="wrap" id="main">
 
   <header class="head col">
-    <p class="kicker">Secure tips Â· Key</p>
+    <p class="kicker">Secure tips · Key</p>
     <h1>Our PGP key, the fingerprint, and what it actually buys you</h1>
     <p class="standfirst">Encryption is a lock on the contents of a message and nothing else. This page gives you the key, the steps to check it is genuinely ours, and an honest list of the parts of your trail it does not touch.</p>
     <div class="head-meta">
       <span>Key updated 24 November 2026</span>
-      <span aria-hidden="true">Â·</span>
+      <span aria-hidden="true">·</span>
       <span>Reviewed by the standards desk</span>
-      <span aria-hidden="true">Â·</span>
+      <span aria-hidden="true">·</span>
       <a href="mailto:pulseamericanews1@gmail.com">pulseamericanews1@gmail.com</a>
     </div>
   </header>
@@ -466,14 +466,14 @@ td.mono{font-family:var(--mono);font-size:.75rem}
   </div>
 
   <div class="fp col">
-    <span class="lbl">Fingerprint â€” check this before you trust anything</span>
+    <span class="lbl">Fingerprint — check this before you trust anything</span>
     <code id="fpText">4A9F 2C31 8E7B 0D65 A4F2 91C8 3B7E 60DA 5F18 9C42</code>
     <p class="after">Read it out loud and compare it group by group against what your own software shows after import. If one group differs, you have the wrong key or someone altered it in transit. Ten groups, all identical, or stop.</p>
   </div>
 
   <div class="keybox col">
     <div class="keybox-hd">
-      <span>Public key Â· ASCII armored</span>
+      <span>Public key · ASCII armored</span>
       <div class="acts">
         <button type="button" class="btn" id="copyKey"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h8"></path></svg><span class="txt" id="copyKeyTxt">Copy</span></button>
         <a class="btn" href="https://pulseamericanews.com/subscribe/pulse-americanews.asc" download><svg viewBox="0 0 24 24"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M4 21h16"></path></svg><span class="txt">Download</span></a>
@@ -582,7 +582,7 @@ U3iO6pA9sD2fG5hJ8kL1cV4bX7nM3qW6eR9tY2uI5oP8aS1dF4gH7jK3lZ6xC9vN
 2bM5nQ8wE1rT4yU7iO3pA6sD9fG2hJ5kL8cV1bX4nM7qW3eR6tY9uI2oP5aS8dF1
 =Kq7T
 -----END PGP PUBLIC KEY BLOCK-----</pre>
-    <p class="key-note">The block above is the one to import. If you would rather not copy from a web page â€” sensible â€” use the download button and verify the fingerprint of the file you got.</p>
+    <p class="key-note">The block above is the one to import. If you would rather not copy from a web page — sensible — use the download button and verify the fingerprint of the file you got.</p>
   </div>
 
   <div class="prose col">
@@ -598,9 +598,9 @@ U3iO6pA9sD2fG5hJ8kL1cV4bX7nM3qW6eR9tY2uI5oP8aS1dF4gH7jK3lZ6xC9vN
     <p>This is the step people skip and the only one that matters. A key pulled from a page you reached by the wrong route could belong to anyone. The fingerprint is the check.</p>
 
     <ol>
-      <li>Import the block into your client â€” <span class="code">gpg --import</span>, or paste it into the key manager of whatever you use.</li>
+      <li>Import the block into your client — <span class="code">gpg --import</span>, or paste it into the key manager of whatever you use.</li>
       <li>List the key and read the fingerprint your software reports: <span class="code">gpg --fingerprint pulseamericanews1@gmail.com</span></li>
-      <li>Compare it, group by group, against the ten groups at the top of this page. Read them out loud. Do not compare the <em>last</em> four characters and call it done â€” a vanity key can be ground to match a short tail.</li>
+      <li>Compare it, group by group, against the ten groups at the top of this page. Read them out loud. Do not compare the <em>last</em> four characters and call it done — a vanity key can be ground to match a short tail.</li>
       <li>If every group matches, mark the key as trusted. If any group differs, throw the key away and start again.</li>
     </ol>
 
@@ -610,13 +610,13 @@ U3iO6pA9sD2fG5hJ8kL1cV4bX7nM3qW6eR9tY2uI5oP8aS1dF4gH7jK3lZ6xC9vN
 
     <ol>
       <li>Encrypt to the key. Most clients have a padlock button; on the command line it is <span class="code">gpg --encrypt --armor -r pulseamericanews1@gmail.com</span>.</li>
-      <li>Write the subject as something neutral â€” <span class="code">documents</span>, <span class="code">hello</span>, a date. Not the story.</li>
+      <li>Write the subject as something neutral — <span class="code">documents</span>, <span class="code">hello</span>, a date. Not the story.</li>
       <li>Put your contact details <em>inside</em> the encrypted body, not in the header, if you want to stay unlinked.</li>
       <li>Encrypt any attachment separately, or send it in a second encrypted message. A filename is metadata.</li>
       <li>Send to the address below. It is a plain mailbox and the encrypted blob is the only thing in it.</li>
     </ol>
 
-    <p class="call ok" style="margin-top:1.4em"><strong>pulseamericanews1@gmail.com</strong> â€” encrypted only, please. Unencrypted mail is read in the clear.</p>
+    <p class="call ok" style="margin-top:1.4em"><strong>pulseamericanews1@gmail.com</strong> — encrypted only, please. Unencrypted mail is read in the clear.</p>
 
     <h2 id="limits">What this does and does not protect</h2>
 
@@ -634,7 +634,7 @@ U3iO6pA9sD2fG5hJ8kL1cV4bX7nM3qW6eR9tY2uI5oP8aS1dF4gH7jK3lZ6xC9vN
           <tr><td>Subject line</td><td><span class="n">No</span></td><td>Unless your client supports protected headers, the subject travels in clear.</td></tr>
           <tr><td>Who you are</td><td><span class="n">No</span></td><td>Your sending address is in the header. A throwaway account fixes this; PGP does not.</td></tr>
           <tr><td>That you contacted us at all</td><td><span class="n">No</span></td><td>Timing and volume are visible to your provider and to ours.</td></tr>
-          <tr><td>Your IP and device</td><td><span class="n">No</span></td><td>Webmail logs them. Tor or a cafÃ© network changes that, not encryption.</td></tr>
+          <tr><td>Your IP and device</td><td><span class="n">No</span></td><td>Webmail logs them. Tor or a café network changes that, not encryption.</td></tr>
           <tr><td>Retroactive reading, if the key is later stolen</td><td><span class="n">No</span></td><td>Anyone holding the private key can decrypt old traffic. Rotating the key is the remedy.</td></tr>
           <tr><td>A compromised laptop</td><td><span class="n">No</span></td><td>If the plaintext sits on disk, encryption already did its job and stopped.</td></tr>
         </tbody>
@@ -692,7 +692,7 @@ U3iO6pA9sD2fG5hJ8kL1cV4bX7nM3qW6eR9tY2uI5oP8aS1dF4gH7jK3lZ6xC9vN
     </section>
 
     <div class="notes">
-      <p><strong>Verification summary</strong> Algorithm RSA 4096 Â· created 24 November 2026 Â· no expiry Â· fingerprint <span class="code">4A9F 2C31 8E7B 0D65 A4F2 91C8 3B7E 60DA 5F18 9C42</span> Â· user ID <span class="code">Pulse America News &lt;pulseamericanews1@gmail.com&gt;</span></p>
+      <p><strong>Verification summary</strong> Algorithm RSA 4096 · created 24 November 2026 · no expiry · fingerprint <span class="code">4A9F 2C31 8E7B 0D65 A4F2 91C8 3B7E 60DA 5F18 9C42</span> · user ID <span class="code">Pulse America News &lt;pulseamericanews1@gmail.com&gt;</span></p>
       <p><strong>Second channel</strong> If this page is unreachable or you doubt it, ask for the fingerprint over Signal from the number on the <a href="https://pulseamericanews.com/tips/">tip line</a> page, or by post to the address on the <a href="https://pulseamericanews.com/contact/">contact</a> page.</p>
       <p><strong>Revision log</strong> 24 November 2026: page created, key published. 7 December 2026: limits table expanded to name the subject line and timing explicitly; alternatives reordered by effort; rotation section given the signature requirement; fingerprint block made copyable.</p>
       <p><strong>Corrections</strong> If the fingerprint here does not match the key served from this domain, that is a bug and it matters. Mail <a href="mailto:corrections@pulseamericanews.com">corrections@pulseamericanews.com</a>.</p>
@@ -715,7 +715,7 @@ U3iO6pA9sD2fG5hJ8kL1cV4bX7nM3qW6eR9tY2uI5oP8aS1dF4gH7jK3lZ6xC9vN
           <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></span>
           <span class="brand-text">Pulse<b>America</b>News</span>
         </a>
-        <p>Independent US and world news, analysis and explainers â€” reporting that respects your time.</p>
+        <p>Independent US and world news, analysis and explainers — reporting that respects your time.</p>
       </div>
       <div class="footer-col"><h2>Sections</h2>
         <a href="https://pulseamericanews.com/world/">World</a>
@@ -741,7 +741,7 @@ U3iO6pA9sD2fG5hJ8kL1cV4bX7nM3qW6eR9tY2uI5oP8aS1dF4gH7jK3lZ6xC9vN
       </div>
     </div>
     <div class="footer-bottom">
-      <p>Â© 2026 Pulse America News. All rights reserved.</p>
+      <p>© 2026 Pulse America News. All rights reserved.</p>
       <div class="footer-legal">
         <a href="https://pulseamericanews.com/privacy/">Privacy</a>
         <a href="https://pulseamericanews.com/terms/">Terms</a>

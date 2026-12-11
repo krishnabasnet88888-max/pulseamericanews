@@ -90,7 +90,7 @@
     e.preventDefault();
     var btn = f.querySelector('button');
     btn.disabled = true;
-    status.textContent = 'Sendingâ€¦';
+    status.textContent = 'Sending¦';
 
     fetch('/api/threshold-alert', {
       method: 'POST',
@@ -105,7 +105,7 @@
     .then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); })
     .then(function(res){
       if (!res.ok) throw new Error(res.j.error || 'Something went wrong.');
-      status.textContent = 'Check your inbox â€” one click confirms it.';
+      status.textContent = 'Check your inbox — one click confirms it.';
       f.reset();
     })
     .catch(function(err){
@@ -115,7 +115,7 @@
   });
 })();
 </script>
-<p class="related-inline"><strong>Related:</strong> <a href="../usa/">US coverage</a> &middot; <a href="../usa/electricity-price-by-state.html">Electricity prices by state</a> &middot; <a href="../about/">About Pulse America News</a></p>
+<p class="related-inline"><strong>Related:</strong> <a href="/usa">US coverage</a> &middot; <a href="/usa/electricity-price-by-state.html">Electricity prices by state</a> &middot; <a href="/about">About Pulse America News</a></p>
 </body>
 </html>
 
