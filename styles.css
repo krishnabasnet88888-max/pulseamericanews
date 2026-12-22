@@ -147,3 +147,9 @@ footer{background:var(--bg2);border-top:1px solid var(--border);margin-top:56px;
 @media(max-width:860px){.nav-cats{display:none}.btn-sub{display:none}.hamburger{display:block}}
 @media(max-width:768px){.hero{grid-template-columns:1fr}.hero-side{flex-direction:row;overflow-x:auto}.hero-main img{height:280px}}
 @media(max-width:600px){nav.site{padding:0 12px}}
+/* ad slots */
+.ad-slot{display:flex;justify-content:center;align-items:center;margin:22px auto;max-width:100%;overflow:hidden}
+.ad-slot iframe{max-width:100%;border:0}
+.ad-slot-wide{max-width:728px}
+.ad-slot-side{max-width:160px}
+@media(max-width:520px){.ad-slot{margin:16px auto}}

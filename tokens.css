@@ -38,3 +38,9 @@
 }
 @media (min-width:768px){:root{--gutter:24px}}
 @media (min-width:1240px){:root{--gutter:32px}}
+/* ad slots */
+.ad-slot{display:flex;justify-content:center;align-items:center;margin:22px auto;max-width:100%;overflow:hidden}
+.ad-slot iframe{max-width:100%;border:0}
+.ad-slot-wide{max-width:728px}
+.ad-slot-side{max-width:160px}
+@media(max-width:520px){.ad-slot{margin:16px auto}}
