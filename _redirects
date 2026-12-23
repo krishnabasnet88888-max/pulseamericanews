@@ -1,4 +1,4 @@
-# ============================================================
+﻿# ============================================================
 # pulseamericanews.com — Cloudflare Pages redirects
 # Canonical: hubs at /section/ , articles at /section/slug.html
 # Nothing redirects to a hub except a hub. Order: specific first.
@@ -74,13 +74,13 @@
 
 # --- 5. Health articles ---
 /health/understanding-consent-guide/                 /health/understanding-consent-guide.html              301
-/health/lgbtq-youth-healthcare-access/               /health/lgbtq-youth-healthcare-access.html            301
+/health/lgbtq-youth-healthcare-access/               /sex-education/lgbtq-youth-healthcare-access/            301
 
 # --- 6. Sex education articles (hub stays; duplicates go to health) ---
-/sex-education/understanding-consent-guide/          /health/understanding-consent-guide.html              301
-/sex-education/understanding-consent-guide.html      /health/understanding-consent-guide.html              301
-/sex-education/lgbtq-youth-healthcare-access/        /health/lgbtq-youth-healthcare-access.html            301
-/sex-education/lgbtq-youth-healthcare-access.html    /health/lgbtq-youth-healthcare-access.html            301
+/sex-education/understanding-consent-guide/          /sex-education/understanding-consent-guide.html              301
+/sex-education/understanding-consent-guide.html      /sex-education/understanding-consent-guide.html              301
+/sex-education/lgbtq-youth-healthcare-access/        /sex-education/lgbtq-youth-healthcare-access/            301
+/sex-education/lgbtq-youth-healthcare-access.html    /sex-education/lgbtq-youth-healthcare-access/            301
 
 # --- 7. Technology articles ---
 /technology/ai-bar-exam-stanford/                    /technology/ai-bar-exam-stanford.html                 301
@@ -128,3 +128,7 @@
 # --- 12. Stopgaps (delete when built) ---
 /tip-line/                                           /contact/                                             302
 /pgp/                                                /contact/                                             302
+/usa/flood-zone-disclosure-by-state-table.html  /usa/flood-zone-seller-disclosure-state.html  301
+/usa/fha-flood-certificate-vs-elevation-certificate.html  /usa/fha-flood-certificate.html  301
+/health/understanding-consent-guide.html  /sex-education/understanding-consent-guide.html  301
+

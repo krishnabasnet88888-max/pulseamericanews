@@ -1,4 +1,4 @@
-name = "threshold-alert"
+﻿name = "threshold-alert"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 
@@ -8,4 +8,4 @@ routes = [
 
 [[kv_namespaces]]
 binding = "SUBS"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "086a5a5593e44781bfca1c2c9c9cd15b"
