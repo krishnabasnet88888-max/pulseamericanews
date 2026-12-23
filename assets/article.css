@@ -292,9 +292,3 @@ tr:last-child td{border-bottom:0}
   .notes a::after{content:" (" attr(href) ")";font-size:9pt;word-break:break-all}
   .site-footer{padding:12pt 0;border-top:1px solid #bbb}
 }
-/* ad slots */
-.ad-slot{display:flex;justify-content:center;align-items:center;margin:22px auto;max-width:100%;overflow:hidden}
-.ad-slot iframe{max-width:100%;border:0}
-.ad-slot-wide{max-width:728px}
-.ad-slot-side{max-width:160px}
-@media(max-width:520px){.ad-slot{margin:16px auto}}

@@ -1,0 +1,12 @@
+﻿=== ADS (Adsterra) — removed 2026-12-22, re-add by pasting back ===
+Popunder 1: https://afders.org/1/66c8f92a30763c751ee081aa25991b9f
+Popunder 2: https://arwf.org/4/7bbb70b876bbf7e3f5e9c5283af2e761
+728x90:  b1eedb2d9959911e46305eecc8cf6bd4
+468x60:  81d9d9ef8affaff3bb7bff8720d6a7c7
+320x50:  308dcba45e19f7e5b202dbbe8c2708ba
+300x250: ae6c5957c26248da4ca26a7e3d028525
+Native:  47f80dbdfdb9901a99f027736a7c8c25
+160x600: 1b4140b68f92e2350c498cc456dd5ae5
+160x300: fda5db55dda0276a670d10693ab74854
+Net:     https://bicea.org/14/685f618b17bd916cc9da13454554d892
+Host:    bicea.org/22/{key}  ·  bicea.org/21/{key}  ·  afders.org/1/  ·  arwf.org/4/
