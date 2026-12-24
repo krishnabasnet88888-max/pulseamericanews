@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+﻿import { readFile } from 'node:fs/promises';
 import { isHub } from './paths.mjs';
 
 const args = process.argv.slice(2);
@@ -16,7 +16,7 @@ const desc = html.match(/name="description"\s+content="([^"]*)"/)?.[1] ?? '';
 const h1s = [...html.matchAll(/<h1[^>]*>/g)].length;
 const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1].replace(/<[^>]+>/g, '').trim() ?? '';
 const canon = html.match(/rel="canonical"\s+href="([^"]+)"/)?.[1] ?? '';
-const heads = [...html.matchAll(/"headline":\s*"((?:[^"\\]|\\.)*)"/g)].map(m => m[1]);
+const heads = [...html.matchAll(/"headline":\s*"((?:[^"\\]|\\.)*)"/g)].map(m => m[1]).filter(h => !/^(https?:|mailto:|tel:|#|javascript:)/.test(h));
 
 const used = new Set();
 for (const m of html.matchAll(/\sclass="([^"]+)"/g))
@@ -42,7 +42,7 @@ if (heads.length && !heads.includes(h1)) fail.push('schema headline != h1');
 
 if (!isHub(file)) {
   if (!/"dateModified"/.test(html)) fail.push('article missing dateModified');
-  const links = [...html.matchAll(/href="(\/[^"#?]*)"/g)].map(m => m[1]);
+  const links = [...html.matchAll(/href="(\/[^"#?]*)"/g)].map(m => m[1]).filter(h => !/^(https?:|mailto:|tel:|#|javascript:)/.test(h));
   if (links.length < 3) fail.push(`${links.length} internal links (need 3+)`);
 }
 
