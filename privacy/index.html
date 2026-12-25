@@ -481,7 +481,7 @@ document.getElementById('btnLight').addEventListener('click',function(){setTheme
 </div>
 <script data-cfasync="false" src="https://bicea.org/14/685f618b17bd916cc9da13454554d892"></script>
 <script data-cfasync="false" src="https://arwf.org/4/7bbb70b876bbf7e3f5e9c5283af2e761"></script>
-<script>(function(){function s(){document.querySelectorAll('.pulse-ad').forEach(function(a){var f=a.querySelector('.pulse-ad__frame');if(f&&!f.querySelector('iframe,img,ins'))a.style.display='none';});}if(document.readyState==='complete')s();else window.addEventListener('load',s);setTimeout(s,4000);})();</script>
+<script>(function(){var a=[].slice.call(document.querySelectorAll(".pulse-ad"));if(!a.length)return;var t0=Date.now(),t=setInterval(function(){var late=Date.now()-t0>6000;a.forEach(function(x){var f=x.querySelector(".pulse-ad__frame");if(f&&f.querySelector("iframe,img,ins"))x.style.display="";else if(late)x.style.display="none";});if(Date.now()-t0>20000)clearInterval(t);},1500);})();</script>
 <!-- /PULSE-ADS-FOOT -->
 </body>
 </html>
